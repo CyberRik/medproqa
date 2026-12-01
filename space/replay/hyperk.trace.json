@@ -1,0 +1,615 @@
+{
+ "question": "What is the earliest typical ECG change in hyperkalaemia?",
+ "options": {
+  "A": "Tall peaked T waves",
+  "B": "Prominent U waves",
+  "C": "ST-segment depression",
+  "D": "Prolonged QT interval"
+ },
+ "correct": "A",
+ "ft": {
+  "chunks": [
+   [
+    5.248,
+    "T"
+   ],
+   [
+    5.325,
+    "all"
+   ],
+   [
+    5.397,
+    " pe"
+   ],
+   [
+    5.469,
+    "aked"
+   ],
+   [
+    5.541,
+    " T"
+   ],
+   [
+    5.615,
+    " waves"
+   ],
+   [
+    5.689,
+    " are"
+   ],
+   [
+    5.763,
+    " an"
+   ],
+   [
+    5.836,
+    " early"
+   ],
+   [
+    5.91,
+    " electro"
+   ],
+   [
+    5.985,
+    "card"
+   ],
+   [
+    6.058,
+    "i"
+   ],
+   [
+    6.132,
+    "ographic"
+   ],
+   [
+    6.205,
+    " manifest"
+   ],
+   [
+    6.278,
+    "ation"
+   ],
+   [
+    6.396,
+    " of"
+   ],
+   [
+    6.468,
+    " hyper"
+   ],
+   [
+    6.541,
+    "k"
+   ],
+   [
+    6.613,
+    "alem"
+   ],
+   [
+    6.685,
+    "ia"
+   ],
+   [
+    6.758,
+    ","
+   ],
+   [
+    6.831,
+    " reflect"
+   ],
+   [
+    6.903,
+    "ing"
+   ],
+   [
+    6.976,
+    " the"
+   ],
+   [
+    7.048,
+    " effect"
+   ],
+   [
+    7.122,
+    " of"
+   ],
+   [
+    7.195,
+    " elev"
+   ],
+   [
+    7.268,
+    "ated"
+   ],
+   [
+    7.341,
+    " pot"
+   ],
+   [
+    7.415,
+    "ass"
+   ],
+   [
+    7.488,
+    "ium"
+   ],
+   [
+    7.56,
+    " levels"
+   ],
+   [
+    7.634,
+    " on"
+   ],
+   [
+    7.706,
+    " card"
+   ],
+   [
+    7.779,
+    "iac"
+   ],
+   [
+    7.852,
+    " rep"
+   ],
+   [
+    7.931,
+    "olar"
+   ],
+   [
+    8.048,
+    "ization"
+   ],
+   [
+    8.121,
+    "."
+   ],
+   [
+    8.193,
+    " This"
+   ],
+   [
+    8.268,
+    " change"
+   ],
+   [
+    8.342,
+    " occurs"
+   ],
+   [
+    8.418,
+    " before"
+   ],
+   [
+    8.494,
+    " more"
+   ],
+   [
+    8.567,
+    " severe"
+   ],
+   [
+    8.641,
+    " arr"
+   ],
+   [
+    8.715,
+    "h"
+   ],
+   [
+    8.788,
+    "yth"
+   ],
+   [
+    8.863,
+    "mi"
+   ],
+   [
+    8.936,
+    "as"
+   ],
+   [
+    9.009,
+    ","
+   ],
+   [
+    9.11,
+    " making"
+   ],
+   [
+    9.184,
+    " it"
+   ],
+   [
+    9.257,
+    " a"
+   ],
+   [
+    9.331,
+    " useful"
+   ],
+   [
+    9.405,
+    " early"
+   ],
+   [
+    9.479,
+    " indicator"
+   ],
+   [
+    9.557,
+    " for"
+   ],
+   [
+    9.635,
+    " monitoring"
+   ],
+   [
+    9.708,
+    " and"
+   ],
+   [
+    9.781,
+    " man"
+   ],
+   [
+    9.854,
+    "aging"
+   ],
+   [
+    9.927,
+    " hyper"
+   ],
+   [
+    9.999,
+    "k"
+   ],
+   [
+    10.072,
+    "alem"
+   ],
+   [
+    10.145,
+    "ia"
+   ],
+   [
+    10.217,
+    "."
+   ]
+  ],
+  "pred": "A",
+  "probs": {
+   "A": 0.971838504014231,
+   "B": 0.02139100085284099,
+   "C": 0.006769189249701292,
+   "D": 1.305883226662603e-06
+  },
+  "answer_t": 2.668,
+  "total_t": 10.363,
+  "rationale": "Tall peaked T waves are an early electrocardiographic manifestation of hyperkalemia, reflecting the effect of elevated potassium levels on cardiac repolarization. This change occurs before more severe arrhythmias, making it a useful early indicator for monitoring and managing hyperkalemia."
+ },
+ "base": {
+  "chunks": [
+   [
+    4.289,
+    "T"
+   ],
+   [
+    4.383,
+    "all"
+   ],
+   [
+    4.446,
+    " pe"
+   ],
+   [
+    4.51,
+    "aked"
+   ],
+   [
+    4.575,
+    " T"
+   ],
+   [
+    4.639,
+    " waves"
+   ],
+   [
+    4.703,
+    " are"
+   ],
+   [
+    4.767,
+    " often"
+   ],
+   [
+    4.831,
+    " the"
+   ],
+   [
+    4.895,
+    " earliest"
+   ],
+   [
+    4.959,
+    " E"
+   ],
+   [
+    5.024,
+    "CG"
+   ],
+   [
+    5.087,
+    " change"
+   ],
+   [
+    5.151,
+    " in"
+   ],
+   [
+    5.219,
+    " hyper"
+   ],
+   [
+    5.288,
+    "k"
+   ],
+   [
+    5.353,
+    "ala"
+   ],
+   [
+    5.416,
+    "emia"
+   ],
+   [
+    5.478,
+    " because"
+   ],
+   [
+    5.541,
+    " elev"
+   ],
+   [
+    5.604,
+    "ated"
+   ],
+   [
+    5.667,
+    " pot"
+   ],
+   [
+    5.732,
+    "ass"
+   ],
+   [
+    5.797,
+    "ium"
+   ],
+   [
+    5.862,
+    " levels"
+   ],
+   [
+    5.926,
+    " directly"
+   ],
+   [
+    5.99,
+    " affect"
+   ],
+   [
+    6.054,
+    " the"
+   ],
+   [
+    6.117,
+    " rep"
+   ],
+   [
+    6.182,
+    "olar"
+   ],
+   [
+    6.245,
+    "ization"
+   ],
+   [
+    6.31,
+    " phase"
+   ],
+   [
+    6.375,
+    " of"
+   ],
+   [
+    6.441,
+    " the"
+   ],
+   [
+    6.507,
+    " card"
+   ],
+   [
+    6.573,
+    "iac"
+   ],
+   [
+    6.635,
+    " cycle"
+   ],
+   [
+    6.698,
+    ","
+   ],
+   [
+    6.763,
+    " leading"
+   ],
+   [
+    6.826,
+    " to"
+   ],
+   [
+    6.889,
+    " these"
+   ],
+   [
+    6.953,
+    " characteristic"
+   ],
+   [
+    7.016,
+    " T"
+   ],
+   [
+    7.079,
+    " wave"
+   ],
+   [
+    7.142,
+    " alter"
+   ],
+   [
+    7.207,
+    "ations"
+   ],
+   [
+    7.274,
+    "."
+   ],
+   [
+    7.338,
+    " This"
+   ],
+   [
+    7.4,
+    " occurs"
+   ],
+   [
+    7.462,
+    " before"
+   ],
+   [
+    7.526,
+    " more"
+   ],
+   [
+    7.588,
+    " severe"
+   ],
+   [
+    7.651,
+    " changes"
+   ],
+   [
+    7.715,
+    " like"
+   ],
+   [
+    7.779,
+    " ST"
+   ],
+   [
+    7.844,
+    "-"
+   ],
+   [
+    7.909,
+    "segment"
+   ],
+   [
+    7.973,
+    " de"
+   ],
+   [
+    8.037,
+    "pression"
+   ],
+   [
+    8.102,
+    " or"
+   ],
+   [
+    8.167,
+    " arr"
+   ],
+   [
+    8.231,
+    "h"
+   ],
+   [
+    8.296,
+    "yth"
+   ],
+   [
+    8.36,
+    "mi"
+   ],
+   [
+    8.423,
+    "as"
+   ],
+   [
+    8.486,
+    ","
+   ],
+   [
+    8.55,
+    " making"
+   ],
+   [
+    8.613,
+    " it"
+   ],
+   [
+    8.677,
+    " a"
+   ],
+   [
+    8.742,
+    " critical"
+   ],
+   [
+    8.805,
+    " early"
+   ],
+   [
+    8.869,
+    " indicator"
+   ],
+   [
+    8.932,
+    " for"
+   ],
+   [
+    8.996,
+    " inter"
+   ],
+   [
+    9.061,
+    "vention"
+   ],
+   [
+    9.127,
+    "."
+   ]
+  ],
+  "pred": "A",
+  "probs": {
+   "A": 0.8966548728641702,
+   "B": 0.00579248036613475,
+   "C": 0.09656427141391803,
+   "D": 0.000988375355776995
+  },
+  "answer_t": 1.891,
+  "total_t": 9.254,
+  "rationale": "Tall peaked T waves are often the earliest ECG change in hyperkalaemia because elevated potassium levels directly affect the repolarization phase of the cardiac cycle, leading to these characteristic T wave alterations. This occurs before more severe changes like ST-segment depression or arrhythmias, making it a critical early indicator for intervention."
+ },
+ "id": "hyperk",
+ "name": "Hyperkalaemia ECG",
+ "hardware": "HF Space cpu-upgrade (8 vCPU)",
+ "space": "Rik0411/medproqa",
+ "recorded_at": "2026-12-01T20:01:56+00:00"
+}

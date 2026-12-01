@@ -1,0 +1,807 @@
+{
+ "question": "Type I (immediate) hypersensitivity reactions are mediated mainly by:",
+ "options": {
+  "A": "IgG",
+  "B": "IgM",
+  "C": "IgE",
+  "D": "IgA"
+ },
+ "correct": "C",
+ "ft": {
+  "chunks": [
+   [
+    4.087,
+    "Ig"
+   ],
+   [
+    4.22,
+    "M"
+   ],
+   [
+    4.301,
+    " is"
+   ],
+   [
+    4.382,
+    " not"
+   ],
+   [
+    4.461,
+    " the"
+   ],
+   [
+    4.54,
+    " primary"
+   ],
+   [
+    4.619,
+    " medi"
+   ],
+   [
+    4.7,
+    "ator"
+   ],
+   [
+    4.774,
+    " of"
+   ],
+   [
+    4.848,
+    " Type"
+   ],
+   [
+    4.921,
+    " I"
+   ],
+   [
+    4.994,
+    " hyp"
+   ],
+   [
+    5.067,
+    "ers"
+   ],
+   [
+    5.144,
+    "ens"
+   ],
+   [
+    5.22,
+    "itivity"
+   ],
+   [
+    5.296,
+    " re"
+   ],
+   [
+    5.373,
+    "actions"
+   ],
+   [
+    5.454,
+    ";"
+   ],
+   [
+    5.526,
+    " Ig"
+   ],
+   [
+    5.598,
+    "E"
+   ],
+   [
+    5.672,
+    " is"
+   ],
+   [
+    5.75,
+    " the"
+   ],
+   [
+    5.826,
+    " correct"
+   ],
+   [
+    5.896,
+    " answer"
+   ],
+   [
+    5.967,
+    "."
+   ],
+   [
+    6.041,
+    " Ig"
+   ],
+   [
+    6.111,
+    "E"
+   ],
+   [
+    6.182,
+    " ant"
+   ],
+   [
+    6.255,
+    "ib"
+   ],
+   [
+    6.328,
+    "od"
+   ],
+   [
+    6.398,
+    "ies"
+   ],
+   [
+    6.468,
+    " bind"
+   ],
+   [
+    6.538,
+    " to"
+   ],
+   [
+    6.608,
+    " m"
+   ],
+   [
+    6.678,
+    "ast"
+   ],
+   [
+    6.753,
+    " cells"
+   ],
+   [
+    6.821,
+    " and"
+   ],
+   [
+    6.889,
+    " bas"
+   ],
+   [
+    6.958,
+    "oph"
+   ],
+   [
+    7.026,
+    "ils"
+   ],
+   [
+    7.094,
+    ","
+   ],
+   [
+    7.162,
+    " leading"
+   ],
+   [
+    7.231,
+    " to"
+   ],
+   [
+    7.299,
+    " their"
+   ],
+   [
+    7.372,
+    " de"
+   ],
+   [
+    7.442,
+    "gr"
+   ],
+   [
+    7.513,
+    "an"
+   ],
+   [
+    7.587,
+    "ulation"
+   ],
+   [
+    7.657,
+    " and"
+   ],
+   [
+    7.726,
+    " the"
+   ],
+   [
+    7.796,
+    " release"
+   ],
+   [
+    7.865,
+    " of"
+   ],
+   [
+    7.934,
+    " hist"
+   ],
+   [
+    8.002,
+    "am"
+   ],
+   [
+    8.08,
+    "ine"
+   ],
+   [
+    8.151,
+    " and"
+   ],
+   [
+    8.22,
+    " other"
+   ],
+   [
+    8.29,
+    " medi"
+   ],
+   [
+    8.365,
+    "ators"
+   ],
+   [
+    8.44,
+    " upon"
+   ],
+   [
+    8.514,
+    " expos"
+   ],
+   [
+    8.588,
+    "ure"
+   ],
+   [
+    8.661,
+    " to"
+   ],
+   [
+    8.739,
+    " an"
+   ],
+   [
+    8.811,
+    " aller"
+   ],
+   [
+    8.882,
+    "gen"
+   ],
+   [
+    8.955,
+    ","
+   ],
+   [
+    9.025,
+    " which"
+   ],
+   [
+    9.095,
+    " is"
+   ],
+   [
+    9.165,
+    " characteristic"
+   ],
+   [
+    9.237,
+    " of"
+   ],
+   [
+    9.31,
+    " Type"
+   ],
+   [
+    9.392,
+    " I"
+   ],
+   [
+    9.464,
+    " hyp"
+   ],
+   [
+    9.536,
+    "ers"
+   ],
+   [
+    9.607,
+    "ens"
+   ],
+   [
+    9.678,
+    "itivity"
+   ],
+   [
+    9.748,
+    "."
+   ],
+   [
+    9.82,
+    " Ig"
+   ],
+   [
+    9.891,
+    "M"
+   ],
+   [
+    9.961,
+    " is"
+   ],
+   [
+    10.031,
+    " mainly"
+   ],
+   [
+    10.105,
+    " involved"
+   ],
+   [
+    10.18,
+    " in"
+   ],
+   [
+    10.254,
+    " the"
+   ],
+   [
+    10.327,
+    " activation"
+   ],
+   [
+    10.402,
+    " of"
+   ],
+   [
+    10.478,
+    " the"
+   ],
+   [
+    10.55,
+    " complement"
+   ],
+   [
+    10.621,
+    " system"
+   ],
+   [
+    10.701,
+    " and"
+   ],
+   [
+    10.774,
+    " is"
+   ],
+   [
+    10.848,
+    " not"
+   ],
+   [
+    10.919,
+    " typically"
+   ],
+   [
+    10.989,
+    " associated"
+   ],
+   [
+    11.06,
+    " with"
+   ],
+   [
+    11.13,
+    " immediate"
+   ],
+   [
+    11.201,
+    " hyp"
+   ],
+   [
+    11.276,
+    "ers"
+   ],
+   [
+    11.349,
+    "ens"
+   ],
+   [
+    11.431,
+    "itivity"
+   ],
+   [
+    11.501,
+    " re"
+   ],
+   [
+    11.571,
+    "actions"
+   ],
+   [
+    11.642,
+    "."
+   ]
+  ],
+  "pred": "B",
+  "probs": {
+   "A": 0.02348442131020838,
+   "B": 0.8415329909573667,
+   "C": 0.13498070388183447,
+   "D": 1.8838505905135813e-06
+  },
+  "answer_t": 1.788,
+  "total_t": 11.783,
+  "rationale": "IgM is not the primary mediator of Type I hypersensitivity reactions; IgE is the correct answer. IgE antibodies bind to mast cells and basophils, leading to their degranulation and the release of histamine and other mediators upon exposure to an allergen, which is characteristic of Type I hypersensitivity. IgM is mainly involved in the activation of the complement system and is not typically associated with immediate hypersensitivity reactions."
+ },
+ "base": {
+  "chunks": [
+   [
+    4.395,
+    "Ig"
+   ],
+   [
+    4.47,
+    "E"
+   ],
+   [
+    4.532,
+    " is"
+   ],
+   [
+    4.595,
+    " the"
+   ],
+   [
+    4.656,
+    " correct"
+   ],
+   [
+    4.716,
+    " answer"
+   ],
+   [
+    4.775,
+    " because"
+   ],
+   [
+    4.834,
+    " it"
+   ],
+   [
+    4.893,
+    " is"
+   ],
+   [
+    4.952,
+    " the"
+   ],
+   [
+    5.01,
+    " imm"
+   ],
+   [
+    5.069,
+    "un"
+   ],
+   [
+    5.128,
+    "og"
+   ],
+   [
+    5.187,
+    "lob"
+   ],
+   [
+    5.246,
+    "ul"
+   ],
+   [
+    5.304,
+    "in"
+   ],
+   [
+    5.363,
+    " primarily"
+   ],
+   [
+    5.422,
+    " responsible"
+   ],
+   [
+    5.481,
+    " for"
+   ],
+   [
+    5.541,
+    " Type"
+   ],
+   [
+    5.603,
+    " I"
+   ],
+   [
+    5.664,
+    " hyp"
+   ],
+   [
+    5.724,
+    "ers"
+   ],
+   [
+    5.782,
+    "ens"
+   ],
+   [
+    5.841,
+    "itivity"
+   ],
+   [
+    5.9,
+    " re"
+   ],
+   [
+    5.958,
+    "actions"
+   ],
+   [
+    6.016,
+    "."
+   ],
+   [
+    6.074,
+    " Upon"
+   ],
+   [
+    6.133,
+    " first"
+   ],
+   [
+    6.191,
+    " expos"
+   ],
+   [
+    6.25,
+    "ure"
+   ],
+   [
+    6.319,
+    " to"
+   ],
+   [
+    6.411,
+    " an"
+   ],
+   [
+    6.47,
+    " aller"
+   ],
+   [
+    6.529,
+    "gen"
+   ],
+   [
+    6.589,
+    ","
+   ],
+   [
+    6.65,
+    " Ig"
+   ],
+   [
+    6.711,
+    "E"
+   ],
+   [
+    6.771,
+    " ant"
+   ],
+   [
+    6.83,
+    "ib"
+   ],
+   [
+    6.888,
+    "od"
+   ],
+   [
+    6.949,
+    "ies"
+   ],
+   [
+    7.007,
+    " bind"
+   ],
+   [
+    7.066,
+    " to"
+   ],
+   [
+    7.126,
+    " m"
+   ],
+   [
+    7.223,
+    "ast"
+   ],
+   [
+    7.283,
+    " cells"
+   ],
+   [
+    7.343,
+    " and"
+   ],
+   [
+    7.401,
+    " bas"
+   ],
+   [
+    7.459,
+    "oph"
+   ],
+   [
+    7.519,
+    "ils"
+   ],
+   [
+    7.578,
+    ","
+   ],
+   [
+    7.636,
+    " and"
+   ],
+   [
+    7.694,
+    " upon"
+   ],
+   [
+    7.752,
+    " re"
+   ],
+   [
+    7.817,
+    "-"
+   ],
+   [
+    7.88,
+    "ex"
+   ],
+   [
+    7.943,
+    "pos"
+   ],
+   [
+    8.001,
+    "ure"
+   ],
+   [
+    8.06,
+    ","
+   ],
+   [
+    8.153,
+    " they"
+   ],
+   [
+    8.215,
+    " trigger"
+   ],
+   [
+    8.273,
+    " these"
+   ],
+   [
+    8.332,
+    " cells"
+   ],
+   [
+    8.391,
+    " to"
+   ],
+   [
+    8.451,
+    " release"
+   ],
+   [
+    8.51,
+    " hist"
+   ],
+   [
+    8.57,
+    "am"
+   ],
+   [
+    8.629,
+    "ine"
+   ],
+   [
+    8.688,
+    " and"
+   ],
+   [
+    8.746,
+    " other"
+   ],
+   [
+    8.816,
+    " infl"
+   ],
+   [
+    8.875,
+    "am"
+   ],
+   [
+    8.933,
+    "mat"
+   ],
+   [
+    8.991,
+    "ory"
+   ],
+   [
+    9.049,
+    " medi"
+   ],
+   [
+    9.107,
+    "ators"
+   ],
+   [
+    9.165,
+    ","
+   ],
+   [
+    9.223,
+    " leading"
+   ],
+   [
+    9.282,
+    " to"
+   ],
+   [
+    9.341,
+    " all"
+   ],
+   [
+    9.399,
+    "erg"
+   ],
+   [
+    9.463,
+    "ic"
+   ],
+   [
+    9.533,
+    " sympt"
+   ],
+   [
+    9.592,
+    "oms"
+   ],
+   [
+    9.651,
+    "."
+   ]
+  ],
+  "pred": "C",
+  "probs": {
+   "A": 0.00039185571400770223,
+   "B": 0.00016723816489749887,
+   "C": 0.9993774720344287,
+   "D": 6.343408666600544e-05
+  },
+  "answer_t": 2.196,
+  "total_t": 9.71,
+  "rationale": "IgE is the correct answer because it is the immunoglobulin primarily responsible for Type I hypersensitivity reactions. Upon first exposure to an allergen, IgE antibodies bind to mast cells and basophils, and upon re-exposure, they trigger these cells to release histamine and other inflammatory mediators, leading to allergic symptoms."
+ },
+ "id": "type1",
+ "name": "Hypersensitivity",
+ "hardware": "HF Space cpu-upgrade (8 vCPU)",
+ "space": "Rik0411/medproqa",
+ "recorded_at": "2026-12-01T20:00:01+00:00"
+}

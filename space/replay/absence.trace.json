@@ -1,0 +1,755 @@
+{
+ "question": "Which drug is a first-line treatment for childhood absence seizures?",
+ "options": {
+  "A": "Carbamazepine",
+  "B": "Ethosuximide",
+  "C": "Phenytoin",
+  "D": "Gabapentin"
+ },
+ "correct": "B",
+ "ft": {
+  "chunks": [
+   [
+    4.854,
+    "Car"
+   ],
+   [
+    5.003,
+    "b"
+   ],
+   [
+    5.076,
+    "am"
+   ],
+   [
+    5.147,
+    "az"
+   ],
+   [
+    5.218,
+    "ep"
+   ],
+   [
+    5.289,
+    "ine"
+   ],
+   [
+    5.359,
+    " is"
+   ],
+   [
+    5.428,
+    " a"
+   ],
+   [
+    5.498,
+    " first"
+   ],
+   [
+    5.568,
+    "-"
+   ],
+   [
+    5.642,
+    "line"
+   ],
+   [
+    5.716,
+    " treatment"
+   ],
+   [
+    5.787,
+    " for"
+   ],
+   [
+    5.859,
+    " child"
+   ],
+   [
+    5.93,
+    "hood"
+   ],
+   [
+    6.001,
+    " absence"
+   ],
+   [
+    6.072,
+    " se"
+   ],
+   [
+    6.142,
+    "iz"
+   ],
+   [
+    6.213,
+    "ures"
+   ],
+   [
+    6.284,
+    " because"
+   ],
+   [
+    6.357,
+    " it"
+   ],
+   [
+    6.433,
+    " specifically"
+   ],
+   [
+    6.502,
+    " targets"
+   ],
+   [
+    6.572,
+    " and"
+   ],
+   [
+    6.643,
+    " stabil"
+   ],
+   [
+    6.712,
+    "izes"
+   ],
+   [
+    6.782,
+    " the"
+   ],
+   [
+    6.85,
+    " neur"
+   ],
+   [
+    6.925,
+    "onal"
+   ],
+   [
+    6.999,
+    " memb"
+   ],
+   [
+    7.073,
+    "rane"
+   ],
+   [
+    7.148,
+    ","
+   ],
+   [
+    7.223,
+    " reducing"
+   ],
+   [
+    7.297,
+    " the"
+   ],
+   [
+    7.37,
+    " rapid"
+   ],
+   [
+    7.439,
+    " firing"
+   ],
+   [
+    7.513,
+    " of"
+   ],
+   [
+    7.583,
+    " neur"
+   ],
+   [
+    7.654,
+    "ons"
+   ],
+   [
+    7.723,
+    " that"
+   ],
+   [
+    7.791,
+    " character"
+   ],
+   [
+    7.862,
+    "izes"
+   ],
+   [
+    7.932,
+    " absence"
+   ],
+   [
+    8.006,
+    " se"
+   ],
+   [
+    8.076,
+    "iz"
+   ],
+   [
+    8.145,
+    "ures"
+   ],
+   [
+    8.215,
+    "."
+   ],
+   [
+    8.285,
+    " Eth"
+   ],
+   [
+    8.354,
+    "os"
+   ],
+   [
+    8.424,
+    "ux"
+   ],
+   [
+    8.494,
+    "im"
+   ],
+   [
+    8.564,
+    "ide"
+   ],
+   [
+    8.635,
+    ","
+   ],
+   [
+    8.705,
+    " while"
+   ],
+   [
+    8.774,
+    " effective"
+   ],
+   [
+    8.843,
+    " for"
+   ],
+   [
+    8.912,
+    " absence"
+   ],
+   [
+    8.981,
+    " se"
+   ],
+   [
+    9.05,
+    "iz"
+   ],
+   [
+    9.118,
+    "ures"
+   ],
+   [
+    9.188,
+    ","
+   ],
+   [
+    9.258,
+    " is"
+   ],
+   [
+    9.328,
+    " not"
+   ],
+   [
+    9.402,
+    " typically"
+   ],
+   [
+    9.475,
+    " the"
+   ],
+   [
+    9.552,
+    " first"
+   ],
+   [
+    9.624,
+    " choice"
+   ],
+   [
+    9.696,
+    " due"
+   ],
+   [
+    9.764,
+    " to"
+   ],
+   [
+    9.833,
+    " its"
+   ],
+   [
+    9.903,
+    " side"
+   ],
+   [
+    9.975,
+    " effect"
+   ],
+   [
+    10.046,
+    " profile"
+   ],
+   [
+    10.122,
+    " and"
+   ],
+   [
+    10.194,
+    " the"
+   ],
+   [
+    10.264,
+    " fact"
+   ],
+   [
+    10.335,
+    " that"
+   ],
+   [
+    10.406,
+    " it"
+   ],
+   [
+    10.477,
+    " is"
+   ],
+   [
+    10.548,
+    " more"
+   ],
+   [
+    10.618,
+    " commonly"
+   ],
+   [
+    10.687,
+    " used"
+   ],
+   [
+    10.756,
+    " for"
+   ],
+   [
+    10.835,
+    " generalized"
+   ],
+   [
+    10.903,
+    " t"
+   ],
+   [
+    10.972,
+    "onic"
+   ],
+   [
+    11.039,
+    "-"
+   ],
+   [
+    11.108,
+    "cl"
+   ],
+   [
+    11.182,
+    "onic"
+   ],
+   [
+    11.255,
+    " se"
+   ],
+   [
+    11.325,
+    "iz"
+   ],
+   [
+    11.396,
+    "ures"
+   ],
+   [
+    11.473,
+    "."
+   ]
+  ],
+  "pred": "A",
+  "probs": {
+   "A": 0.668683421659216,
+   "B": 0.3229017970067891,
+   "C": 0.008413725978221483,
+   "D": 1.0553557733505798e-06
+  },
+  "answer_t": 2.446,
+  "total_t": 11.616,
+  "rationale": "Carbamazepine is a first-line treatment for childhood absence seizures because it specifically targets and stabilizes the neuronal membrane, reducing the rapid firing of neurons that characterizes absence seizures. Ethosuximide, while effective for absence seizures, is not typically the first choice due to its side effect profile and the fact that it is more commonly used for generalized tonic-clonic seizures."
+ },
+ "base": {
+  "chunks": [
+   [
+    4.532,
+    "E"
+   ],
+   [
+    4.638,
+    "th"
+   ],
+   [
+    4.698,
+    "os"
+   ],
+   [
+    4.756,
+    "ux"
+   ],
+   [
+    4.817,
+    "im"
+   ],
+   [
+    4.881,
+    "ide"
+   ],
+   [
+    4.946,
+    " is"
+   ],
+   [
+    5.011,
+    " the"
+   ],
+   [
+    5.074,
+    " first"
+   ],
+   [
+    5.137,
+    "-"
+   ],
+   [
+    5.201,
+    "line"
+   ],
+   [
+    5.264,
+    " treatment"
+   ],
+   [
+    5.324,
+    " for"
+   ],
+   [
+    5.382,
+    " child"
+   ],
+   [
+    5.441,
+    "hood"
+   ],
+   [
+    5.504,
+    " absence"
+   ],
+   [
+    5.567,
+    " se"
+   ],
+   [
+    5.63,
+    "iz"
+   ],
+   [
+    5.688,
+    "ures"
+   ],
+   [
+    5.747,
+    " because"
+   ],
+   [
+    5.805,
+    " it"
+   ],
+   [
+    5.863,
+    " specifically"
+   ],
+   [
+    5.921,
+    " targets"
+   ],
+   [
+    5.982,
+    " the"
+   ],
+   [
+    6.043,
+    " T"
+   ],
+   [
+    6.104,
+    "-"
+   ],
+   [
+    6.165,
+    "type"
+   ],
+   [
+    6.232,
+    " calci"
+   ],
+   [
+    6.294,
+    "um"
+   ],
+   [
+    6.354,
+    " channels"
+   ],
+   [
+    6.416,
+    ","
+   ],
+   [
+    6.475,
+    " which"
+   ],
+   [
+    6.534,
+    " are"
+   ],
+   [
+    6.594,
+    " believed"
+   ],
+   [
+    6.653,
+    " to"
+   ],
+   [
+    6.712,
+    " play"
+   ],
+   [
+    6.772,
+    " a"
+   ],
+   [
+    6.831,
+    " key"
+   ],
+   [
+    6.89,
+    " role"
+   ],
+   [
+    6.949,
+    " in"
+   ],
+   [
+    7.011,
+    " the"
+   ],
+   [
+    7.071,
+    " generation"
+   ],
+   [
+    7.131,
+    " of"
+   ],
+   [
+    7.191,
+    " these"
+   ],
+   [
+    7.25,
+    " se"
+   ],
+   [
+    7.31,
+    "iz"
+   ],
+   [
+    7.369,
+    "ures"
+   ],
+   [
+    7.433,
+    "."
+   ],
+   [
+    7.493,
+    " Un"
+   ],
+   [
+    7.553,
+    "like"
+   ],
+   [
+    7.613,
+    " other"
+   ],
+   [
+    7.674,
+    " ant"
+   ],
+   [
+    7.732,
+    "ie"
+   ],
+   [
+    7.795,
+    "p"
+   ],
+   [
+    7.859,
+    "ile"
+   ],
+   [
+    7.923,
+    "ptic"
+   ],
+   [
+    7.986,
+    " dru"
+   ],
+   [
+    8.044,
+    "gs"
+   ],
+   [
+    8.103,
+    ","
+   ],
+   [
+    8.166,
+    " it"
+   ],
+   [
+    8.226,
+    " has"
+   ],
+   [
+    8.285,
+    " a"
+   ],
+   [
+    8.344,
+    " good"
+   ],
+   [
+    8.404,
+    " safety"
+   ],
+   [
+    8.462,
+    " profile"
+   ],
+   [
+    8.523,
+    " and"
+   ],
+   [
+    8.582,
+    " is"
+   ],
+   [
+    8.64,
+    " effective"
+   ],
+   [
+    8.699,
+    " in"
+   ],
+   [
+    8.757,
+    " reducing"
+   ],
+   [
+    8.816,
+    " the"
+   ],
+   [
+    8.874,
+    " frequency"
+   ],
+   [
+    8.933,
+    " of"
+   ],
+   [
+    8.995,
+    " absence"
+   ],
+   [
+    9.058,
+    " se"
+   ],
+   [
+    9.119,
+    "iz"
+   ],
+   [
+    9.178,
+    "ures"
+   ],
+   [
+    9.237,
+    " without"
+   ],
+   [
+    9.296,
+    " causing"
+   ],
+   [
+    9.357,
+    " significant"
+   ],
+   [
+    9.42,
+    " side"
+   ],
+   [
+    9.478,
+    " effects"
+   ],
+   [
+    9.54,
+    " in"
+   ],
+   [
+    9.612,
+    " children"
+   ],
+   [
+    9.695,
+    "."
+   ]
+  ],
+  "pred": "B",
+  "probs": {
+   "A": 0.001321977996425008,
+   "B": 0.9984045112452021,
+   "C": 0.00019195075174286908,
+   "D": 8.156000662994685e-05
+  },
+  "answer_t": 2.22,
+  "total_t": 9.754,
+  "rationale": "Ethosuximide is the first-line treatment for childhood absence seizures because it specifically targets the T-type calcium channels, which are believed to play a key role in the generation of these seizures. Unlike other antiepileptic drugs, it has a good safety profile and is effective in reducing the frequency of absence seizures without causing significant side effects in children."
+ },
+ "id": "absence",
+ "name": "Absence seizures",
+ "hardware": "HF Space cpu-upgrade (8 vCPU)",
+ "space": "Rik0411/medproqa",
+ "recorded_at": "2026-12-01T19:59:19+00:00"
+}

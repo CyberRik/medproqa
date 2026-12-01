@@ -1,0 +1,771 @@
+{
+ "question": "What is the first-line drug for the treatment of anaphylaxis?",
+ "options": {
+  "A": "Intramuscular adrenaline",
+  "B": "Oral antihistamine",
+  "C": "Intravenous hydrocortisone",
+  "D": "Nebulised salbutamol"
+ },
+ "correct": "A",
+ "ft": {
+  "chunks": [
+   [
+    6.203,
+    "Ad"
+   ],
+   [
+    6.293,
+    "ren"
+   ],
+   [
+    6.364,
+    "al"
+   ],
+   [
+    6.434,
+    "ine"
+   ],
+   [
+    6.508,
+    " is"
+   ],
+   [
+    6.585,
+    " the"
+   ],
+   [
+    6.656,
+    " first"
+   ],
+   [
+    6.725,
+    "-"
+   ],
+   [
+    6.795,
+    "line"
+   ],
+   [
+    6.865,
+    " treatment"
+   ],
+   [
+    6.936,
+    " for"
+   ],
+   [
+    7.012,
+    " an"
+   ],
+   [
+    7.085,
+    "ap"
+   ],
+   [
+    7.158,
+    "hy"
+   ],
+   [
+    7.235,
+    "la"
+   ],
+   [
+    7.312,
+    "xis"
+   ],
+   [
+    7.387,
+    " because"
+   ],
+   [
+    7.46,
+    " it"
+   ],
+   [
+    7.535,
+    " rapidly"
+   ],
+   [
+    7.61,
+    " counter"
+   ],
+   [
+    7.686,
+    "act"
+   ],
+   [
+    7.759,
+    "s"
+   ],
+   [
+    7.83,
+    " the"
+   ],
+   [
+    7.9,
+    " severe"
+   ],
+   [
+    7.974,
+    " all"
+   ],
+   [
+    8.053,
+    "erg"
+   ],
+   [
+    8.13,
+    "ic"
+   ],
+   [
+    8.204,
+    " reaction"
+   ],
+   [
+    8.275,
+    " by"
+   ],
+   [
+    8.345,
+    " con"
+   ],
+   [
+    8.422,
+    "str"
+   ],
+   [
+    8.507,
+    "ict"
+   ],
+   [
+    8.618,
+    "ing"
+   ],
+   [
+    8.69,
+    " blood"
+   ],
+   [
+    8.777,
+    " vessels"
+   ],
+   [
+    8.884,
+    ","
+   ],
+   [
+    8.995,
+    " increasing"
+   ],
+   [
+    9.097,
+    " blood"
+   ],
+   [
+    9.209,
+    " pressure"
+   ],
+   [
+    9.306,
+    ","
+   ],
+   [
+    9.415,
+    " and"
+   ],
+   [
+    9.513,
+    " relax"
+   ],
+   [
+    9.629,
+    "ing"
+   ],
+   [
+    9.774,
+    " the"
+   ],
+   [
+    9.848,
+    " mus"
+   ],
+   [
+    9.919,
+    "cles"
+   ],
+   [
+    9.993,
+    " in"
+   ],
+   [
+    10.078,
+    " the"
+   ],
+   [
+    10.15,
+    " air"
+   ],
+   [
+    10.223,
+    "ways"
+   ],
+   [
+    10.306,
+    ","
+   ],
+   [
+    10.378,
+    " which"
+   ],
+   [
+    10.451,
+    " helps"
+   ],
+   [
+    10.56,
+    " to"
+   ],
+   [
+    10.634,
+    " alle"
+   ],
+   [
+    10.708,
+    "vi"
+   ],
+   [
+    10.789,
+    "ate"
+   ],
+   [
+    10.884,
+    " breath"
+   ],
+   [
+    10.957,
+    "ing"
+   ],
+   [
+    11.03,
+    " difficulties"
+   ],
+   [
+    11.131,
+    " and"
+   ],
+   [
+    11.202,
+    " reduce"
+   ],
+   [
+    11.3,
+    " sw"
+   ],
+   [
+    11.373,
+    "elling"
+   ],
+   [
+    11.444,
+    "."
+   ],
+   [
+    11.548,
+    " Its"
+   ],
+   [
+    11.624,
+    " immediate"
+   ],
+   [
+    11.699,
+    " action"
+   ],
+   [
+    11.809,
+    " is"
+   ],
+   [
+    11.884,
+    " cru"
+   ],
+   [
+    11.96,
+    "cial"
+   ],
+   [
+    12.052,
+    " in"
+   ],
+   [
+    12.133,
+    " revers"
+   ],
+   [
+    12.229,
+    "ing"
+   ],
+   [
+    12.314,
+    " the"
+   ],
+   [
+    12.409,
+    " life"
+   ],
+   [
+    12.494,
+    "-"
+   ],
+   [
+    12.564,
+    "th"
+   ],
+   [
+    12.66,
+    "re"
+   ],
+   [
+    12.741,
+    "aten"
+   ],
+   [
+    12.819,
+    "ing"
+   ],
+   [
+    12.893,
+    " sympt"
+   ],
+   [
+    12.964,
+    "oms"
+   ],
+   [
+    13.036,
+    " of"
+   ],
+   [
+    13.105,
+    " an"
+   ],
+   [
+    13.176,
+    "ap"
+   ],
+   [
+    13.246,
+    "hy"
+   ],
+   [
+    13.316,
+    "la"
+   ],
+   [
+    13.387,
+    "xis"
+   ],
+   [
+    13.462,
+    "."
+   ]
+  ],
+  "pred": "A",
+  "probs": {
+   "A": 0.9912336171325896,
+   "B": 0.0038568960231976897,
+   "C": 0.00490890434983277,
+   "D": 5.824943800582972e-07
+  },
+  "answer_t": 2.3,
+  "total_t": 13.611,
+  "rationale": "Adrenaline is the first-line treatment for anaphylaxis because it rapidly counteracts the severe allergic reaction by constricting blood vessels, increasing blood pressure, and relaxing the muscles in the airways, which helps to alleviate breathing difficulties and reduce swelling. Its immediate action is crucial in reversing the life-threatening symptoms of anaphylaxis."
+ },
+ "base": {
+  "chunks": [
+   [
+    5.897,
+    "Ad"
+   ],
+   [
+    6.063,
+    "ren"
+   ],
+   [
+    6.123,
+    "al"
+   ],
+   [
+    6.184,
+    "ine"
+   ],
+   [
+    6.244,
+    " ("
+   ],
+   [
+    6.305,
+    "ep"
+   ],
+   [
+    6.368,
+    "ine"
+   ],
+   [
+    6.433,
+    "phr"
+   ],
+   [
+    6.496,
+    "ine"
+   ],
+   [
+    6.558,
+    ")"
+   ],
+   [
+    6.62,
+    " is"
+   ],
+   [
+    6.681,
+    " the"
+   ],
+   [
+    6.742,
+    " first"
+   ],
+   [
+    6.802,
+    "-"
+   ],
+   [
+    6.863,
+    "line"
+   ],
+   [
+    6.925,
+    " treatment"
+   ],
+   [
+    6.985,
+    " for"
+   ],
+   [
+    7.046,
+    " an"
+   ],
+   [
+    7.108,
+    "ap"
+   ],
+   [
+    7.169,
+    "hy"
+   ],
+   [
+    7.233,
+    "la"
+   ],
+   [
+    7.295,
+    "xis"
+   ],
+   [
+    7.357,
+    " because"
+   ],
+   [
+    7.447,
+    " it"
+   ],
+   [
+    7.511,
+    " rapidly"
+   ],
+   [
+    7.572,
+    " counter"
+   ],
+   [
+    7.636,
+    "act"
+   ],
+   [
+    7.698,
+    "s"
+   ],
+   [
+    7.761,
+    " the"
+   ],
+   [
+    7.823,
+    " severe"
+   ],
+   [
+    7.884,
+    " all"
+   ],
+   [
+    7.948,
+    "erg"
+   ],
+   [
+    8.013,
+    "ic"
+   ],
+   [
+    8.077,
+    " reaction"
+   ],
+   [
+    8.143,
+    " by"
+   ],
+   [
+    8.208,
+    " con"
+   ],
+   [
+    8.273,
+    "str"
+   ],
+   [
+    8.337,
+    "ict"
+   ],
+   [
+    8.402,
+    "ing"
+   ],
+   [
+    8.463,
+    " blood"
+   ],
+   [
+    8.525,
+    " vessels"
+   ],
+   [
+    8.587,
+    ","
+   ],
+   [
+    8.648,
+    " increasing"
+   ],
+   [
+    8.708,
+    " blood"
+   ],
+   [
+    8.771,
+    " pressure"
+   ],
+   [
+    8.835,
+    ","
+   ],
+   [
+    8.9,
+    " and"
+   ],
+   [
+    8.96,
+    " relax"
+   ],
+   [
+    9.022,
+    "ing"
+   ],
+   [
+    9.109,
+    " the"
+   ],
+   [
+    9.177,
+    " mus"
+   ],
+   [
+    9.237,
+    "cles"
+   ],
+   [
+    9.298,
+    " in"
+   ],
+   [
+    9.366,
+    " the"
+   ],
+   [
+    9.453,
+    " air"
+   ],
+   [
+    9.514,
+    "ways"
+   ],
+   [
+    9.576,
+    ","
+   ],
+   [
+    9.638,
+    " which"
+   ],
+   [
+    9.7,
+    " helps"
+   ],
+   [
+    9.76,
+    " to"
+   ],
+   [
+    9.843,
+    " alle"
+   ],
+   [
+    9.905,
+    "vi"
+   ],
+   [
+    9.967,
+    "ate"
+   ],
+   [
+    10.028,
+    " breath"
+   ],
+   [
+    10.091,
+    "ing"
+   ],
+   [
+    10.153,
+    " difficulties"
+   ],
+   [
+    10.214,
+    " and"
+   ],
+   [
+    10.275,
+    " circul"
+   ],
+   [
+    10.337,
+    "atory"
+   ],
+   [
+    10.399,
+    " collapse"
+   ],
+   [
+    10.462,
+    "."
+   ],
+   [
+    10.526,
+    " Its"
+   ],
+   [
+    10.587,
+    " immediate"
+   ],
+   [
+    10.647,
+    " administration"
+   ],
+   [
+    10.707,
+    " is"
+   ],
+   [
+    10.768,
+    " cru"
+   ],
+   [
+    10.828,
+    "cial"
+   ],
+   [
+    10.89,
+    " for"
+   ],
+   [
+    10.955,
+    " prevent"
+   ],
+   [
+    11.02,
+    "ing"
+   ],
+   [
+    11.084,
+    " pro"
+   ],
+   [
+    11.145,
+    "gression"
+   ],
+   [
+    11.205,
+    " to"
+   ],
+   [
+    11.265,
+    " life"
+   ],
+   [
+    11.326,
+    "-"
+   ],
+   [
+    11.388,
+    "th"
+   ],
+   [
+    11.448,
+    "re"
+   ],
+   [
+    11.509,
+    "aten"
+   ],
+   [
+    11.57,
+    "ing"
+   ],
+   [
+    11.637,
+    " sympt"
+   ],
+   [
+    11.697,
+    "oms"
+   ],
+   [
+    11.757,
+    "."
+   ]
+  ],
+  "pred": "A",
+  "probs": {
+   "A": 0.9992868658579712,
+   "B": 0.0003596806235703125,
+   "C": 0.00021681744774602446,
+   "D": 0.00013663607071256304
+  },
+  "answer_t": 2.689,
+  "total_t": 11.878,
+  "rationale": "Adrenaline (epinephrine) is the first-line treatment for anaphylaxis because it rapidly counteracts the severe allergic reaction by constricting blood vessels, increasing blood pressure, and relaxing the muscles in the airways, which helps to alleviate breathing difficulties and circulatory collapse. Its immediate administration is crucial for preventing progression to life-threatening symptoms."
+ },
+ "id": "anaphylaxis",
+ "name": "Anaphylaxis",
+ "hardware": "HF Space cpu-upgrade (8 vCPU)",
+ "space": "Rik0411/medproqa",
+ "recorded_at": "2026-12-01T19:55:01+00:00"
+}

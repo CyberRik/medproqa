@@ -1,0 +1,959 @@
+{
+ "question": "What is the most common site of ectopic pregnancy?",
+ "options": {
+  "A": "Ovary",
+  "B": "Isthmus of the fallopian tube",
+  "C": "Ampulla of the fallopian tube",
+  "D": "Cervix"
+ },
+ "correct": "C",
+ "ft": {
+  "chunks": [
+   [
+    5.266,
+    "The"
+   ],
+   [
+    5.361,
+    " is"
+   ],
+   [
+    5.435,
+    "th"
+   ],
+   [
+    5.508,
+    "mus"
+   ],
+   [
+    5.585,
+    " of"
+   ],
+   [
+    5.66,
+    " the"
+   ],
+   [
+    5.735,
+    " fal"
+   ],
+   [
+    5.806,
+    "lop"
+   ],
+   [
+    5.887,
+    "ian"
+   ],
+   [
+    5.988,
+    " t"
+   ],
+   [
+    6.059,
+    "ube"
+   ],
+   [
+    6.135,
+    " is"
+   ],
+   [
+    6.211,
+    " the"
+   ],
+   [
+    6.281,
+    " most"
+   ],
+   [
+    6.35,
+    " common"
+   ],
+   [
+    6.42,
+    " site"
+   ],
+   [
+    6.492,
+    " for"
+   ],
+   [
+    6.576,
+    " e"
+   ],
+   [
+    6.668,
+    "ct"
+   ],
+   [
+    6.742,
+    "op"
+   ],
+   [
+    6.815,
+    "ic"
+   ],
+   [
+    6.884,
+    " pre"
+   ],
+   [
+    6.954,
+    "gn"
+   ],
+   [
+    7.023,
+    "ancy"
+   ],
+   [
+    7.092,
+    " because"
+   ],
+   [
+    7.164,
+    " it"
+   ],
+   [
+    7.236,
+    " has"
+   ],
+   [
+    7.309,
+    " a"
+   ],
+   [
+    7.382,
+    " narrow"
+   ],
+   [
+    7.454,
+    " l"
+   ],
+   [
+    7.526,
+    "umen"
+   ],
+   [
+    7.618,
+    ","
+   ],
+   [
+    7.69,
+    " which"
+   ],
+   [
+    7.761,
+    " can"
+   ],
+   [
+    7.832,
+    " imp"
+   ],
+   [
+    7.901,
+    "ede"
+   ],
+   [
+    7.972,
+    " the"
+   ],
+   [
+    8.041,
+    " passage"
+   ],
+   [
+    8.11,
+    " of"
+   ],
+   [
+    8.179,
+    " the"
+   ],
+   [
+    8.249,
+    " fert"
+   ],
+   [
+    8.319,
+    "il"
+   ],
+   [
+    8.389,
+    "ized"
+   ],
+   [
+    8.461,
+    " ov"
+   ],
+   [
+    8.534,
+    "um"
+   ],
+   [
+    8.603,
+    ","
+   ],
+   [
+    8.673,
+    " leading"
+   ],
+   [
+    8.745,
+    " to"
+   ],
+   [
+    8.815,
+    " impl"
+   ],
+   [
+    8.885,
+    "ant"
+   ],
+   [
+    8.954,
+    "ation"
+   ],
+   [
+    9.027,
+    " within"
+   ],
+   [
+    9.097,
+    " the"
+   ],
+   [
+    9.167,
+    " t"
+   ],
+   [
+    9.237,
+    "ube"
+   ],
+   [
+    9.312,
+    "."
+   ],
+   [
+    9.382,
+    " Additionally"
+   ],
+   [
+    9.457,
+    ","
+   ],
+   [
+    9.531,
+    " the"
+   ],
+   [
+    9.601,
+    " is"
+   ],
+   [
+    9.672,
+    "th"
+   ],
+   [
+    9.749,
+    "mus"
+   ],
+   [
+    9.82,
+    " has"
+   ],
+   [
+    9.891,
+    " a"
+   ],
+   [
+    9.96,
+    " rich"
+   ],
+   [
+    10.029,
+    " blood"
+   ],
+   [
+    10.098,
+    " supply"
+   ],
+   [
+    10.168,
+    ","
+   ],
+   [
+    10.242,
+    " which"
+   ],
+   [
+    10.313,
+    " may"
+   ],
+   [
+    10.383,
+    " contribute"
+   ],
+   [
+    10.451,
+    " to"
+   ],
+   [
+    10.52,
+    " the"
+   ],
+   [
+    10.59,
+    " development"
+   ],
+   [
+    10.659,
+    " of"
+   ],
+   [
+    10.731,
+    " an"
+   ],
+   [
+    10.802,
+    " e"
+   ],
+   [
+    10.873,
+    "ct"
+   ],
+   [
+    10.944,
+    "op"
+   ],
+   [
+    11.013,
+    "ic"
+   ],
+   [
+    11.083,
+    " pre"
+   ],
+   [
+    11.153,
+    "gn"
+   ],
+   [
+    11.222,
+    "ancy"
+   ],
+   [
+    11.291,
+    "."
+   ]
+  ],
+  "pred": "B",
+  "probs": {
+   "A": 0.23461492557905989,
+   "B": 0.6842314260406177,
+   "C": 0.08114758470669953,
+   "D": 6.063673622874371e-06
+  },
+  "answer_t": 2.372,
+  "total_t": 11.43,
+  "rationale": "The isthmus of the fallopian tube is the most common site for ectopic pregnancy because it has a narrow lumen, which can impede the passage of the fertilized ovum, leading to implantation within the tube. Additionally, the isthmus has a rich blood supply, which may contribute to the development of an ectopic pregnancy."
+ },
+ "base": {
+  "chunks": [
+   [
+    4.735,
+    "The"
+   ],
+   [
+    4.796,
+    " amp"
+   ],
+   [
+    4.856,
+    "ulla"
+   ],
+   [
+    4.915,
+    " of"
+   ],
+   [
+    4.974,
+    " the"
+   ],
+   [
+    5.032,
+    " fal"
+   ],
+   [
+    5.091,
+    "lop"
+   ],
+   [
+    5.156,
+    "ian"
+   ],
+   [
+    5.216,
+    " t"
+   ],
+   [
+    5.278,
+    "ube"
+   ],
+   [
+    5.337,
+    " is"
+   ],
+   [
+    5.4,
+    " the"
+   ],
+   [
+    5.462,
+    " most"
+   ],
+   [
+    5.524,
+    " common"
+   ],
+   [
+    5.584,
+    " site"
+   ],
+   [
+    5.643,
+    " for"
+   ],
+   [
+    5.705,
+    " e"
+   ],
+   [
+    5.768,
+    "ct"
+   ],
+   [
+    5.83,
+    "op"
+   ],
+   [
+    5.889,
+    "ic"
+   ],
+   [
+    5.949,
+    " pre"
+   ],
+   [
+    6.009,
+    "gn"
+   ],
+   [
+    6.067,
+    "an"
+   ],
+   [
+    6.126,
+    "cies"
+   ],
+   [
+    6.185,
+    " because"
+   ],
+   [
+    6.244,
+    " it"
+   ],
+   [
+    6.303,
+    " is"
+   ],
+   [
+    6.362,
+    " the"
+   ],
+   [
+    6.422,
+    " wid"
+   ],
+   [
+    6.481,
+    "est"
+   ],
+   [
+    6.543,
+    " and"
+   ],
+   [
+    6.603,
+    " most"
+   ],
+   [
+    6.664,
+    " dist"
+   ],
+   [
+    6.724,
+    "al"
+   ],
+   [
+    6.783,
+    " part"
+   ],
+   [
+    6.844,
+    " of"
+   ],
+   [
+    6.906,
+    " the"
+   ],
+   [
+    6.971,
+    " fal"
+   ],
+   [
+    7.036,
+    "lop"
+   ],
+   [
+    7.1,
+    "ian"
+   ],
+   [
+    7.162,
+    " t"
+   ],
+   [
+    7.221,
+    "ube"
+   ],
+   [
+    7.281,
+    ","
+   ],
+   [
+    7.342,
+    " providing"
+   ],
+   [
+    7.404,
+    " a"
+   ],
+   [
+    7.463,
+    " larger"
+   ],
+   [
+    7.523,
+    " area"
+   ],
+   [
+    7.584,
+    " where"
+   ],
+   [
+    7.644,
+    " fert"
+   ],
+   [
+    7.703,
+    "il"
+   ],
+   [
+    7.761,
+    "ization"
+   ],
+   [
+    7.821,
+    " can"
+   ],
+   [
+    7.881,
+    " occur"
+   ],
+   [
+    7.941,
+    ","
+   ],
+   [
+    8.0,
+    " but"
+   ],
+   [
+    8.06,
+    " also"
+   ],
+   [
+    8.121,
+    " a"
+   ],
+   [
+    8.186,
+    " site"
+   ],
+   [
+    8.25,
+    " where"
+   ],
+   [
+    8.311,
+    " the"
+   ],
+   [
+    8.372,
+    " fert"
+   ],
+   [
+    8.434,
+    "il"
+   ],
+   [
+    8.497,
+    "ized"
+   ],
+   [
+    8.558,
+    " egg"
+   ],
+   [
+    8.618,
+    " may"
+   ],
+   [
+    8.679,
+    " fail"
+   ],
+   [
+    8.74,
+    " to"
+   ],
+   [
+    8.801,
+    " move"
+   ],
+   [
+    8.865,
+    " properly"
+   ],
+   [
+    8.927,
+    " towards"
+   ],
+   [
+    8.992,
+    " the"
+   ],
+   [
+    9.056,
+    " u"
+   ],
+   [
+    9.118,
+    "ter"
+   ],
+   [
+    9.181,
+    "us"
+   ],
+   [
+    9.241,
+    ","
+   ],
+   [
+    9.303,
+    " leading"
+   ],
+   [
+    9.364,
+    " to"
+   ],
+   [
+    9.428,
+    " impl"
+   ],
+   [
+    9.491,
+    "ant"
+   ],
+   [
+    9.553,
+    "ation"
+   ],
+   [
+    9.614,
+    " within"
+   ],
+   [
+    9.674,
+    " the"
+   ],
+   [
+    9.733,
+    " t"
+   ],
+   [
+    9.793,
+    "ube"
+   ],
+   [
+    9.853,
+    "."
+   ],
+   [
+    9.913,
+    " Additionally"
+   ],
+   [
+    9.973,
+    ","
+   ],
+   [
+    10.033,
+    " the"
+   ],
+   [
+    10.092,
+    " fal"
+   ],
+   [
+    10.152,
+    "lop"
+   ],
+   [
+    10.212,
+    "ian"
+   ],
+   [
+    10.273,
+    " t"
+   ],
+   [
+    10.334,
+    "ube"
+   ],
+   [
+    10.394,
+    "'"
+   ],
+   [
+    10.455,
+    "s"
+   ],
+   [
+    10.517,
+    " mus"
+   ],
+   [
+    10.577,
+    "cular"
+   ],
+   [
+    10.639,
+    " contra"
+   ],
+   [
+    10.7,
+    "ctions"
+   ],
+   [
+    10.76,
+    " and"
+   ],
+   [
+    10.82,
+    " c"
+   ],
+   [
+    10.881,
+    "ili"
+   ],
+   [
+    10.941,
+    "ary"
+   ],
+   [
+    11.001,
+    " action"
+   ],
+   [
+    11.063,
+    " are"
+   ],
+   [
+    11.124,
+    " designed"
+   ],
+   [
+    11.182,
+    " to"
+   ],
+   [
+    11.24,
+    " transport"
+   ],
+   [
+    11.301,
+    " the"
+   ],
+   [
+    11.36,
+    " fert"
+   ],
+   [
+    11.419,
+    "il"
+   ],
+   [
+    11.478,
+    "ized"
+   ],
+   [
+    11.537,
+    " egg"
+   ],
+   [
+    11.598,
+    ","
+   ],
+   [
+    11.657,
+    " but"
+   ],
+   [
+    11.717,
+    " if"
+   ],
+   [
+    11.78,
+    " these"
+   ],
+   [
+    11.839,
+    " mechan"
+   ],
+   [
+    11.898,
+    "isms"
+   ],
+   [
+    11.957,
+    " are"
+   ],
+   [
+    12.016,
+    " dis"
+   ],
+   [
+    12.075,
+    "rupted"
+   ],
+   [
+    12.134,
+    ","
+   ],
+   [
+    12.193,
+    " the"
+   ],
+   [
+    12.252,
+    " egg"
+   ],
+   [
+    12.314,
+    " may"
+   ],
+   [
+    12.373,
+    " become"
+   ],
+   [
+    12.432,
+    " lod"
+   ],
+   [
+    12.492,
+    "ged"
+   ],
+   [
+    12.553,
+    " in"
+   ],
+   [
+    12.614,
+    " the"
+   ],
+   [
+    12.674,
+    " amp"
+   ],
+   [
+    12.733,
+    "ulla"
+   ],
+   [
+    12.791,
+    ","
+   ],
+   [
+    12.85,
+    " resulting"
+   ],
+   [
+    12.909,
+    " in"
+   ],
+   [
+    12.968,
+    " an"
+   ],
+   [
+    13.026,
+    " e"
+   ],
+   [
+    13.085,
+    "ct"
+   ],
+   [
+    13.143,
+    "op"
+   ],
+   [
+    13.202,
+    "ic"
+   ],
+   [
+    13.261,
+    " pre"
+   ],
+   [
+    13.321,
+    "gn"
+   ],
+   [
+    13.382,
+    "ancy"
+   ],
+   [
+    13.443,
+    "."
+   ]
+  ],
+  "pred": "C",
+  "probs": {
+   "A": 0.02101161404187328,
+   "B": 0.032075449644665445,
+   "C": 0.9467868528715436,
+   "D": 0.0001260834419176355
+  },
+  "answer_t": 2.032,
+  "total_t": 13.506,
+  "rationale": "The ampulla of the fallopian tube is the most common site for ectopic pregnancies because it is the widest and most distal part of the fallopian tube, providing a larger area where fertilization can occur, but also a site where the fertilized egg may fail to move properly towards the uterus, leading to implantation within the tube. Additionally, the fallopian tube's muscular contractions and ciliary action are designed to transport the fertilized egg, but if these mechanisms are disrupted, the egg may become lodged in the ampulla, resulting in an ectopic pregnancy."
+ },
+ "id": "ectopic",
+ "name": "Ectopic pregnancy",
+ "hardware": "HF Space cpu-upgrade (8 vCPU)",
+ "space": "Rik0411/medproqa",
+ "recorded_at": "2026-12-01T20:00:27+00:00"
+}

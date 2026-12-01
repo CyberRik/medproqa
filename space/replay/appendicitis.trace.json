@@ -1,0 +1,811 @@
+{
+ "question": "Pain that starts around the umbilicus and later shifts to the right iliac fossa is most suggestive of:",
+ "options": {
+  "A": "Acute cholecystitis",
+  "B": "Acute pancreatitis",
+  "C": "Acute appendicitis",
+  "D": "Renal colic"
+ },
+ "correct": "C",
+ "ft": {
+  "chunks": [
+   [
+    5.074,
+    "Ac"
+   ],
+   [
+    5.253,
+    "ute"
+   ],
+   [
+    5.326,
+    " pan"
+   ],
+   [
+    5.402,
+    "cre"
+   ],
+   [
+    5.477,
+    "at"
+   ],
+   [
+    5.553,
+    "itis"
+   ],
+   [
+    5.625,
+    " often"
+   ],
+   [
+    5.722,
+    " presents"
+   ],
+   [
+    5.793,
+    " with"
+   ],
+   [
+    5.863,
+    " ep"
+   ],
+   [
+    5.934,
+    "ig"
+   ],
+   [
+    6.009,
+    "astr"
+   ],
+   [
+    6.083,
+    "ic"
+   ],
+   [
+    6.157,
+    " pain"
+   ],
+   [
+    6.234,
+    " that"
+   ],
+   [
+    6.321,
+    " can"
+   ],
+   [
+    6.42,
+    " radi"
+   ],
+   [
+    6.493,
+    "ate"
+   ],
+   [
+    6.567,
+    " to"
+   ],
+   [
+    6.637,
+    " the"
+   ],
+   [
+    6.708,
+    " back"
+   ],
+   [
+    6.779,
+    " and"
+   ],
+   [
+    6.851,
+    " may"
+   ],
+   [
+    6.922,
+    " later"
+   ],
+   [
+    6.993,
+    " local"
+   ],
+   [
+    7.091,
+    "ize"
+   ],
+   [
+    7.16,
+    " to"
+   ],
+   [
+    7.23,
+    " the"
+   ],
+   [
+    7.3,
+    " right"
+   ],
+   [
+    7.369,
+    " il"
+   ],
+   [
+    7.443,
+    "iac"
+   ],
+   [
+    7.519,
+    " f"
+   ],
+   [
+    7.588,
+    "ossa"
+   ],
+   [
+    7.659,
+    "."
+   ],
+   [
+    7.738,
+    " The"
+   ],
+   [
+    7.833,
+    " pain"
+   ],
+   [
+    7.903,
+    " is"
+   ],
+   [
+    7.973,
+    " typically"
+   ],
+   [
+    8.044,
+    " sudden"
+   ],
+   [
+    8.115,
+    " in"
+   ],
+   [
+    8.185,
+    " on"
+   ],
+   [
+    8.254,
+    "set"
+   ],
+   [
+    8.324,
+    " and"
+   ],
+   [
+    8.432,
+    " can"
+   ],
+   [
+    8.506,
+    " be"
+   ],
+   [
+    8.576,
+    " severe"
+   ],
+   [
+    8.647,
+    ","
+   ],
+   [
+    8.716,
+    " with"
+   ],
+   [
+    8.786,
+    " associated"
+   ],
+   [
+    8.855,
+    " sympt"
+   ],
+   [
+    8.94,
+    "oms"
+   ],
+   [
+    9.031,
+    " such"
+   ],
+   [
+    9.1,
+    " as"
+   ],
+   [
+    9.17,
+    " n"
+   ],
+   [
+    9.239,
+    "ause"
+   ],
+   [
+    9.308,
+    "a"
+   ],
+   [
+    9.376,
+    " and"
+   ],
+   [
+    9.451,
+    " vom"
+   ],
+   [
+    9.543,
+    "iting"
+   ],
+   [
+    9.616,
+    "."
+   ],
+   [
+    9.689,
+    " The"
+   ],
+   [
+    9.759,
+    " pattern"
+   ],
+   [
+    9.829,
+    " of"
+   ],
+   [
+    9.899,
+    " pain"
+   ],
+   [
+    9.969,
+    " described"
+   ],
+   [
+    10.039,
+    " does"
+   ],
+   [
+    10.109,
+    " not"
+   ],
+   [
+    10.179,
+    " fit"
+   ],
+   [
+    10.249,
+    " as"
+   ],
+   [
+    10.319,
+    " well"
+   ],
+   [
+    10.39,
+    " with"
+   ],
+   [
+    10.462,
+    " the"
+   ],
+   [
+    10.537,
+    " other"
+   ],
+   [
+    10.608,
+    " options"
+   ],
+   [
+    10.679,
+    ","
+   ],
+   [
+    10.75,
+    " which"
+   ],
+   [
+    10.821,
+    " have"
+   ],
+   [
+    10.891,
+    " different"
+   ],
+   [
+    10.968,
+    " typical"
+   ],
+   [
+    11.044,
+    " pain"
+   ],
+   [
+    11.117,
+    " patterns"
+   ],
+   [
+    11.19,
+    " and"
+   ],
+   [
+    11.261,
+    " locations"
+   ],
+   [
+    11.334,
+    "."
+   ]
+  ],
+  "pred": "B",
+  "probs": {
+   "A": 0.1830312384186186,
+   "B": 0.7105404364389742,
+   "C": 0.10641759404732953,
+   "D": 1.0731095077531929e-05
+  },
+  "answer_t": 2.163,
+  "total_t": 11.484,
+  "rationale": "Acute pancreatitis often presents with epigastric pain that can radiate to the back and may later localize to the right iliac fossa. The pain is typically sudden in onset and can be severe, with associated symptoms such as nausea and vomiting. The pattern of pain described does not fit as well with the other options, which have different typical pain patterns and locations."
+ },
+ "base": {
+  "chunks": [
+   [
+    5.377,
+    "The"
+   ],
+   [
+    5.438,
+    " pain"
+   ],
+   [
+    5.524,
+    " initially"
+   ],
+   [
+    5.583,
+    " around"
+   ],
+   [
+    5.641,
+    " the"
+   ],
+   [
+    5.7,
+    " um"
+   ],
+   [
+    5.759,
+    "bil"
+   ],
+   [
+    5.82,
+    "icus"
+   ],
+   [
+    5.879,
+    " that"
+   ],
+   [
+    5.939,
+    " later"
+   ],
+   [
+    5.997,
+    " local"
+   ],
+   [
+    6.057,
+    "izes"
+   ],
+   [
+    6.116,
+    " to"
+   ],
+   [
+    6.176,
+    " the"
+   ],
+   [
+    6.236,
+    " right"
+   ],
+   [
+    6.294,
+    " il"
+   ],
+   [
+    6.353,
+    "iac"
+   ],
+   [
+    6.411,
+    " f"
+   ],
+   [
+    6.473,
+    "ossa"
+   ],
+   [
+    6.533,
+    " is"
+   ],
+   [
+    6.593,
+    " characteristic"
+   ],
+   [
+    6.652,
+    " of"
+   ],
+   [
+    6.71,
+    " the"
+   ],
+   [
+    6.769,
+    " migration"
+   ],
+   [
+    6.828,
+    " of"
+   ],
+   [
+    6.887,
+    " pain"
+   ],
+   [
+    6.949,
+    " associated"
+   ],
+   [
+    7.009,
+    " with"
+   ],
+   [
+    7.068,
+    " ac"
+   ],
+   [
+    7.126,
+    "ute"
+   ],
+   [
+    7.185,
+    " append"
+   ],
+   [
+    7.243,
+    "ic"
+   ],
+   [
+    7.302,
+    "itis"
+   ],
+   [
+    7.361,
+    ","
+   ],
+   [
+    7.419,
+    " as"
+   ],
+   [
+    7.478,
+    " the"
+   ],
+   [
+    7.537,
+    " infl"
+   ],
+   [
+    7.596,
+    "amed"
+   ],
+   [
+    7.654,
+    " append"
+   ],
+   [
+    7.713,
+    "ix"
+   ],
+   [
+    7.771,
+    " initially"
+   ],
+   [
+    7.83,
+    " ir"
+   ],
+   [
+    7.889,
+    "rit"
+   ],
+   [
+    7.952,
+    "ates"
+   ],
+   [
+    8.01,
+    " the"
+   ],
+   [
+    8.07,
+    " vis"
+   ],
+   [
+    8.13,
+    "cer"
+   ],
+   [
+    8.189,
+    "al"
+   ],
+   [
+    8.247,
+    " per"
+   ],
+   [
+    8.306,
+    "it"
+   ],
+   [
+    8.364,
+    "one"
+   ],
+   [
+    8.422,
+    "um"
+   ],
+   [
+    8.482,
+    " near"
+   ],
+   [
+    8.541,
+    " the"
+   ],
+   [
+    8.599,
+    " um"
+   ],
+   [
+    8.658,
+    "bil"
+   ],
+   [
+    8.716,
+    "icus"
+   ],
+   [
+    8.775,
+    " before"
+   ],
+   [
+    8.835,
+    " local"
+   ],
+   [
+    8.894,
+    "izing"
+   ],
+   [
+    8.953,
+    " as"
+   ],
+   [
+    9.01,
+    " the"
+   ],
+   [
+    9.068,
+    " infl"
+   ],
+   [
+    9.127,
+    "amm"
+   ],
+   [
+    9.185,
+    "ation"
+   ],
+   [
+    9.243,
+    " progress"
+   ],
+   [
+    9.302,
+    "es"
+   ],
+   [
+    9.363,
+    "."
+   ],
+   [
+    9.423,
+    " This"
+   ],
+   [
+    9.484,
+    " pattern"
+   ],
+   [
+    9.545,
+    ","
+   ],
+   [
+    9.605,
+    " along"
+   ],
+   [
+    9.665,
+    " with"
+   ],
+   [
+    9.726,
+    " other"
+   ],
+   [
+    9.787,
+    " sympt"
+   ],
+   [
+    9.847,
+    "oms"
+   ],
+   [
+    9.908,
+    " like"
+   ],
+   [
+    9.972,
+    " fe"
+   ],
+   [
+    10.035,
+    "ver"
+   ],
+   [
+    10.097,
+    ","
+   ],
+   [
+    10.157,
+    " n"
+   ],
+   [
+    10.217,
+    "ause"
+   ],
+   [
+    10.277,
+    "a"
+   ],
+   [
+    10.338,
+    ","
+   ],
+   [
+    10.396,
+    " and"
+   ],
+   [
+    10.454,
+    " possible"
+   ],
+   [
+    10.513,
+    " elev"
+   ],
+   [
+    10.571,
+    "ated"
+   ],
+   [
+    10.629,
+    " white"
+   ],
+   [
+    10.687,
+    " blood"
+   ],
+   [
+    10.746,
+    " cell"
+   ],
+   [
+    10.804,
+    " count"
+   ],
+   [
+    10.863,
+    ","
+   ],
+   [
+    10.921,
+    " supports"
+   ],
+   [
+    10.98,
+    " the"
+   ],
+   [
+    11.039,
+    " diagn"
+   ],
+   [
+    11.098,
+    "osis"
+   ],
+   [
+    11.161,
+    " of"
+   ],
+   [
+    11.221,
+    " ac"
+   ],
+   [
+    11.282,
+    "ute"
+   ],
+   [
+    11.342,
+    " append"
+   ],
+   [
+    11.403,
+    "ic"
+   ],
+   [
+    11.464,
+    "itis"
+   ],
+   [
+    11.525,
+    " over"
+   ],
+   [
+    11.585,
+    " the"
+   ],
+   [
+    11.646,
+    " other"
+   ],
+   [
+    11.707,
+    " options"
+   ],
+   [
+    11.768,
+    "."
+   ]
+  ],
+  "pred": "C",
+  "probs": {
+   "A": 0.0033499276474280373,
+   "B": 0.0013879073168112284,
+   "C": 0.9948422930171645,
+   "D": 0.0004198720185961532
+  },
+  "answer_t": 2.589,
+  "total_t": 11.83,
+  "rationale": "The pain initially around the umbilicus that later localizes to the right iliac fossa is characteristic of the migration of pain associated with acute appendicitis, as the inflamed appendix initially irritates the visceral peritoneum near the umbilicus before localizing as the inflammation progresses. This pattern, along with other symptoms like fever, nausea, and possible elevated white blood cell count, supports the diagnosis of acute appendicitis over the other options."
+ },
+ "id": "appendicitis",
+ "name": "Shifting pain",
+ "hardware": "HF Space cpu-upgrade (8 vCPU)",
+ "space": "Rik0411/medproqa",
+ "recorded_at": "2026-12-01T19:57:44+00:00"
+}

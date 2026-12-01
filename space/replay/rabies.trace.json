@@ -1,0 +1,727 @@
+{
+ "question": "The rabies virus belongs to which family?",
+ "options": {
+  "A": "Paramyxoviridae",
+  "B": "Rhabdoviridae",
+  "C": "Flaviviridae",
+  "D": "Picornaviridae"
+ },
+ "correct": "B",
+ "ft": {
+  "chunks": [
+   [
+    5.081,
+    "The"
+   ],
+   [
+    5.162,
+    " choice"
+   ],
+   [
+    5.239,
+    " of"
+   ],
+   [
+    5.314,
+    " Param"
+   ],
+   [
+    5.389,
+    "y"
+   ],
+   [
+    5.463,
+    "x"
+   ],
+   [
+    5.537,
+    "ov"
+   ],
+   [
+    5.611,
+    "ir"
+   ],
+   [
+    5.688,
+    "idae"
+   ],
+   [
+    5.764,
+    " is"
+   ],
+   [
+    5.839,
+    " incorrect"
+   ],
+   [
+    5.914,
+    " because"
+   ],
+   [
+    5.986,
+    " the"
+   ],
+   [
+    6.064,
+    " ra"
+   ],
+   [
+    6.14,
+    "b"
+   ],
+   [
+    6.212,
+    "ies"
+   ],
+   [
+    6.285,
+    " virus"
+   ],
+   [
+    6.362,
+    " is"
+   ],
+   [
+    6.435,
+    " actually"
+   ],
+   [
+    6.506,
+    " a"
+   ],
+   [
+    6.579,
+    " member"
+   ],
+   [
+    6.652,
+    " of"
+   ],
+   [
+    6.73,
+    " the"
+   ],
+   [
+    6.804,
+    " R"
+   ],
+   [
+    6.875,
+    "hab"
+   ],
+   [
+    6.947,
+    "d"
+   ],
+   [
+    7.021,
+    "ov"
+   ],
+   [
+    7.097,
+    "ir"
+   ],
+   [
+    7.171,
+    "idae"
+   ],
+   [
+    7.246,
+    " family"
+   ],
+   [
+    7.321,
+    "."
+   ],
+   [
+    7.398,
+    " The"
+   ],
+   [
+    7.473,
+    " ra"
+   ],
+   [
+    7.544,
+    "b"
+   ],
+   [
+    7.616,
+    "ies"
+   ],
+   [
+    7.689,
+    " virus"
+   ],
+   [
+    7.762,
+    " is"
+   ],
+   [
+    7.834,
+    " a"
+   ],
+   [
+    7.906,
+    " bullet"
+   ],
+   [
+    7.977,
+    "-"
+   ],
+   [
+    8.052,
+    "sh"
+   ],
+   [
+    8.126,
+    "aped"
+   ],
+   [
+    8.202,
+    ","
+   ],
+   [
+    8.278,
+    " negative"
+   ],
+   [
+    8.354,
+    "-"
+   ],
+   [
+    8.428,
+    "str"
+   ],
+   [
+    8.502,
+    "and"
+   ],
+   [
+    8.577,
+    " R"
+   ],
+   [
+    8.652,
+    "NA"
+   ],
+   [
+    8.724,
+    " virus"
+   ],
+   [
+    8.797,
+    ","
+   ],
+   [
+    8.87,
+    " which"
+   ],
+   [
+    8.943,
+    " is"
+   ],
+   [
+    9.017,
+    " characteristic"
+   ],
+   [
+    9.091,
+    " of"
+   ],
+   [
+    9.164,
+    " the"
+   ],
+   [
+    9.236,
+    " R"
+   ],
+   [
+    9.31,
+    "hab"
+   ],
+   [
+    9.386,
+    "d"
+   ],
+   [
+    9.459,
+    "ov"
+   ],
+   [
+    9.534,
+    "ir"
+   ],
+   [
+    9.615,
+    "idae"
+   ],
+   [
+    9.689,
+    " family"
+   ],
+   [
+    9.762,
+    ","
+   ],
+   [
+    9.833,
+    " not"
+   ],
+   [
+    9.904,
+    " Param"
+   ],
+   [
+    9.975,
+    "y"
+   ],
+   [
+    10.054,
+    "x"
+   ],
+   [
+    10.133,
+    "ov"
+   ],
+   [
+    10.208,
+    "ir"
+   ],
+   [
+    10.282,
+    "idae"
+   ],
+   [
+    10.356,
+    "."
+   ],
+   [
+    10.431,
+    " Param"
+   ],
+   [
+    10.505,
+    "y"
+   ],
+   [
+    10.581,
+    "x"
+   ],
+   [
+    10.655,
+    "ov"
+   ],
+   [
+    10.728,
+    "ir"
+   ],
+   [
+    10.801,
+    "idae"
+   ],
+   [
+    10.875,
+    " vir"
+   ],
+   [
+    10.951,
+    "uses"
+   ],
+   [
+    11.027,
+    " typically"
+   ],
+   [
+    11.107,
+    " cause"
+   ],
+   [
+    11.185,
+    " resp"
+   ],
+   [
+    11.259,
+    "ir"
+   ],
+   [
+    11.333,
+    "atory"
+   ],
+   [
+    11.408,
+    " in"
+   ],
+   [
+    11.49,
+    "fe"
+   ],
+   [
+    11.572,
+    "ctions"
+   ],
+   [
+    11.652,
+    ","
+   ],
+   [
+    11.732,
+    " while"
+   ],
+   [
+    11.808,
+    " ra"
+   ],
+   [
+    11.883,
+    "b"
+   ],
+   [
+    11.958,
+    "ies"
+   ],
+   [
+    12.032,
+    " primarily"
+   ],
+   [
+    12.108,
+    " affect"
+   ],
+   [
+    12.182,
+    "s"
+   ],
+   [
+    12.256,
+    " the"
+   ],
+   [
+    12.331,
+    " central"
+   ],
+   [
+    12.408,
+    " nerv"
+   ],
+   [
+    12.484,
+    "ous"
+   ],
+   [
+    12.56,
+    " system"
+   ],
+   [
+    12.637,
+    "."
+   ]
+  ],
+  "pred": "A",
+  "probs": {
+   "A": 0.9038376241526657,
+   "B": 0.08981317915137611,
+   "C": 0.006348886963600735,
+   "D": 3.097323575210175e-07
+  },
+  "answer_t": 2.595,
+  "total_t": 12.781,
+  "rationale": "The choice of Paramyxoviridae is incorrect because the rabies virus is actually a member of the Rhabdoviridae family. The rabies virus is a bullet-shaped, negative-strand RNA virus, which is characteristic of the Rhabdoviridae family, not Paramyxoviridae. Paramyxoviridae viruses typically cause respiratory infections, while rabies primarily affects the central nervous system."
+ },
+ "base": {
+  "chunks": [
+   [
+    4.097,
+    "The"
+   ],
+   [
+    4.162,
+    " ra"
+   ],
+   [
+    4.225,
+    "b"
+   ],
+   [
+    4.288,
+    "ies"
+   ],
+   [
+    4.349,
+    " virus"
+   ],
+   [
+    4.409,
+    " is"
+   ],
+   [
+    4.471,
+    " class"
+   ],
+   [
+    4.533,
+    "ified"
+   ],
+   [
+    4.593,
+    " under"
+   ],
+   [
+    4.655,
+    " the"
+   ],
+   [
+    4.716,
+    " R"
+   ],
+   [
+    4.775,
+    "hab"
+   ],
+   [
+    4.837,
+    "d"
+   ],
+   [
+    4.898,
+    "ov"
+   ],
+   [
+    4.959,
+    "ir"
+   ],
+   [
+    5.019,
+    "idae"
+   ],
+   [
+    5.078,
+    " family"
+   ],
+   [
+    5.137,
+    " because"
+   ],
+   [
+    5.197,
+    " its"
+   ],
+   [
+    5.258,
+    " morph"
+   ],
+   [
+    5.318,
+    "ology"
+   ],
+   [
+    5.379,
+    ","
+   ],
+   [
+    5.438,
+    " gen"
+   ],
+   [
+    5.498,
+    "etic"
+   ],
+   [
+    5.558,
+    " make"
+   ],
+   [
+    5.617,
+    "up"
+   ],
+   [
+    5.676,
+    ","
+   ],
+   [
+    5.735,
+    " and"
+   ],
+   [
+    5.795,
+    " rep"
+   ],
+   [
+    5.853,
+    "lication"
+   ],
+   [
+    5.911,
+    " strategy"
+   ],
+   [
+    5.97,
+    " align"
+   ],
+   [
+    6.029,
+    " with"
+   ],
+   [
+    6.088,
+    " the"
+   ],
+   [
+    6.147,
+    " characteristics"
+   ],
+   [
+    6.208,
+    " typical"
+   ],
+   [
+    6.269,
+    " of"
+   ],
+   [
+    6.328,
+    " this"
+   ],
+   [
+    6.392,
+    " family"
+   ],
+   [
+    6.457,
+    ","
+   ],
+   [
+    6.521,
+    " which"
+   ],
+   [
+    6.584,
+    " includes"
+   ],
+   [
+    6.644,
+    " bullet"
+   ],
+   [
+    6.703,
+    "-"
+   ],
+   [
+    6.763,
+    "sh"
+   ],
+   [
+    6.823,
+    "aped"
+   ],
+   [
+    6.883,
+    " vir"
+   ],
+   [
+    6.945,
+    "uses"
+   ],
+   [
+    7.012,
+    " with"
+   ],
+   [
+    7.074,
+    " a"
+   ],
+   [
+    7.133,
+    " single"
+   ],
+   [
+    7.197,
+    "-"
+   ],
+   [
+    7.259,
+    "str"
+   ],
+   [
+    7.321,
+    "and"
+   ],
+   [
+    7.381,
+    "ed"
+   ],
+   [
+    7.441,
+    " R"
+   ],
+   [
+    7.504,
+    "NA"
+   ],
+   [
+    7.57,
+    " gen"
+   ],
+   [
+    7.635,
+    "ome"
+   ],
+   [
+    7.699,
+    " and"
+   ],
+   [
+    7.762,
+    " a"
+   ],
+   [
+    7.823,
+    " distinct"
+   ],
+   [
+    7.883,
+    "ive"
+   ],
+   [
+    7.943,
+    " ph"
+   ],
+   [
+    8.005,
+    "osph"
+   ],
+   [
+    8.065,
+    "op"
+   ],
+   [
+    8.125,
+    "rote"
+   ],
+   [
+    8.184,
+    "in"
+   ],
+   [
+    8.247,
+    "."
+   ]
+  ],
+  "pred": "B",
+  "probs": {
+   "A": 0.0011218483252807233,
+   "B": 0.9984680180413286,
+   "C": 0.0003194640147709473,
+   "D": 9.066961861969977e-05
+  },
+  "answer_t": 1.805,
+  "total_t": 8.37,
+  "rationale": "The rabies virus is classified under the Rhabdoviridae family because its morphology, genetic makeup, and replication strategy align with the characteristics typical of this family, which includes bullet-shaped viruses with a single-stranded RNA genome and a distinctive phosphoprotein."
+ },
+ "id": "rabies",
+ "name": "Rabies",
+ "hardware": "HF Space cpu-upgrade (8 vCPU)",
+ "space": "Rik0411/medproqa",
+ "recorded_at": "2026-12-01T20:03:33+00:00"
+}

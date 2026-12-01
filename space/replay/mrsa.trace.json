@@ -1,0 +1,771 @@
+{
+ "question": "Which antibiotic is a standard choice for serious MRSA infections?",
+ "options": {
+  "A": "Amoxicillin",
+  "B": "Vancomycin",
+  "C": "Ceftriaxone",
+  "D": "Metronidazole"
+ },
+ "correct": "B",
+ "ft": {
+  "chunks": [
+   [
+    4.478,
+    "Am"
+   ],
+   [
+    4.603,
+    "ox"
+   ],
+   [
+    4.677,
+    "ic"
+   ],
+   [
+    4.748,
+    "ill"
+   ],
+   [
+    4.819,
+    "in"
+   ],
+   [
+    4.895,
+    " is"
+   ],
+   [
+    4.966,
+    " not"
+   ],
+   [
+    5.039,
+    " the"
+   ],
+   [
+    5.11,
+    " standard"
+   ],
+   [
+    5.182,
+    " choice"
+   ],
+   [
+    5.252,
+    " for"
+   ],
+   [
+    5.322,
+    " serious"
+   ],
+   [
+    5.395,
+    " MR"
+   ],
+   [
+    5.471,
+    "SA"
+   ],
+   [
+    5.545,
+    " in"
+   ],
+   [
+    5.618,
+    "fe"
+   ],
+   [
+    5.692,
+    "ctions"
+   ],
+   [
+    5.768,
+    " because"
+   ],
+   [
+    5.847,
+    " MR"
+   ],
+   [
+    5.924,
+    "SA"
+   ],
+   [
+    5.998,
+    " is"
+   ],
+   [
+    6.073,
+    " resist"
+   ],
+   [
+    6.148,
+    "ant"
+   ],
+   [
+    6.222,
+    " to"
+   ],
+   [
+    6.297,
+    " beta"
+   ],
+   [
+    6.372,
+    "-"
+   ],
+   [
+    6.446,
+    "la"
+   ],
+   [
+    6.52,
+    "ct"
+   ],
+   [
+    6.596,
+    "am"
+   ],
+   [
+    6.672,
+    " ant"
+   ],
+   [
+    6.748,
+    "ib"
+   ],
+   [
+    6.825,
+    "iot"
+   ],
+   [
+    6.9,
+    "ics"
+   ],
+   [
+    6.975,
+    ","
+   ],
+   [
+    7.052,
+    " which"
+   ],
+   [
+    7.127,
+    " include"
+   ],
+   [
+    7.201,
+    " am"
+   ],
+   [
+    7.274,
+    "ox"
+   ],
+   [
+    7.349,
+    "ic"
+   ],
+   [
+    7.422,
+    "ill"
+   ],
+   [
+    7.494,
+    "in"
+   ],
+   [
+    7.571,
+    "."
+   ],
+   [
+    7.644,
+    " The"
+   ],
+   [
+    7.722,
+    " correct"
+   ],
+   [
+    7.796,
+    " answer"
+   ],
+   [
+    7.873,
+    " is"
+   ],
+   [
+    7.947,
+    " ("
+   ],
+   [
+    8.021,
+    "B"
+   ],
+   [
+    8.093,
+    ")"
+   ],
+   [
+    8.165,
+    " Van"
+   ],
+   [
+    8.239,
+    "com"
+   ],
+   [
+    8.314,
+    "yc"
+   ],
+   [
+    8.392,
+    "in"
+   ],
+   [
+    8.467,
+    ","
+   ],
+   [
+    8.538,
+    " which"
+   ],
+   [
+    8.61,
+    " is"
+   ],
+   [
+    8.684,
+    " effective"
+   ],
+   [
+    8.755,
+    " against"
+   ],
+   [
+    8.829,
+    " MR"
+   ],
+   [
+    8.9,
+    "SA"
+   ],
+   [
+    8.97,
+    " due"
+   ],
+   [
+    9.042,
+    " to"
+   ],
+   [
+    9.112,
+    " its"
+   ],
+   [
+    9.182,
+    " mechanism"
+   ],
+   [
+    9.251,
+    " of"
+   ],
+   [
+    9.322,
+    " action"
+   ],
+   [
+    9.394,
+    " that"
+   ],
+   [
+    9.468,
+    " is"
+   ],
+   [
+    9.541,
+    " not"
+   ],
+   [
+    9.612,
+    " affected"
+   ],
+   [
+    9.683,
+    " by"
+   ],
+   [
+    9.755,
+    " the"
+   ],
+   [
+    9.829,
+    " resistance"
+   ],
+   [
+    9.9,
+    " mechan"
+   ],
+   [
+    9.972,
+    "isms"
+   ],
+   [
+    10.046,
+    " of"
+   ],
+   [
+    10.121,
+    " MR"
+   ],
+   [
+    10.192,
+    "SA"
+   ],
+   [
+    10.265,
+    "."
+   ]
+  ],
+  "pred": "A",
+  "probs": {
+   "A": 0.7059734634794088,
+   "B": 0.2882525889188572,
+   "C": 0.005771991298013149,
+   "D": 1.95630372091527e-06
+  },
+  "answer_t": 1.973,
+  "total_t": 10.41,
+  "rationale": "Amoxicillin is not the standard choice for serious MRSA infections because MRSA is resistant to beta-lactam antibiotics, which include amoxicillin. The correct answer is (B) Vancomycin, which is effective against MRSA due to its mechanism of action that is not affected by the resistance mechanisms of MRSA."
+ },
+ "base": {
+  "chunks": [
+   [
+    4.256,
+    "V"
+   ],
+   [
+    4.318,
+    "an"
+   ],
+   [
+    4.378,
+    "com"
+   ],
+   [
+    4.439,
+    "yc"
+   ],
+   [
+    4.499,
+    "in"
+   ],
+   [
+    4.559,
+    " is"
+   ],
+   [
+    4.621,
+    " the"
+   ],
+   [
+    4.682,
+    " standard"
+   ],
+   [
+    4.741,
+    " choice"
+   ],
+   [
+    4.8,
+    " for"
+   ],
+   [
+    4.858,
+    " serious"
+   ],
+   [
+    4.917,
+    " MR"
+   ],
+   [
+    4.977,
+    "SA"
+   ],
+   [
+    5.038,
+    " in"
+   ],
+   [
+    5.097,
+    "fe"
+   ],
+   [
+    5.156,
+    "ctions"
+   ],
+   [
+    5.214,
+    " because"
+   ],
+   [
+    5.273,
+    " it"
+   ],
+   [
+    5.331,
+    " is"
+   ],
+   [
+    5.391,
+    " effective"
+   ],
+   [
+    5.452,
+    " against"
+   ],
+   [
+    5.511,
+    " Gram"
+   ],
+   [
+    5.569,
+    "-"
+   ],
+   [
+    5.628,
+    "pos"
+   ],
+   [
+    5.687,
+    "itive"
+   ],
+   [
+    5.746,
+    " b"
+   ],
+   [
+    5.805,
+    "acter"
+   ],
+   [
+    5.863,
+    "ia"
+   ],
+   [
+    5.922,
+    ","
+   ],
+   [
+    5.98,
+    " including"
+   ],
+   [
+    6.039,
+    " stra"
+   ],
+   [
+    6.099,
+    "ins"
+   ],
+   [
+    6.157,
+    " that"
+   ],
+   [
+    6.216,
+    " are"
+   ],
+   [
+    6.274,
+    " resist"
+   ],
+   [
+    6.333,
+    "ant"
+   ],
+   [
+    6.393,
+    " to"
+   ],
+   [
+    6.453,
+    " beta"
+   ],
+   [
+    6.513,
+    "-"
+   ],
+   [
+    6.573,
+    "la"
+   ],
+   [
+    6.632,
+    "ct"
+   ],
+   [
+    6.693,
+    "am"
+   ],
+   [
+    6.754,
+    " ant"
+   ],
+   [
+    6.813,
+    "ib"
+   ],
+   [
+    6.873,
+    "iot"
+   ],
+   [
+    6.931,
+    "ics"
+   ],
+   [
+    6.994,
+    " like"
+   ],
+   [
+    7.057,
+    " m"
+   ],
+   [
+    7.116,
+    "eth"
+   ],
+   [
+    7.175,
+    "ic"
+   ],
+   [
+    7.238,
+    "ill"
+   ],
+   [
+    7.3,
+    "in"
+   ],
+   [
+    7.364,
+    ","
+   ],
+   [
+    7.427,
+    " which"
+   ],
+   [
+    7.486,
+    " MR"
+   ],
+   [
+    7.549,
+    "SA"
+   ],
+   [
+    7.612,
+    " is"
+   ],
+   [
+    7.671,
+    " resist"
+   ],
+   [
+    7.732,
+    "ant"
+   ],
+   [
+    7.79,
+    " to"
+   ],
+   [
+    7.85,
+    "."
+   ],
+   [
+    7.91,
+    " Its"
+   ],
+   [
+    7.971,
+    " mechanism"
+   ],
+   [
+    8.031,
+    " of"
+   ],
+   [
+    8.09,
+    " action"
+   ],
+   [
+    8.148,
+    ","
+   ],
+   [
+    8.207,
+    " in"
+   ],
+   [
+    8.267,
+    "hib"
+   ],
+   [
+    8.326,
+    "iting"
+   ],
+   [
+    8.386,
+    " cell"
+   ],
+   [
+    8.446,
+    " wall"
+   ],
+   [
+    8.505,
+    " synth"
+   ],
+   [
+    8.563,
+    "esis"
+   ],
+   [
+    8.622,
+    ","
+   ],
+   [
+    8.682,
+    " is"
+   ],
+   [
+    8.74,
+    " not"
+   ],
+   [
+    8.799,
+    " affected"
+   ],
+   [
+    8.858,
+    " by"
+   ],
+   [
+    8.918,
+    " the"
+   ],
+   [
+    8.977,
+    " alter"
+   ],
+   [
+    9.038,
+    "ed"
+   ],
+   [
+    9.097,
+    " pen"
+   ],
+   [
+    9.156,
+    "ic"
+   ],
+   [
+    9.215,
+    "ill"
+   ],
+   [
+    9.274,
+    "in"
+   ],
+   [
+    9.334,
+    "-"
+   ],
+   [
+    9.393,
+    "binding"
+   ],
+   [
+    9.453,
+    " prote"
+   ],
+   [
+    9.513,
+    "ins"
+   ],
+   [
+    9.573,
+    " found"
+   ],
+   [
+    9.635,
+    " in"
+   ],
+   [
+    9.697,
+    " MR"
+   ],
+   [
+    9.758,
+    "SA"
+   ],
+   [
+    9.822,
+    ","
+   ],
+   [
+    9.885,
+    " making"
+   ],
+   [
+    9.944,
+    " it"
+   ],
+   [
+    10.004,
+    " a"
+   ],
+   [
+    10.064,
+    " pot"
+   ],
+   [
+    10.124,
+    "ent"
+   ],
+   [
+    10.183,
+    " option"
+   ],
+   [
+    10.243,
+    " for"
+   ],
+   [
+    10.302,
+    " treatment"
+   ],
+   [
+    10.361,
+    "."
+   ]
+  ],
+  "pred": "B",
+  "probs": {
+   "A": 0.0013346247331095702,
+   "B": 0.9979243144957333,
+   "C": 0.000635064035158113,
+   "D": 0.00010599673599910466
+  },
+  "answer_t": 1.863,
+  "total_t": 10.421,
+  "rationale": "Vancomycin is the standard choice for serious MRSA infections because it is effective against Gram-positive bacteria, including strains that are resistant to beta-lactam antibiotics like methicillin, which MRSA is resistant to. Its mechanism of action, inhibiting cell wall synthesis, is not affected by the altered penicillin-binding proteins found in MRSA, making it a potent option for treatment."
+ },
+ "id": "mrsa",
+ "name": "MRSA",
+ "hardware": "HF Space cpu-upgrade (8 vCPU)",
+ "space": "Rik0411/medproqa",
+ "recorded_at": "2026-12-01T20:03:55+00:00"
+}

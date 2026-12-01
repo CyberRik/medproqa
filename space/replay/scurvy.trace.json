@@ -1,0 +1,731 @@
+{
+ "question": "Deficiency of which vitamin causes scurvy?",
+ "options": {
+  "A": "Vitamin A",
+  "B": "Vitamin B12",
+  "C": "Vitamin C",
+  "D": "Vitamin D"
+ },
+ "correct": "C",
+ "ft": {
+  "chunks": [
+   [
+    4.698,
+    "The"
+   ],
+   [
+    4.771,
+    " correct"
+   ],
+   [
+    4.841,
+    " answer"
+   ],
+   [
+    4.912,
+    " is"
+   ],
+   [
+    4.983,
+    " ("
+   ],
+   [
+    5.057,
+    "C"
+   ],
+   [
+    5.134,
+    ")"
+   ],
+   [
+    5.212,
+    " Vit"
+   ],
+   [
+    5.283,
+    "amin"
+   ],
+   [
+    5.352,
+    " C"
+   ],
+   [
+    5.426,
+    "."
+   ],
+   [
+    5.496,
+    " Vit"
+   ],
+   [
+    5.566,
+    "amin"
+   ],
+   [
+    5.636,
+    " C"
+   ],
+   [
+    5.706,
+    " def"
+   ],
+   [
+    5.776,
+    "ic"
+   ],
+   [
+    5.846,
+    "iency"
+   ],
+   [
+    5.919,
+    " leads"
+   ],
+   [
+    5.99,
+    " to"
+   ],
+   [
+    6.062,
+    " sc"
+   ],
+   [
+    6.133,
+    "ur"
+   ],
+   [
+    6.204,
+    "vy"
+   ],
+   [
+    6.277,
+    ","
+   ],
+   [
+    6.35,
+    " which"
+   ],
+   [
+    6.425,
+    " is"
+   ],
+   [
+    6.501,
+    " character"
+   ],
+   [
+    6.582,
+    "ized"
+   ],
+   [
+    6.657,
+    " by"
+   ],
+   [
+    6.73,
+    " sympt"
+   ],
+   [
+    6.803,
+    "oms"
+   ],
+   [
+    6.883,
+    " such"
+   ],
+   [
+    6.962,
+    " as"
+   ],
+   [
+    7.036,
+    " ble"
+   ],
+   [
+    7.11,
+    "eding"
+   ],
+   [
+    7.187,
+    " g"
+   ],
+   [
+    7.264,
+    "ums"
+   ],
+   [
+    7.343,
+    ","
+   ],
+   [
+    7.421,
+    " bru"
+   ],
+   [
+    7.497,
+    "ising"
+   ],
+   [
+    7.574,
+    ","
+   ],
+   [
+    7.653,
+    " and"
+   ],
+   [
+    7.731,
+    " poor"
+   ],
+   [
+    7.803,
+    " w"
+   ],
+   [
+    7.877,
+    "ound"
+   ],
+   [
+    7.95,
+    " he"
+   ],
+   [
+    8.022,
+    "aling"
+   ],
+   [
+    8.094,
+    " due"
+   ],
+   [
+    8.167,
+    " to"
+   ],
+   [
+    8.24,
+    " its"
+   ],
+   [
+    8.318,
+    " role"
+   ],
+   [
+    8.394,
+    " in"
+   ],
+   [
+    8.473,
+    " col"
+   ],
+   [
+    8.547,
+    "lagen"
+   ],
+   [
+    8.62,
+    " synth"
+   ],
+   [
+    8.693,
+    "esis"
+   ],
+   [
+    8.765,
+    " and"
+   ],
+   [
+    8.838,
+    " imm"
+   ],
+   [
+    8.912,
+    "une"
+   ],
+   [
+    8.986,
+    " function"
+   ],
+   [
+    9.062,
+    "."
+   ],
+   [
+    9.139,
+    " Vit"
+   ],
+   [
+    9.216,
+    "amin"
+   ],
+   [
+    9.294,
+    " B"
+   ],
+   [
+    9.371,
+    "1"
+   ],
+   [
+    9.449,
+    "2"
+   ],
+   [
+    9.527,
+    " def"
+   ],
+   [
+    9.605,
+    "ic"
+   ],
+   [
+    9.683,
+    "iency"
+   ],
+   [
+    9.76,
+    " typically"
+   ],
+   [
+    9.84,
+    " presents"
+   ],
+   [
+    9.917,
+    " with"
+   ],
+   [
+    9.994,
+    " ne"
+   ],
+   [
+    10.071,
+    "uro"
+   ],
+   [
+    10.147,
+    "log"
+   ],
+   [
+    10.222,
+    "ical"
+   ],
+   [
+    10.296,
+    " sympt"
+   ],
+   [
+    10.368,
+    "oms"
+   ],
+   [
+    10.439,
+    " and"
+   ],
+   [
+    10.511,
+    " an"
+   ],
+   [
+    10.583,
+    "emia"
+   ],
+   [
+    10.653,
+    ","
+   ],
+   [
+    10.728,
+    " not"
+   ],
+   [
+    10.8,
+    " sc"
+   ],
+   [
+    10.87,
+    "ur"
+   ],
+   [
+    10.946,
+    "vy"
+   ],
+   [
+    11.016,
+    "."
+   ]
+  ],
+  "pred": "B",
+  "probs": {
+   "A": 0.1697832133356106,
+   "B": 0.6541460837565163,
+   "C": 0.1760650597418559,
+   "D": 5.643166017327215e-06
+  },
+  "answer_t": 2.095,
+  "total_t": 11.161,
+  "rationale": "The correct answer is (C) Vitamin C. Vitamin C deficiency leads to scurvy, which is characterized by symptoms such as bleeding gums, bruising, and poor wound healing due to its role in collagen synthesis and immune function. Vitamin B12 deficiency typically presents with neurological symptoms and anemia, not scurvy."
+ },
+ "base": {
+  "chunks": [
+   [
+    4.235,
+    "S"
+   ],
+   [
+    4.445,
+    "cur"
+   ],
+   [
+    4.504,
+    "vy"
+   ],
+   [
+    4.578,
+    " is"
+   ],
+   [
+    4.653,
+    " caused"
+   ],
+   [
+    4.712,
+    " by"
+   ],
+   [
+    4.771,
+    " a"
+   ],
+   [
+    4.83,
+    " def"
+   ],
+   [
+    4.889,
+    "ic"
+   ],
+   [
+    4.948,
+    "iency"
+   ],
+   [
+    5.006,
+    " of"
+   ],
+   [
+    5.066,
+    " Vit"
+   ],
+   [
+    5.133,
+    "amin"
+   ],
+   [
+    5.192,
+    " C"
+   ],
+   [
+    5.251,
+    " ("
+   ],
+   [
+    5.311,
+    "as"
+   ],
+   [
+    5.369,
+    "cor"
+   ],
+   [
+    5.428,
+    "b"
+   ],
+   [
+    5.486,
+    "ic"
+   ],
+   [
+    5.545,
+    " acid"
+   ],
+   [
+    5.61,
+    "),"
+   ],
+   [
+    5.67,
+    " which"
+   ],
+   [
+    5.729,
+    " is"
+   ],
+   [
+    5.789,
+    " essential"
+   ],
+   [
+    5.848,
+    " for"
+   ],
+   [
+    5.907,
+    " the"
+   ],
+   [
+    5.965,
+    " synth"
+   ],
+   [
+    6.024,
+    "esis"
+   ],
+   [
+    6.085,
+    " of"
+   ],
+   [
+    6.159,
+    " col"
+   ],
+   [
+    6.222,
+    "lagen"
+   ],
+   [
+    6.284,
+    ","
+   ],
+   [
+    6.346,
+    " an"
+   ],
+   [
+    6.407,
+    " important"
+   ],
+   [
+    6.468,
+    " component"
+   ],
+   [
+    6.528,
+    " of"
+   ],
+   [
+    6.588,
+    " connect"
+   ],
+   [
+    6.658,
+    "ive"
+   ],
+   [
+    6.72,
+    " t"
+   ],
+   [
+    6.78,
+    "issue"
+   ],
+   [
+    6.841,
+    "."
+   ],
+   [
+    6.901,
+    " Without"
+   ],
+   [
+    6.961,
+    " ade"
+   ],
+   [
+    7.022,
+    "qu"
+   ],
+   [
+    7.096,
+    "ate"
+   ],
+   [
+    7.164,
+    " Vit"
+   ],
+   [
+    7.225,
+    "amin"
+   ],
+   [
+    7.285,
+    " C"
+   ],
+   [
+    7.345,
+    ","
+   ],
+   [
+    7.407,
+    " the"
+   ],
+   [
+    7.467,
+    " body"
+   ],
+   [
+    7.528,
+    " cannot"
+   ],
+   [
+    7.589,
+    " properly"
+   ],
+   [
+    7.65,
+    " form"
+   ],
+   [
+    7.713,
+    " col"
+   ],
+   [
+    7.776,
+    "lagen"
+   ],
+   [
+    7.837,
+    ","
+   ],
+   [
+    7.897,
+    " leading"
+   ],
+   [
+    7.958,
+    " to"
+   ],
+   [
+    8.018,
+    " sympt"
+   ],
+   [
+    8.079,
+    "oms"
+   ],
+   [
+    8.143,
+    " such"
+   ],
+   [
+    8.205,
+    " as"
+   ],
+   [
+    8.265,
+    " ble"
+   ],
+   [
+    8.325,
+    "eding"
+   ],
+   [
+    8.385,
+    " g"
+   ],
+   [
+    8.445,
+    "ums"
+   ],
+   [
+    8.506,
+    ","
+   ],
+   [
+    8.566,
+    " bru"
+   ],
+   [
+    8.626,
+    "ising"
+   ],
+   [
+    8.686,
+    ","
+   ],
+   [
+    8.746,
+    " and"
+   ],
+   [
+    8.805,
+    " poor"
+   ],
+   [
+    8.865,
+    " w"
+   ],
+   [
+    8.925,
+    "ound"
+   ],
+   [
+    8.985,
+    " he"
+   ],
+   [
+    9.043,
+    "aling"
+   ],
+   [
+    9.103,
+    ","
+   ],
+   [
+    9.162,
+    " which"
+   ],
+   [
+    9.221,
+    " are"
+   ],
+   [
+    9.284,
+    " characteristic"
+   ],
+   [
+    9.343,
+    " of"
+   ],
+   [
+    9.403,
+    " sc"
+   ],
+   [
+    9.461,
+    "ur"
+   ],
+   [
+    9.519,
+    "vy"
+   ],
+   [
+    9.586,
+    "."
+   ]
+  ],
+  "pred": "C",
+  "probs": {
+   "A": 0.0018380342722123235,
+   "B": 0.0002259690113755782,
+   "C": 0.9978187735870109,
+   "D": 0.00011722312940134511
+  },
+  "answer_t": 1.678,
+  "total_t": 9.645,
+  "rationale": "Scurvy is caused by a deficiency of Vitamin C (ascorbic acid), which is essential for the synthesis of collagen, an important component of connective tissue. Without adequate Vitamin C, the body cannot properly form collagen, leading to symptoms such as bleeding gums, bruising, and poor wound healing, which are characteristic of scurvy."
+ },
+ "id": "scurvy",
+ "name": "Scurvy",
+ "hardware": "HF Space cpu-upgrade (8 vCPU)",
+ "space": "Rik0411/medproqa",
+ "recorded_at": "2026-12-01T19:55:23+00:00"
+}

@@ -1,0 +1,779 @@
+{
+ "question": "A positive Murphy's sign is associated with:",
+ "options": {
+  "A": "Acute appendicitis",
+  "B": "Acute cholecystitis",
+  "C": "Acute pancreatitis",
+  "D": "Acute diverticulitis"
+ },
+ "correct": "B",
+ "ft": {
+  "chunks": [
+   [
+    4.831,
+    "M"
+   ],
+   [
+    4.911,
+    "ur"
+   ],
+   [
+    4.988,
+    "phy"
+   ],
+   [
+    5.065,
+    "'"
+   ],
+   [
+    5.14,
+    "s"
+   ],
+   [
+    5.218,
+    " sign"
+   ],
+   [
+    5.294,
+    " is"
+   ],
+   [
+    5.37,
+    " el"
+   ],
+   [
+    5.445,
+    "ic"
+   ],
+   [
+    5.522,
+    "ited"
+   ],
+   [
+    5.597,
+    " by"
+   ],
+   [
+    5.675,
+    " pal"
+   ],
+   [
+    5.753,
+    "p"
+   ],
+   [
+    5.829,
+    "ation"
+   ],
+   [
+    5.905,
+    " of"
+   ],
+   [
+    5.98,
+    " the"
+   ],
+   [
+    6.054,
+    " right"
+   ],
+   [
+    6.127,
+    " upper"
+   ],
+   [
+    6.2,
+    " quadr"
+   ],
+   [
+    6.273,
+    "ant"
+   ],
+   [
+    6.347,
+    " of"
+   ],
+   [
+    6.422,
+    " the"
+   ],
+   [
+    6.495,
+    " ab"
+   ],
+   [
+    6.568,
+    "d"
+   ],
+   [
+    6.642,
+    "omen"
+   ],
+   [
+    6.749,
+    ","
+   ],
+   [
+    6.822,
+    " which"
+   ],
+   [
+    6.895,
+    " causes"
+   ],
+   [
+    6.97,
+    " pain"
+   ],
+   [
+    7.045,
+    " and"
+   ],
+   [
+    7.12,
+    " dis"
+   ],
+   [
+    7.191,
+    "com"
+   ],
+   [
+    7.264,
+    "fort"
+   ],
+   [
+    7.338,
+    " in"
+   ],
+   [
+    7.409,
+    " patients"
+   ],
+   [
+    7.482,
+    " with"
+   ],
+   [
+    7.555,
+    " ac"
+   ],
+   [
+    7.625,
+    "ute"
+   ],
+   [
+    7.706,
+    " ch"
+   ],
+   [
+    7.8,
+    "ole"
+   ],
+   [
+    7.872,
+    "c"
+   ],
+   [
+    7.945,
+    "yst"
+   ],
+   [
+    8.025,
+    "itis"
+   ],
+   [
+    8.102,
+    " due"
+   ],
+   [
+    8.178,
+    " to"
+   ],
+   [
+    8.249,
+    " infl"
+   ],
+   [
+    8.319,
+    "amm"
+   ],
+   [
+    8.41,
+    "ation"
+   ],
+   [
+    8.494,
+    " of"
+   ],
+   [
+    8.564,
+    " the"
+   ],
+   [
+    8.635,
+    " gall"
+   ],
+   [
+    8.707,
+    "bl"
+   ],
+   [
+    8.779,
+    "ad"
+   ],
+   [
+    8.85,
+    "der"
+   ],
+   [
+    8.921,
+    "."
+   ],
+   [
+    8.994,
+    " This"
+   ],
+   [
+    9.069,
+    " sign"
+   ],
+   [
+    9.142,
+    " is"
+   ],
+   [
+    9.244,
+    " not"
+   ],
+   [
+    9.319,
+    " typically"
+   ],
+   [
+    9.393,
+    " associated"
+   ],
+   [
+    9.467,
+    " with"
+   ],
+   [
+    9.539,
+    " ac"
+   ],
+   [
+    9.613,
+    "ute"
+   ],
+   [
+    9.692,
+    " append"
+   ],
+   [
+    9.772,
+    "ic"
+   ],
+   [
+    9.852,
+    "itis"
+   ],
+   [
+    9.931,
+    ","
+   ],
+   [
+    10.005,
+    " which"
+   ],
+   [
+    10.092,
+    " usually"
+   ],
+   [
+    10.19,
+    " presents"
+   ],
+   [
+    10.263,
+    " with"
+   ],
+   [
+    10.337,
+    " pain"
+   ],
+   [
+    10.411,
+    " in"
+   ],
+   [
+    10.484,
+    " the"
+   ],
+   [
+    10.557,
+    " lower"
+   ],
+   [
+    10.629,
+    " right"
+   ],
+   [
+    10.702,
+    " quadr"
+   ],
+   [
+    10.774,
+    "ant"
+   ],
+   [
+    10.883,
+    "."
+   ]
+  ],
+  "pred": "A",
+  "probs": {
+   "A": 0.8255670123907007,
+   "B": 0.17219746129927316,
+   "C": 0.002235226427401758,
+   "D": 2.9988262440615177e-07
+  },
+  "answer_t": 2.331,
+  "total_t": 11.033,
+  "rationale": "Murphy's sign is elicited by palpation of the right upper quadrant of the abdomen, which causes pain and discomfort in patients with acute cholecystitis due to inflammation of the gallbladder. This sign is not typically associated with acute appendicitis, which usually presents with pain in the lower right quadrant."
+ },
+ "base": {
+  "chunks": [
+   [
+    4.198,
+    "The"
+   ],
+   [
+    4.263,
+    " clin"
+   ],
+   [
+    4.325,
+    "ical"
+   ],
+   [
+    4.387,
+    " reasoning"
+   ],
+   [
+    4.448,
+    " for"
+   ],
+   [
+    4.507,
+    " choosing"
+   ],
+   [
+    4.567,
+    " ("
+   ],
+   [
+    4.628,
+    "B"
+   ],
+   [
+    4.69,
+    ")"
+   ],
+   [
+    4.754,
+    " Ac"
+   ],
+   [
+    4.818,
+    "ute"
+   ],
+   [
+    4.883,
+    " ch"
+   ],
+   [
+    4.943,
+    "ole"
+   ],
+   [
+    5.002,
+    "c"
+   ],
+   [
+    5.062,
+    "yst"
+   ],
+   [
+    5.123,
+    "itis"
+   ],
+   [
+    5.184,
+    " is"
+   ],
+   [
+    5.245,
+    " that"
+   ],
+   [
+    5.31,
+    " Mur"
+   ],
+   [
+    5.375,
+    "phy"
+   ],
+   [
+    5.44,
+    "'"
+   ],
+   [
+    5.503,
+    "s"
+   ],
+   [
+    5.564,
+    " sign"
+   ],
+   [
+    5.625,
+    ","
+   ],
+   [
+    5.689,
+    " which"
+   ],
+   [
+    5.75,
+    " is"
+   ],
+   [
+    5.811,
+    " el"
+   ],
+   [
+    5.873,
+    "ic"
+   ],
+   [
+    5.931,
+    "ited"
+   ],
+   [
+    5.99,
+    " by"
+   ],
+   [
+    6.05,
+    " pal"
+   ],
+   [
+    6.11,
+    "p"
+   ],
+   [
+    6.17,
+    "ation"
+   ],
+   [
+    6.23,
+    " of"
+   ],
+   [
+    6.289,
+    " the"
+   ],
+   [
+    6.349,
+    " right"
+   ],
+   [
+    6.407,
+    " upper"
+   ],
+   [
+    6.466,
+    " quadr"
+   ],
+   [
+    6.525,
+    "ant"
+   ],
+   [
+    6.584,
+    " during"
+   ],
+   [
+    6.644,
+    " insp"
+   ],
+   [
+    6.705,
+    "iration"
+   ],
+   [
+    6.767,
+    " and"
+   ],
+   [
+    6.829,
+    " causing"
+   ],
+   [
+    6.89,
+    " a"
+   ],
+   [
+    6.952,
+    " sudden"
+   ],
+   [
+    7.014,
+    " stop"
+   ],
+   [
+    7.075,
+    " in"
+   ],
+   [
+    7.136,
+    " insp"
+   ],
+   [
+    7.198,
+    "iration"
+   ],
+   [
+    7.26,
+    " due"
+   ],
+   [
+    7.321,
+    " to"
+   ],
+   [
+    7.383,
+    " pain"
+   ],
+   [
+    7.444,
+    ","
+   ],
+   [
+    7.505,
+    " is"
+   ],
+   [
+    7.566,
+    " a"
+   ],
+   [
+    7.632,
+    " classic"
+   ],
+   [
+    7.696,
+    " physical"
+   ],
+   [
+    7.755,
+    " exam"
+   ],
+   [
+    7.814,
+    "ination"
+   ],
+   [
+    7.873,
+    " finding"
+   ],
+   [
+    7.932,
+    " in"
+   ],
+   [
+    7.99,
+    " patients"
+   ],
+   [
+    8.049,
+    " with"
+   ],
+   [
+    8.108,
+    " gall"
+   ],
+   [
+    8.17,
+    "bl"
+   ],
+   [
+    8.233,
+    "ad"
+   ],
+   [
+    8.296,
+    "der"
+   ],
+   [
+    8.357,
+    " infl"
+   ],
+   [
+    8.417,
+    "amm"
+   ],
+   [
+    8.478,
+    "ation"
+   ],
+   [
+    8.539,
+    ","
+   ],
+   [
+    8.599,
+    " as"
+   ],
+   [
+    8.661,
+    " seen"
+   ],
+   [
+    8.722,
+    " in"
+   ],
+   [
+    8.783,
+    " ac"
+   ],
+   [
+    8.843,
+    "ute"
+   ],
+   [
+    8.904,
+    " ch"
+   ],
+   [
+    8.964,
+    "ole"
+   ],
+   [
+    9.025,
+    "c"
+   ],
+   [
+    9.085,
+    "yst"
+   ],
+   [
+    9.143,
+    "itis"
+   ],
+   [
+    9.203,
+    "."
+   ],
+   [
+    9.262,
+    " This"
+   ],
+   [
+    9.321,
+    " sign"
+   ],
+   [
+    9.382,
+    " indicates"
+   ],
+   [
+    9.446,
+    " gall"
+   ],
+   [
+    9.509,
+    "bl"
+   ],
+   [
+    9.571,
+    "ad"
+   ],
+   [
+    9.631,
+    "der"
+   ],
+   [
+    9.691,
+    " ir"
+   ],
+   [
+    9.75,
+    "rit"
+   ],
+   [
+    9.809,
+    "ation"
+   ],
+   [
+    9.868,
+    " and"
+   ],
+   [
+    9.928,
+    " is"
+   ],
+   [
+    9.987,
+    " not"
+   ],
+   [
+    10.045,
+    " typically"
+   ],
+   [
+    10.105,
+    " associated"
+   ],
+   [
+    10.164,
+    " with"
+   ],
+   [
+    10.224,
+    " the"
+   ],
+   [
+    10.287,
+    " other"
+   ],
+   [
+    10.348,
+    " conditions"
+   ],
+   [
+    10.407,
+    " listed"
+   ],
+   [
+    10.466,
+    "."
+   ]
+  ],
+  "pred": "B",
+  "probs": {
+   "A": 0.04716367992326357,
+   "B": 0.9526167148052479,
+   "C": 9.323667300540368e-05,
+   "D": 0.00012636859848309684
+  },
+  "answer_t": 1.84,
+  "total_t": 10.525,
+  "rationale": "The clinical reasoning for choosing (B) Acute cholecystitis is that Murphy's sign, which is elicited by palpation of the right upper quadrant during inspiration and causing a sudden stop in inspiration due to pain, is a classic physical examination finding in patients with gallbladder inflammation, as seen in acute cholecystitis. This sign indicates gallbladder irritation and is not typically associated with the other conditions listed."
+ },
+ "id": "murphy",
+ "name": "Murphy's sign",
+ "hardware": "HF Space cpu-upgrade (8 vCPU)",
+ "space": "Rik0411/medproqa",
+ "recorded_at": "2026-12-01T20:02:44+00:00"
+}

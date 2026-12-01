@@ -1,0 +1,571 @@
+{
+ "question": "Koplik spots on the buccal mucosa are characteristic of:",
+ "options": {
+  "A": "Rubella",
+  "B": "Measles",
+  "C": "Mumps",
+  "D": "Chickenpox"
+ },
+ "correct": "B",
+ "ft": {
+  "chunks": [
+   [
+    4.518,
+    "K"
+   ],
+   [
+    4.681,
+    "op"
+   ],
+   [
+    4.756,
+    "lik"
+   ],
+   [
+    4.831,
+    " sp"
+   ],
+   [
+    4.905,
+    "ots"
+   ],
+   [
+    4.978,
+    " are"
+   ],
+   [
+    5.052,
+    " small"
+   ],
+   [
+    5.123,
+    ","
+   ],
+   [
+    5.194,
+    " white"
+   ],
+   [
+    5.264,
+    " les"
+   ],
+   [
+    5.338,
+    "ions"
+   ],
+   [
+    5.408,
+    " on"
+   ],
+   [
+    5.481,
+    " the"
+   ],
+   [
+    5.557,
+    " bu"
+   ],
+   [
+    5.633,
+    "cc"
+   ],
+   [
+    5.709,
+    "al"
+   ],
+   [
+    5.781,
+    " m"
+   ],
+   [
+    5.853,
+    "uc"
+   ],
+   [
+    5.924,
+    "osa"
+   ],
+   [
+    5.995,
+    " and"
+   ],
+   [
+    6.068,
+    " are"
+   ],
+   [
+    6.144,
+    " path"
+   ],
+   [
+    6.219,
+    "ogn"
+   ],
+   [
+    6.294,
+    "om"
+   ],
+   [
+    6.366,
+    "onic"
+   ],
+   [
+    6.437,
+    " for"
+   ],
+   [
+    6.507,
+    " Rub"
+   ],
+   [
+    6.575,
+    "ella"
+   ],
+   [
+    6.645,
+    " ("
+   ],
+   [
+    6.721,
+    "G"
+   ],
+   [
+    6.798,
+    "erman"
+   ],
+   [
+    6.871,
+    " meas"
+   ],
+   [
+    6.941,
+    "les"
+   ],
+   [
+    7.01,
+    ")."
+   ],
+   [
+    7.081,
+    " These"
+   ],
+   [
+    7.152,
+    " sp"
+   ],
+   [
+    7.226,
+    "ots"
+   ],
+   [
+    7.298,
+    " preced"
+   ],
+   [
+    7.371,
+    "e"
+   ],
+   [
+    7.441,
+    " the"
+   ],
+   [
+    7.513,
+    " r"
+   ],
+   [
+    7.583,
+    "ash"
+   ],
+   [
+    7.654,
+    " by"
+   ],
+   [
+    7.724,
+    " "
+   ],
+   [
+    7.794,
+    "1"
+   ],
+   [
+    7.865,
+    "-"
+   ],
+   [
+    7.934,
+    "2"
+   ],
+   [
+    8.003,
+    " days"
+   ],
+   [
+    8.073,
+    " and"
+   ],
+   [
+    8.142,
+    " are"
+   ],
+   [
+    8.211,
+    " a"
+   ],
+   [
+    8.281,
+    " key"
+   ],
+   [
+    8.351,
+    " di"
+   ],
+   [
+    8.421,
+    "agnostic"
+   ],
+   [
+    8.49,
+    " feature"
+   ],
+   [
+    8.559,
+    "."
+   ]
+  ],
+  "pred": "A",
+  "probs": {
+   "A": 0.9450271740957693,
+   "B": 0.04685794193016964,
+   "C": 0.008114719669497585,
+   "D": 1.6430456337297663e-07
+  },
+  "answer_t": 1.805,
+  "total_t": 8.699,
+  "rationale": "Koplik spots are small, white lesions on the buccal mucosa and are pathognomonic for Rubella (German measles). These spots precede the rash by 1-2 days and are a key diagnostic feature."
+ },
+ "base": {
+  "chunks": [
+   [
+    4.315,
+    "K"
+   ],
+   [
+    4.404,
+    "op"
+   ],
+   [
+    4.467,
+    "lik"
+   ],
+   [
+    4.529,
+    " sp"
+   ],
+   [
+    4.592,
+    "ots"
+   ],
+   [
+    4.652,
+    ","
+   ],
+   [
+    4.712,
+    " which"
+   ],
+   [
+    4.771,
+    " are"
+   ],
+   [
+    4.831,
+    " small"
+   ],
+   [
+    4.889,
+    ","
+   ],
+   [
+    4.949,
+    " white"
+   ],
+   [
+    5.009,
+    " les"
+   ],
+   [
+    5.069,
+    "ions"
+   ],
+   [
+    5.129,
+    " with"
+   ],
+   [
+    5.187,
+    " a"
+   ],
+   [
+    5.246,
+    " red"
+   ],
+   [
+    5.31,
+    " base"
+   ],
+   [
+    5.372,
+    " found"
+   ],
+   [
+    5.43,
+    " on"
+   ],
+   [
+    5.489,
+    " the"
+   ],
+   [
+    5.55,
+    " bu"
+   ],
+   [
+    5.614,
+    "cc"
+   ],
+   [
+    5.677,
+    "al"
+   ],
+   [
+    5.74,
+    " m"
+   ],
+   [
+    5.799,
+    "uc"
+   ],
+   [
+    5.858,
+    "osa"
+   ],
+   [
+    5.916,
+    ","
+   ],
+   [
+    5.975,
+    " are"
+   ],
+   [
+    6.035,
+    " path"
+   ],
+   [
+    6.094,
+    "ogn"
+   ],
+   [
+    6.153,
+    "om"
+   ],
+   [
+    6.211,
+    "onic"
+   ],
+   [
+    6.269,
+    " for"
+   ],
+   [
+    6.328,
+    " meas"
+   ],
+   [
+    6.388,
+    "les"
+   ],
+   [
+    6.447,
+    ","
+   ],
+   [
+    6.506,
+    " making"
+   ],
+   [
+    6.565,
+    " ("
+   ],
+   [
+    6.624,
+    "B"
+   ],
+   [
+    6.683,
+    ")"
+   ],
+   [
+    6.741,
+    " the"
+   ],
+   [
+    6.8,
+    " correct"
+   ],
+   [
+    6.859,
+    " choice"
+   ],
+   [
+    6.918,
+    "."
+   ],
+   [
+    6.977,
+    " These"
+   ],
+   [
+    7.035,
+    " sp"
+   ],
+   [
+    7.095,
+    "ots"
+   ],
+   [
+    7.154,
+    " typically"
+   ],
+   [
+    7.212,
+    " preced"
+   ],
+   [
+    7.27,
+    "e"
+   ],
+   [
+    7.329,
+    " the"
+   ],
+   [
+    7.389,
+    " meas"
+   ],
+   [
+    7.448,
+    "les"
+   ],
+   [
+    7.508,
+    " r"
+   ],
+   [
+    7.566,
+    "ash"
+   ],
+   [
+    7.625,
+    " by"
+   ],
+   [
+    7.685,
+    " a"
+   ],
+   [
+    7.744,
+    " few"
+   ],
+   [
+    7.803,
+    " days"
+   ],
+   [
+    7.862,
+    " and"
+   ],
+   [
+    7.922,
+    " are"
+   ],
+   [
+    7.981,
+    " considered"
+   ],
+   [
+    8.04,
+    " a"
+   ],
+   [
+    8.099,
+    " key"
+   ],
+   [
+    8.161,
+    " di"
+   ],
+   [
+    8.224,
+    "agnostic"
+   ],
+   [
+    8.285,
+    " indicator"
+   ],
+   [
+    8.349,
+    " due"
+   ],
+   [
+    8.418,
+    " to"
+   ],
+   [
+    8.481,
+    " their"
+   ],
+   [
+    8.542,
+    " unique"
+   ],
+   [
+    8.604,
+    " appearance"
+   ],
+   [
+    8.665,
+    " and"
+   ],
+   [
+    8.726,
+    " distribution"
+   ],
+   [
+    8.787,
+    " pattern"
+   ],
+   [
+    8.847,
+    "."
+   ]
+  ],
+  "pred": "B",
+  "probs": {
+   "A": 0.0020232898971682214,
+   "B": 0.997595024755628,
+   "C": 0.00016870938288664802,
+   "D": 0.00021297596431712036
+  },
+  "answer_t": 2.107,
+  "total_t": 8.908,
+  "rationale": "Koplik spots, which are small, white lesions with a red base found on the buccal mucosa, are pathognomonic for measles, making (B) the correct choice. These spots typically precede the measles rash by a few days and are considered a key diagnostic indicator due to their unique appearance and distribution pattern."
+ },
+ "id": "koplik",
+ "name": "Koplik spots",
+ "hardware": "HF Space cpu-upgrade (8 vCPU)",
+ "space": "Rik0411/medproqa",
+ "recorded_at": "2026-12-01T19:59:38+00:00"
+}

@@ -1,0 +1,871 @@
+{
+ "question": "What is the most common cause of Cushing syndrome overall?",
+ "options": {
+  "A": "Pituitary adenoma",
+  "B": "Adrenal adenoma",
+  "C": "Exogenous glucocorticoid therapy",
+  "D": "Ectopic ACTH secretion"
+ },
+ "correct": "C",
+ "ft": {
+  "chunks": [
+   [
+    5.072,
+    "Ad"
+   ],
+   [
+    5.153,
+    "ren"
+   ],
+   [
+    5.232,
+    "al"
+   ],
+   [
+    5.311,
+    " ad"
+   ],
+   [
+    5.387,
+    "en"
+   ],
+   [
+    5.465,
+    "omas"
+   ],
+   [
+    5.543,
+    " are"
+   ],
+   [
+    5.621,
+    " the"
+   ],
+   [
+    5.695,
+    " most"
+   ],
+   [
+    5.767,
+    " common"
+   ],
+   [
+    5.84,
+    " cause"
+   ],
+   [
+    5.916,
+    " of"
+   ],
+   [
+    5.99,
+    " C"
+   ],
+   [
+    6.068,
+    "ushing"
+   ],
+   [
+    6.142,
+    " synd"
+   ],
+   [
+    6.215,
+    "rome"
+   ],
+   [
+    6.288,
+    " because"
+   ],
+   [
+    6.36,
+    " they"
+   ],
+   [
+    6.436,
+    " account"
+   ],
+   [
+    6.509,
+    " for"
+   ],
+   [
+    6.583,
+    " approximately"
+   ],
+   [
+    6.657,
+    " "
+   ],
+   [
+    6.731,
+    "7"
+   ],
+   [
+    6.803,
+    "0"
+   ],
+   [
+    6.876,
+    "%"
+   ],
+   [
+    6.948,
+    " of"
+   ],
+   [
+    7.02,
+    " cases"
+   ],
+   [
+    7.094,
+    ","
+   ],
+   [
+    7.17,
+    " often"
+   ],
+   [
+    7.244,
+    " present"
+   ],
+   [
+    7.325,
+    "ing"
+   ],
+   [
+    7.4,
+    " with"
+   ],
+   [
+    7.476,
+    " sympt"
+   ],
+   [
+    7.551,
+    "oms"
+   ],
+   [
+    7.627,
+    " of"
+   ],
+   [
+    7.7,
+    " cort"
+   ],
+   [
+    7.773,
+    "is"
+   ],
+   [
+    7.846,
+    "ol"
+   ],
+   [
+    7.921,
+    " excess"
+   ],
+   [
+    7.994,
+    " due"
+   ],
+   [
+    8.067,
+    " to"
+   ],
+   [
+    8.141,
+    " autonom"
+   ],
+   [
+    8.214,
+    "ous"
+   ],
+   [
+    8.288,
+    " cort"
+   ],
+   [
+    8.362,
+    "is"
+   ],
+   [
+    8.437,
+    "ol"
+   ],
+   [
+    8.516,
+    " production"
+   ],
+   [
+    8.591,
+    " by"
+   ],
+   [
+    8.665,
+    " the"
+   ],
+   [
+    8.743,
+    " tum"
+   ],
+   [
+    8.82,
+    "or"
+   ],
+   [
+    8.898,
+    "."
+   ],
+   [
+    8.971,
+    " This"
+   ],
+   [
+    9.045,
+    " pre"
+   ],
+   [
+    9.118,
+    "val"
+   ],
+   [
+    9.191,
+    "ence"
+   ],
+   [
+    9.272,
+    ","
+   ],
+   [
+    9.346,
+    " combined"
+   ],
+   [
+    9.421,
+    " with"
+   ],
+   [
+    9.494,
+    " the"
+   ],
+   [
+    9.567,
+    " fact"
+   ],
+   [
+    9.64,
+    " that"
+   ],
+   [
+    9.713,
+    " ad"
+   ],
+   [
+    9.787,
+    "ren"
+   ],
+   [
+    9.86,
+    "al"
+   ],
+   [
+    9.932,
+    " ad"
+   ],
+   [
+    10.005,
+    "en"
+   ],
+   [
+    10.078,
+    "omas"
+   ],
+   [
+    10.15,
+    " are"
+   ],
+   [
+    10.227,
+    " frequently"
+   ],
+   [
+    10.302,
+    " ben"
+   ],
+   [
+    10.376,
+    "ign"
+   ],
+   [
+    10.453,
+    " and"
+   ],
+   [
+    10.527,
+    " am"
+   ],
+   [
+    10.6,
+    "enable"
+   ],
+   [
+    10.672,
+    " to"
+   ],
+   [
+    10.754,
+    " surg"
+   ],
+   [
+    10.827,
+    "ical"
+   ],
+   [
+    10.901,
+    " removal"
+   ],
+   [
+    10.974,
+    ","
+   ],
+   [
+    11.048,
+    " makes"
+   ],
+   [
+    11.121,
+    " them"
+   ],
+   [
+    11.194,
+    " the"
+   ],
+   [
+    11.27,
+    " most"
+   ],
+   [
+    11.348,
+    " common"
+   ],
+   [
+    11.424,
+    " cause"
+   ],
+   [
+    11.507,
+    " overall"
+   ],
+   [
+    11.58,
+    "."
+   ]
+  ],
+  "pred": "B",
+  "probs": {
+   "A": 0.13171729884605252,
+   "B": 0.5136017723447064,
+   "C": 0.35465044820369385,
+   "D": 3.048060554726557e-05
+  },
+  "answer_t": 2.178,
+  "total_t": 11.732,
+  "rationale": "Adrenal adenomas are the most common cause of Cushing syndrome because they account for approximately 70% of cases, often presenting with symptoms of cortisol excess due to autonomous cortisol production by the tumor. This prevalence, combined with the fact that adrenal adenomas are frequently benign and amenable to surgical removal, makes them the most common cause overall."
+ },
+ "base": {
+  "chunks": [
+   [
+    5.338,
+    "("
+   ],
+   [
+    5.409,
+    "C"
+   ],
+   [
+    5.498,
+    ")"
+   ],
+   [
+    5.584,
+    " Ex"
+   ],
+   [
+    5.653,
+    "ogen"
+   ],
+   [
+    5.722,
+    "ous"
+   ],
+   [
+    5.791,
+    " gl"
+   ],
+   [
+    5.86,
+    "uc"
+   ],
+   [
+    5.928,
+    "oc"
+   ],
+   [
+    5.997,
+    "ort"
+   ],
+   [
+    6.066,
+    "ico"
+   ],
+   [
+    6.13,
+    "id"
+   ],
+   [
+    6.195,
+    " ther"
+   ],
+   [
+    6.29,
+    "apy"
+   ],
+   [
+    6.351,
+    " is"
+   ],
+   [
+    6.412,
+    " the"
+   ],
+   [
+    6.473,
+    " most"
+   ],
+   [
+    6.533,
+    " common"
+   ],
+   [
+    6.595,
+    " cause"
+   ],
+   [
+    6.656,
+    " of"
+   ],
+   [
+    6.722,
+    " C"
+   ],
+   [
+    6.788,
+    "ushing"
+   ],
+   [
+    6.853,
+    " synd"
+   ],
+   [
+    6.917,
+    "rome"
+   ],
+   [
+    6.998,
+    " because"
+   ],
+   [
+    7.078,
+    " it"
+   ],
+   [
+    7.138,
+    " is"
+   ],
+   [
+    7.197,
+    " widely"
+   ],
+   [
+    7.258,
+    " pres"
+   ],
+   [
+    7.318,
+    "cribed"
+   ],
+   [
+    7.378,
+    " for"
+   ],
+   [
+    7.438,
+    " various"
+   ],
+   [
+    7.498,
+    " infl"
+   ],
+   [
+    7.559,
+    "am"
+   ],
+   [
+    7.619,
+    "mat"
+   ],
+   [
+    7.686,
+    "ory"
+   ],
+   [
+    7.783,
+    " and"
+   ],
+   [
+    7.842,
+    " auto"
+   ],
+   [
+    7.904,
+    "imm"
+   ],
+   [
+    7.964,
+    "une"
+   ],
+   [
+    8.023,
+    " conditions"
+   ],
+   [
+    8.083,
+    ","
+   ],
+   [
+    8.142,
+    " leading"
+   ],
+   [
+    8.201,
+    " to"
+   ],
+   [
+    8.261,
+    " i"
+   ],
+   [
+    8.321,
+    "atro"
+   ],
+   [
+    8.38,
+    "gen"
+   ],
+   [
+    8.44,
+    "ic"
+   ],
+   [
+    8.5,
+    " C"
+   ],
+   [
+    8.561,
+    "ushing"
+   ],
+   [
+    8.662,
+    " synd"
+   ],
+   [
+    8.723,
+    "rome"
+   ],
+   [
+    8.785,
+    " when"
+   ],
+   [
+    8.845,
+    " used"
+   ],
+   [
+    8.907,
+    " in"
+   ],
+   [
+    8.967,
+    " high"
+   ],
+   [
+    9.03,
+    " dos"
+   ],
+   [
+    9.089,
+    "es"
+   ],
+   [
+    9.149,
+    " or"
+   ],
+   [
+    9.208,
+    " for"
+   ],
+   [
+    9.268,
+    " prolong"
+   ],
+   [
+    9.327,
+    "ed"
+   ],
+   [
+    9.388,
+    " periods"
+   ],
+   [
+    9.448,
+    "."
+   ],
+   [
+    9.507,
+    " The"
+   ],
+   [
+    9.603,
+    " pre"
+   ],
+   [
+    9.663,
+    "val"
+   ],
+   [
+    9.722,
+    "ence"
+   ],
+   [
+    9.783,
+    " of"
+   ],
+   [
+    9.842,
+    " this"
+   ],
+   [
+    9.901,
+    " cause"
+   ],
+   [
+    9.962,
+    " is"
+   ],
+   [
+    10.022,
+    " higher"
+   ],
+   [
+    10.081,
+    " compared"
+   ],
+   [
+    10.139,
+    " to"
+   ],
+   [
+    10.201,
+    " end"
+   ],
+   [
+    10.262,
+    "ogen"
+   ],
+   [
+    10.323,
+    "ous"
+   ],
+   [
+    10.386,
+    " causes"
+   ],
+   [
+    10.453,
+    " like"
+   ],
+   [
+    10.512,
+    " p"
+   ],
+   [
+    10.571,
+    "itu"
+   ],
+   [
+    10.632,
+    "it"
+   ],
+   [
+    10.7,
+    "ary"
+   ],
+   [
+    10.767,
+    " ad"
+   ],
+   [
+    10.829,
+    "en"
+   ],
+   [
+    10.892,
+    "omas"
+   ],
+   [
+    10.956,
+    ","
+   ],
+   [
+    11.018,
+    " ad"
+   ],
+   [
+    11.079,
+    "ren"
+   ],
+   [
+    11.138,
+    "al"
+   ],
+   [
+    11.198,
+    " ad"
+   ],
+   [
+    11.257,
+    "en"
+   ],
+   [
+    11.316,
+    "omas"
+   ],
+   [
+    11.375,
+    ","
+   ],
+   [
+    11.441,
+    " or"
+   ],
+   [
+    11.5,
+    " e"
+   ],
+   [
+    11.558,
+    "ct"
+   ],
+   [
+    11.617,
+    "op"
+   ],
+   [
+    11.677,
+    "ic"
+   ],
+   [
+    11.737,
+    " A"
+   ],
+   [
+    11.796,
+    "CT"
+   ],
+   [
+    11.855,
+    "H"
+   ],
+   [
+    11.915,
+    " secret"
+   ],
+   [
+    11.976,
+    "ion"
+   ],
+   [
+    12.036,
+    ","
+   ],
+   [
+    12.095,
+    " which"
+   ],
+   [
+    12.155,
+    " are"
+   ],
+   [
+    12.214,
+    " less"
+   ],
+   [
+    12.275,
+    " common"
+   ],
+   [
+    12.344,
+    " and"
+   ],
+   [
+    12.403,
+    " often"
+   ],
+   [
+    12.462,
+    " associated"
+   ],
+   [
+    12.52,
+    " with"
+   ],
+   [
+    12.579,
+    " specific"
+   ],
+   [
+    12.637,
+    " clin"
+   ],
+   [
+    12.698,
+    "ical"
+   ],
+   [
+    12.759,
+    " scenarios"
+   ],
+   [
+    12.819,
+    "."
+   ]
+  ],
+  "pred": "C",
+  "probs": {
+   "A": 0.0025259582182065804,
+   "B": 0.0040657544991179,
+   "C": 0.9932002563217337,
+   "D": 0.0002080309609418346
+  },
+  "answer_t": 2.537,
+  "total_t": 12.878,
+  "rationale": "(C) Exogenous glucocorticoid therapy is the most common cause of Cushing syndrome because it is widely prescribed for various inflammatory and autoimmune conditions, leading to iatrogenic Cushing syndrome when used in high doses or for prolonged periods. The prevalence of this cause is higher compared to endogenous causes like pituitary adenomas, adrenal adenomas, or ectopic ACTH secretion, which are less common and often associated with specific clinical scenarios."
+ },
+ "id": "cushing",
+ "name": "Cushing syndrome",
+ "hardware": "HF Space cpu-upgrade (8 vCPU)",
+ "space": "Rik0411/medproqa",
+ "recorded_at": "2026-12-01T20:02:22+00:00"
+}

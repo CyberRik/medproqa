@@ -1,0 +1,755 @@
+{
+ "question": "Wernicke encephalopathy is caused by deficiency of:",
+ "options": {
+  "A": "Thiamine",
+  "B": "Niacin",
+  "C": "Pyridoxine",
+  "D": "Folic acid"
+ },
+ "correct": "A",
+ "ft": {
+  "chunks": [
+   [
+    4.387,
+    "Th"
+   ],
+   [
+    4.53,
+    "iam"
+   ],
+   [
+    4.604,
+    "ine"
+   ],
+   [
+    4.678,
+    " def"
+   ],
+   [
+    4.752,
+    "ic"
+   ],
+   [
+    4.825,
+    "iency"
+   ],
+   [
+    4.9,
+    " leads"
+   ],
+   [
+    4.974,
+    " to"
+   ],
+   [
+    5.048,
+    " W"
+   ],
+   [
+    5.124,
+    "ern"
+   ],
+   [
+    5.2,
+    "ic"
+   ],
+   [
+    5.275,
+    "ke"
+   ],
+   [
+    5.348,
+    " en"
+   ],
+   [
+    5.422,
+    "ce"
+   ],
+   [
+    5.495,
+    "phal"
+   ],
+   [
+    5.569,
+    "op"
+   ],
+   [
+    5.643,
+    "ath"
+   ],
+   [
+    5.716,
+    "y"
+   ],
+   [
+    5.79,
+    ","
+   ],
+   [
+    5.864,
+    " character"
+   ],
+   [
+    5.94,
+    "ized"
+   ],
+   [
+    6.015,
+    " by"
+   ],
+   [
+    6.09,
+    " confusion"
+   ],
+   [
+    6.165,
+    ","
+   ],
+   [
+    6.239,
+    " at"
+   ],
+   [
+    6.312,
+    "ax"
+   ],
+   [
+    6.387,
+    "ia"
+   ],
+   [
+    6.466,
+    ","
+   ],
+   [
+    6.545,
+    " and"
+   ],
+   [
+    6.618,
+    " o"
+   ],
+   [
+    6.69,
+    "ph"
+   ],
+   [
+    6.762,
+    "th"
+   ],
+   [
+    6.832,
+    "alm"
+   ],
+   [
+    6.903,
+    "op"
+   ],
+   [
+    6.973,
+    "leg"
+   ],
+   [
+    7.043,
+    "ia"
+   ],
+   [
+    7.113,
+    ","
+   ],
+   [
+    7.187,
+    " due"
+   ],
+   [
+    7.263,
+    " to"
+   ],
+   [
+    7.336,
+    " its"
+   ],
+   [
+    7.406,
+    " critical"
+   ],
+   [
+    7.477,
+    " role"
+   ],
+   [
+    7.55,
+    " in"
+   ],
+   [
+    7.622,
+    " car"
+   ],
+   [
+    7.695,
+    "bo"
+   ],
+   [
+    7.768,
+    "h"
+   ],
+   [
+    7.838,
+    "yd"
+   ],
+   [
+    7.914,
+    "rate"
+   ],
+   [
+    7.991,
+    " met"
+   ],
+   [
+    8.071,
+    "abol"
+   ],
+   [
+    8.144,
+    "ism"
+   ],
+   [
+    8.219,
+    " and"
+   ],
+   [
+    8.293,
+    " energy"
+   ],
+   [
+    8.368,
+    " production"
+   ],
+   [
+    8.451,
+    " in"
+   ],
+   [
+    8.537,
+    " the"
+   ],
+   [
+    8.618,
+    " brain"
+   ],
+   [
+    8.694,
+    "."
+   ],
+   [
+    8.768,
+    " The"
+   ],
+   [
+    8.839,
+    " condition"
+   ],
+   [
+    8.913,
+    " is"
+   ],
+   [
+    8.987,
+    " often"
+   ],
+   [
+    9.06,
+    " associated"
+   ],
+   [
+    9.131,
+    " with"
+   ],
+   [
+    9.203,
+    " alco"
+   ],
+   [
+    9.277,
+    "hol"
+   ],
+   [
+    9.351,
+    "ism"
+   ],
+   [
+    9.423,
+    ","
+   ],
+   [
+    9.495,
+    " which"
+   ],
+   [
+    9.567,
+    " can"
+   ],
+   [
+    9.639,
+    " lead"
+   ],
+   [
+    9.711,
+    " to"
+   ],
+   [
+    9.784,
+    " poor"
+   ],
+   [
+    9.856,
+    " di"
+   ],
+   [
+    9.93,
+    "et"
+   ],
+   [
+    10.006,
+    "ary"
+   ],
+   [
+    10.078,
+    " int"
+   ],
+   [
+    10.15,
+    "ake"
+   ],
+   [
+    10.223,
+    " and"
+   ],
+   [
+    10.294,
+    " absor"
+   ],
+   [
+    10.366,
+    "ption"
+   ],
+   [
+    10.436,
+    " of"
+   ],
+   [
+    10.506,
+    " th"
+   ],
+   [
+    10.576,
+    "iam"
+   ],
+   [
+    10.646,
+    "ine"
+   ],
+   [
+    10.716,
+    "."
+   ]
+  ],
+  "pred": "A",
+  "probs": {
+   "A": 0.9947012742152687,
+   "B": 0.003792127612419191,
+   "C": 0.0015062191729102515,
+   "D": 3.7899940195662397e-07
+  },
+  "answer_t": 2.083,
+  "total_t": 10.856,
+  "rationale": "Thiamine deficiency leads to Wernicke encephalopathy, characterized by confusion, ataxia, and ophthalmoplegia, due to its critical role in carbohydrate metabolism and energy production in the brain. The condition is often associated with alcoholism, which can lead to poor dietary intake and absorption of thiamine."
+ },
+ "base": {
+  "chunks": [
+   [
+    4.018,
+    "Th"
+   ],
+   [
+    4.13,
+    "iam"
+   ],
+   [
+    4.192,
+    "ine"
+   ],
+   [
+    4.252,
+    ","
+   ],
+   [
+    4.312,
+    " also"
+   ],
+   [
+    4.373,
+    " known"
+   ],
+   [
+    4.432,
+    " as"
+   ],
+   [
+    4.493,
+    " vit"
+   ],
+   [
+    4.552,
+    "amin"
+   ],
+   [
+    4.613,
+    " B"
+   ],
+   [
+    4.673,
+    "1"
+   ],
+   [
+    4.733,
+    ","
+   ],
+   [
+    4.793,
+    " is"
+   ],
+   [
+    4.853,
+    " cru"
+   ],
+   [
+    4.913,
+    "cial"
+   ],
+   [
+    4.973,
+    " for"
+   ],
+   [
+    5.034,
+    " gl"
+   ],
+   [
+    5.096,
+    "uc"
+   ],
+   [
+    5.157,
+    "ose"
+   ],
+   [
+    5.218,
+    " met"
+   ],
+   [
+    5.28,
+    "abol"
+   ],
+   [
+    5.344,
+    "ism"
+   ],
+   [
+    5.408,
+    " and"
+   ],
+   [
+    5.47,
+    " energy"
+   ],
+   [
+    5.532,
+    " production"
+   ],
+   [
+    5.593,
+    " in"
+   ],
+   [
+    5.654,
+    " the"
+   ],
+   [
+    5.715,
+    " brain"
+   ],
+   [
+    5.776,
+    "."
+   ],
+   [
+    5.837,
+    " W"
+   ],
+   [
+    5.898,
+    "ern"
+   ],
+   [
+    5.958,
+    "ic"
+   ],
+   [
+    6.018,
+    "ke"
+   ],
+   [
+    6.078,
+    " en"
+   ],
+   [
+    6.137,
+    "ce"
+   ],
+   [
+    6.196,
+    "phal"
+   ],
+   [
+    6.257,
+    "op"
+   ],
+   [
+    6.322,
+    "ath"
+   ],
+   [
+    6.384,
+    "y"
+   ],
+   [
+    6.444,
+    " is"
+   ],
+   [
+    6.504,
+    " character"
+   ],
+   [
+    6.564,
+    "ized"
+   ],
+   [
+    6.624,
+    " by"
+   ],
+   [
+    6.683,
+    " confusion"
+   ],
+   [
+    6.741,
+    ","
+   ],
+   [
+    6.801,
+    " at"
+   ],
+   [
+    6.86,
+    "ax"
+   ],
+   [
+    6.919,
+    "ia"
+   ],
+   [
+    6.978,
+    ","
+   ],
+   [
+    7.038,
+    " and"
+   ],
+   [
+    7.097,
+    " o"
+   ],
+   [
+    7.156,
+    "ph"
+   ],
+   [
+    7.214,
+    "th"
+   ],
+   [
+    7.273,
+    "alm"
+   ],
+   [
+    7.333,
+    "op"
+   ],
+   [
+    7.395,
+    "leg"
+   ],
+   [
+    7.458,
+    "ia"
+   ],
+   [
+    7.521,
+    ","
+   ],
+   [
+    7.582,
+    " which"
+   ],
+   [
+    7.642,
+    " are"
+   ],
+   [
+    7.705,
+    " sympt"
+   ],
+   [
+    7.77,
+    "oms"
+   ],
+   [
+    7.836,
+    " associated"
+   ],
+   [
+    7.904,
+    " with"
+   ],
+   [
+    7.979,
+    " imp"
+   ],
+   [
+    8.051,
+    "a"
+   ],
+   [
+    8.119,
+    "ired"
+   ],
+   [
+    8.186,
+    " c"
+   ],
+   [
+    8.253,
+    "ere"
+   ],
+   [
+    8.319,
+    "br"
+   ],
+   [
+    8.386,
+    "al"
+   ],
+   [
+    8.454,
+    " gl"
+   ],
+   [
+    8.52,
+    "uc"
+   ],
+   [
+    8.587,
+    "ose"
+   ],
+   [
+    8.653,
+    " met"
+   ],
+   [
+    8.719,
+    "abol"
+   ],
+   [
+    8.779,
+    "ism"
+   ],
+   [
+    8.841,
+    ","
+   ],
+   [
+    8.901,
+    " thus"
+   ],
+   [
+    8.96,
+    " pointing"
+   ],
+   [
+    9.021,
+    " towards"
+   ],
+   [
+    9.084,
+    " th"
+   ],
+   [
+    9.146,
+    "iam"
+   ],
+   [
+    9.206,
+    "ine"
+   ],
+   [
+    9.265,
+    " def"
+   ],
+   [
+    9.326,
+    "ic"
+   ],
+   [
+    9.386,
+    "iency"
+   ],
+   [
+    9.447,
+    " as"
+   ],
+   [
+    9.507,
+    " the"
+   ],
+   [
+    9.568,
+    " underlying"
+   ],
+   [
+    9.63,
+    " cause"
+   ],
+   [
+    9.691,
+    "."
+   ]
+  ],
+  "pred": "A",
+  "probs": {
+   "A": 0.9984524082748193,
+   "B": 0.0009267862884592882,
+   "C": 0.0003156974659609276,
+   "D": 0.00030510797076047655
+  },
+  "answer_t": 1.811,
+  "total_t": 9.754,
+  "rationale": "Thiamine, also known as vitamin B1, is crucial for glucose metabolism and energy production in the brain. Wernicke encephalopathy is characterized by confusion, ataxia, and ophthalmoplegia, which are symptoms associated with impaired cerebral glucose metabolism, thus pointing towards thiamine deficiency as the underlying cause."
+ },
+ "id": "wernicke",
+ "name": "Wernicke",
+ "hardware": "HF Space cpu-upgrade (8 vCPU)",
+ "space": "Rik0411/medproqa",
+ "recorded_at": "2026-12-01T19:56:58+00:00"
+}

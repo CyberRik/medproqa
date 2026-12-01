@@ -1,0 +1,719 @@
+{
+ "question": "Pernicious anaemia results in deficiency of:",
+ "options": {
+  "A": "Iron",
+  "B": "Folate",
+  "C": "Vitamin B12",
+  "D": "Vitamin B6"
+ },
+ "correct": "C",
+ "ft": {
+  "chunks": [
+   [
+    3.996,
+    "P"
+   ],
+   [
+    4.072,
+    "ern"
+   ],
+   [
+    4.147,
+    "icious"
+   ],
+   [
+    4.217,
+    " an"
+   ],
+   [
+    4.287,
+    "emia"
+   ],
+   [
+    4.359,
+    " is"
+   ],
+   [
+    4.433,
+    " character"
+   ],
+   [
+    4.505,
+    "ized"
+   ],
+   [
+    4.576,
+    " by"
+   ],
+   [
+    4.648,
+    " the"
+   ],
+   [
+    4.72,
+    " in"
+   ],
+   [
+    4.792,
+    "ability"
+   ],
+   [
+    4.871,
+    " to"
+   ],
+   [
+    4.942,
+    " abs"
+   ],
+   [
+    5.013,
+    "orb"
+   ],
+   [
+    5.085,
+    " vit"
+   ],
+   [
+    5.158,
+    "amin"
+   ],
+   [
+    5.232,
+    " B"
+   ],
+   [
+    5.308,
+    "1"
+   ],
+   [
+    5.387,
+    "2"
+   ],
+   [
+    5.46,
+    " due"
+   ],
+   [
+    5.532,
+    " to"
+   ],
+   [
+    5.612,
+    " a"
+   ],
+   [
+    5.682,
+    " lack"
+   ],
+   [
+    5.753,
+    " of"
+   ],
+   [
+    5.824,
+    " intr"
+   ],
+   [
+    5.895,
+    "insic"
+   ],
+   [
+    5.967,
+    " factor"
+   ],
+   [
+    6.039,
+    ","
+   ],
+   [
+    6.111,
+    " leading"
+   ],
+   [
+    6.182,
+    " to"
+   ],
+   [
+    6.26,
+    " a"
+   ],
+   [
+    6.333,
+    " def"
+   ],
+   [
+    6.406,
+    "ic"
+   ],
+   [
+    6.481,
+    "iency"
+   ],
+   [
+    6.557,
+    " in"
+   ],
+   [
+    6.635,
+    " fol"
+   ],
+   [
+    6.71,
+    "ate"
+   ],
+   [
+    6.789,
+    " as"
+   ],
+   [
+    6.864,
+    " a"
+   ],
+   [
+    6.939,
+    " secondary"
+   ],
+   [
+    7.022,
+    " consequence"
+   ],
+   [
+    7.098,
+    "."
+   ],
+   [
+    7.178,
+    " Fol"
+   ],
+   [
+    7.256,
+    "ate"
+   ],
+   [
+    7.328,
+    " is"
+   ],
+   [
+    7.406,
+    " necessary"
+   ],
+   [
+    7.483,
+    " for"
+   ],
+   [
+    7.56,
+    " DNA"
+   ],
+   [
+    7.633,
+    " synth"
+   ],
+   [
+    7.704,
+    "esis"
+   ],
+   [
+    7.784,
+    ","
+   ],
+   [
+    7.854,
+    " and"
+   ],
+   [
+    7.923,
+    " its"
+   ],
+   [
+    7.994,
+    " def"
+   ],
+   [
+    8.065,
+    "ic"
+   ],
+   [
+    8.136,
+    "iency"
+   ],
+   [
+    8.208,
+    " results"
+   ],
+   [
+    8.279,
+    " in"
+   ],
+   [
+    8.352,
+    " meg"
+   ],
+   [
+    8.422,
+    "al"
+   ],
+   [
+    8.499,
+    "ob"
+   ],
+   [
+    8.569,
+    "last"
+   ],
+   [
+    8.64,
+    "ic"
+   ],
+   [
+    8.71,
+    " an"
+   ],
+   [
+    8.78,
+    "emia"
+   ],
+   [
+    8.851,
+    ","
+   ],
+   [
+    8.921,
+    " which"
+   ],
+   [
+    8.991,
+    " is"
+   ],
+   [
+    9.061,
+    " a"
+   ],
+   [
+    9.133,
+    " hall"
+   ],
+   [
+    9.216,
+    "mark"
+   ],
+   [
+    9.287,
+    " of"
+   ],
+   [
+    9.361,
+    " per"
+   ],
+   [
+    9.437,
+    "n"
+   ],
+   [
+    9.514,
+    "icious"
+   ],
+   [
+    9.59,
+    " an"
+   ],
+   [
+    9.666,
+    "emia"
+   ],
+   [
+    9.741,
+    "."
+   ]
+  ],
+  "pred": "B",
+  "probs": {
+   "A": 0.28894411305224443,
+   "B": 0.5063820041670307,
+   "C": 0.20467176392523387,
+   "D": 2.118855490977572e-06
+  },
+  "answer_t": 1.741,
+  "total_t": 9.883,
+  "rationale": "Pernicious anemia is characterized by the inability to absorb vitamin B12 due to a lack of intrinsic factor, leading to a deficiency in folate as a secondary consequence. Folate is necessary for DNA synthesis, and its deficiency results in megaloblastic anemia, which is a hallmark of pernicious anemia."
+ },
+ "base": {
+  "chunks": [
+   [
+    4.811,
+    "("
+   ],
+   [
+    4.88,
+    "C"
+   ],
+   [
+    4.947,
+    ")"
+   ],
+   [
+    5.009,
+    " Vit"
+   ],
+   [
+    5.07,
+    "amin"
+   ],
+   [
+    5.13,
+    " B"
+   ],
+   [
+    5.193,
+    "1"
+   ],
+   [
+    5.271,
+    "2"
+   ],
+   [
+    5.338,
+    " is"
+   ],
+   [
+    5.403,
+    " the"
+   ],
+   [
+    5.468,
+    " correct"
+   ],
+   [
+    5.533,
+    " answer"
+   ],
+   [
+    5.597,
+    " because"
+   ],
+   [
+    5.66,
+    " per"
+   ],
+   [
+    5.724,
+    "n"
+   ],
+   [
+    5.787,
+    "icious"
+   ],
+   [
+    5.85,
+    " an"
+   ],
+   [
+    5.913,
+    "emia"
+   ],
+   [
+    5.975,
+    " is"
+   ],
+   [
+    6.038,
+    " specifically"
+   ],
+   [
+    6.102,
+    " caused"
+   ],
+   [
+    6.173,
+    " by"
+   ],
+   [
+    6.238,
+    " the"
+   ],
+   [
+    6.301,
+    " body"
+   ],
+   [
+    6.364,
+    "'"
+   ],
+   [
+    6.427,
+    "s"
+   ],
+   [
+    6.49,
+    " in"
+   ],
+   [
+    6.552,
+    "ability"
+   ],
+   [
+    6.615,
+    " to"
+   ],
+   [
+    6.679,
+    " abs"
+   ],
+   [
+    6.747,
+    "orb"
+   ],
+   [
+    6.811,
+    " vit"
+   ],
+   [
+    6.883,
+    "amin"
+   ],
+   [
+    6.946,
+    " B"
+   ],
+   [
+    7.009,
+    "1"
+   ],
+   [
+    7.077,
+    "2"
+   ],
+   [
+    7.142,
+    " due"
+   ],
+   [
+    7.21,
+    " to"
+   ],
+   [
+    7.276,
+    " a"
+   ],
+   [
+    7.342,
+    " lack"
+   ],
+   [
+    7.41,
+    " of"
+   ],
+   [
+    7.476,
+    " intr"
+   ],
+   [
+    7.539,
+    "insic"
+   ],
+   [
+    7.602,
+    " factor"
+   ],
+   [
+    7.667,
+    ","
+   ],
+   [
+    7.731,
+    " a"
+   ],
+   [
+    7.797,
+    " protein"
+   ],
+   [
+    7.864,
+    " produced"
+   ],
+   [
+    7.939,
+    " in"
+   ],
+   [
+    8.005,
+    " the"
+   ],
+   [
+    8.07,
+    " st"
+   ],
+   [
+    8.136,
+    "om"
+   ],
+   [
+    8.202,
+    "ach"
+   ],
+   [
+    8.266,
+    " that"
+   ],
+   [
+    8.33,
+    " is"
+   ],
+   [
+    8.393,
+    " essential"
+   ],
+   [
+    8.455,
+    " for"
+   ],
+   [
+    8.517,
+    " vit"
+   ],
+   [
+    8.579,
+    "amin"
+   ],
+   [
+    8.64,
+    " B"
+   ],
+   [
+    8.702,
+    "1"
+   ],
+   [
+    8.765,
+    "2"
+   ],
+   [
+    8.827,
+    " absor"
+   ],
+   [
+    8.888,
+    "ption"
+   ],
+   [
+    8.951,
+    "."
+   ],
+   [
+    9.021,
+    " This"
+   ],
+   [
+    9.083,
+    " def"
+   ],
+   [
+    9.144,
+    "ic"
+   ],
+   [
+    9.205,
+    "iency"
+   ],
+   [
+    9.267,
+    " leads"
+   ],
+   [
+    9.328,
+    " to"
+   ],
+   [
+    9.391,
+    " imp"
+   ],
+   [
+    9.454,
+    "a"
+   ],
+   [
+    9.517,
+    "ired"
+   ],
+   [
+    9.578,
+    " red"
+   ],
+   [
+    9.64,
+    " blood"
+   ],
+   [
+    9.701,
+    " cell"
+   ],
+   [
+    9.763,
+    " formation"
+   ],
+   [
+    9.827,
+    " and"
+   ],
+   [
+    9.888,
+    " m"
+   ],
+   [
+    9.957,
+    "atur"
+   ],
+   [
+    10.021,
+    "ation"
+   ],
+   [
+    10.089,
+    ","
+   ],
+   [
+    10.152,
+    " resulting"
+   ],
+   [
+    10.214,
+    " in"
+   ],
+   [
+    10.277,
+    " the"
+   ],
+   [
+    10.34,
+    " characteristic"
+   ],
+   [
+    10.402,
+    " an"
+   ],
+   [
+    10.464,
+    "emia"
+   ],
+   [
+    10.528,
+    "."
+   ]
+  ],
+  "pred": "C",
+  "probs": {
+   "A": 0.0022536418677181515,
+   "B": 0.0009511991472111429,
+   "C": 0.9966519492971759,
+   "D": 0.00014320968789482142
+  },
+  "answer_t": 2.527,
+  "total_t": 10.592,
+  "rationale": "(C) Vitamin B12 is the correct answer because pernicious anemia is specifically caused by the body's inability to absorb vitamin B12 due to a lack of intrinsic factor, a protein produced in the stomach that is essential for vitamin B12 absorption. This deficiency leads to impaired red blood cell formation and maturation, resulting in the characteristic anemia."
+ },
+ "id": "pernicious",
+ "name": "Pernicious anaemia",
+ "hardware": "HF Space cpu-upgrade (8 vCPU)",
+ "space": "Rik0411/medproqa",
+ "recorded_at": "2026-12-01T20:01:13+00:00"
+}

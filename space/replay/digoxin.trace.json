@@ -1,0 +1,747 @@
+{
+ "question": "Which electrolyte abnormality increases the risk of digoxin toxicity?",
+ "options": {
+  "A": "Hyperkalaemia",
+  "B": "Hypokalaemia",
+  "C": "Hypernatraemia",
+  "D": "Hypocalcaemia"
+ },
+ "correct": "B",
+ "ft": {
+  "chunks": [
+   [
+    4.36,
+    "H"
+   ],
+   [
+    4.494,
+    "yp"
+   ],
+   [
+    4.568,
+    "ok"
+   ],
+   [
+    4.64,
+    "ala"
+   ],
+   [
+    4.713,
+    "emia"
+   ],
+   [
+    4.787,
+    " increases"
+   ],
+   [
+    4.864,
+    " the"
+   ],
+   [
+    4.939,
+    " risk"
+   ],
+   [
+    5.009,
+    " of"
+   ],
+   [
+    5.078,
+    " dig"
+   ],
+   [
+    5.147,
+    "ox"
+   ],
+   [
+    5.217,
+    "in"
+   ],
+   [
+    5.286,
+    " to"
+   ],
+   [
+    5.355,
+    "x"
+   ],
+   [
+    5.424,
+    "icity"
+   ],
+   [
+    5.494,
+    " because"
+   ],
+   [
+    5.566,
+    " low"
+   ],
+   [
+    5.635,
+    " pot"
+   ],
+   [
+    5.705,
+    "ass"
+   ],
+   [
+    5.775,
+    "ium"
+   ],
+   [
+    5.845,
+    " levels"
+   ],
+   [
+    5.915,
+    " enh"
+   ],
+   [
+    5.986,
+    "ance"
+   ],
+   [
+    6.056,
+    " the"
+   ],
+   [
+    6.126,
+    " binding"
+   ],
+   [
+    6.197,
+    " of"
+   ],
+   [
+    6.267,
+    " dig"
+   ],
+   [
+    6.339,
+    "ox"
+   ],
+   [
+    6.41,
+    "in"
+   ],
+   [
+    6.483,
+    " to"
+   ],
+   [
+    6.555,
+    " card"
+   ],
+   [
+    6.625,
+    "iac"
+   ],
+   [
+    6.695,
+    " Na"
+   ],
+   [
+    6.764,
+    "+"
+   ],
+   [
+    6.833,
+    "/"
+   ],
+   [
+    6.903,
+    "K"
+   ],
+   [
+    6.972,
+    "+"
+   ],
+   [
+    7.042,
+    " ATP"
+   ],
+   [
+    7.112,
+    "ase"
+   ],
+   [
+    7.182,
+    ","
+   ],
+   [
+    7.255,
+    " leading"
+   ],
+   [
+    7.325,
+    " to"
+   ],
+   [
+    7.398,
+    " increased"
+   ],
+   [
+    7.469,
+    " dig"
+   ],
+   [
+    7.539,
+    "ox"
+   ],
+   [
+    7.612,
+    "in"
+   ],
+   [
+    7.683,
+    " activity"
+   ],
+   [
+    7.755,
+    " and"
+   ],
+   [
+    7.825,
+    " potential"
+   ],
+   [
+    7.895,
+    " to"
+   ],
+   [
+    7.967,
+    "x"
+   ],
+   [
+    8.042,
+    "icity"
+   ],
+   [
+    8.115,
+    "."
+   ],
+   [
+    8.194,
+    " Additionally"
+   ],
+   [
+    8.276,
+    ","
+   ],
+   [
+    8.358,
+    " hyp"
+   ],
+   [
+    8.436,
+    "ok"
+   ],
+   [
+    8.511,
+    "ala"
+   ],
+   [
+    8.592,
+    "emia"
+   ],
+   [
+    8.672,
+    " can"
+   ],
+   [
+    8.752,
+    " cause"
+   ],
+   [
+    8.828,
+    " card"
+   ],
+   [
+    8.902,
+    "iac"
+   ],
+   [
+    8.975,
+    " arr"
+   ],
+   [
+    9.048,
+    "h"
+   ],
+   [
+    9.122,
+    "yth"
+   ],
+   [
+    9.196,
+    "mi"
+   ],
+   [
+    9.273,
+    "as"
+   ],
+   [
+    9.347,
+    ","
+   ],
+   [
+    9.424,
+    " which"
+   ],
+   [
+    9.5,
+    " are"
+   ],
+   [
+    9.575,
+    " ex"
+   ],
+   [
+    9.648,
+    "ac"
+   ],
+   [
+    9.723,
+    "erb"
+   ],
+   [
+    9.8,
+    "ated"
+   ],
+   [
+    9.878,
+    " by"
+   ],
+   [
+    9.956,
+    " dig"
+   ],
+   [
+    10.032,
+    "ox"
+   ],
+   [
+    10.107,
+    "in"
+   ],
+   [
+    10.182,
+    "'"
+   ],
+   [
+    10.256,
+    "s"
+   ],
+   [
+    10.33,
+    " effects"
+   ],
+   [
+    10.403,
+    " on"
+   ],
+   [
+    10.478,
+    " card"
+   ],
+   [
+    10.554,
+    "iac"
+   ],
+   [
+    10.632,
+    " condu"
+   ],
+   [
+    10.705,
+    "ction"
+   ],
+   [
+    10.78,
+    "."
+   ]
+  ],
+  "pred": "A",
+  "probs": {
+   "A": 0.8564889249363349,
+   "B": 0.12698220823397557,
+   "C": 0.016525684706247688,
+   "D": 3.1821234418040683e-06
+  },
+  "answer_t": 1.948,
+  "total_t": 10.93,
+  "rationale": "Hypokalaemia increases the risk of digoxin toxicity because low potassium levels enhance the binding of digoxin to cardiac Na+/K+ ATPase, leading to increased digoxin activity and potential toxicity. Additionally, hypokalaemia can cause cardiac arrhythmias, which are exacerbated by digoxin's effects on cardiac conduction."
+ },
+ "base": {
+  "chunks": [
+   [
+    4.219,
+    "H"
+   ],
+   [
+    4.294,
+    "yp"
+   ],
+   [
+    4.367,
+    "ok"
+   ],
+   [
+    4.433,
+    "ala"
+   ],
+   [
+    4.501,
+    "emia"
+   ],
+   [
+    4.565,
+    " increases"
+   ],
+   [
+    4.625,
+    " the"
+   ],
+   [
+    4.688,
+    " risk"
+   ],
+   [
+    4.752,
+    " of"
+   ],
+   [
+    4.815,
+    " dig"
+   ],
+   [
+    4.876,
+    "ox"
+   ],
+   [
+    4.936,
+    "in"
+   ],
+   [
+    4.997,
+    " to"
+   ],
+   [
+    5.057,
+    "x"
+   ],
+   [
+    5.118,
+    "icity"
+   ],
+   [
+    5.179,
+    " because"
+   ],
+   [
+    5.241,
+    " low"
+   ],
+   [
+    5.306,
+    " pot"
+   ],
+   [
+    5.368,
+    "ass"
+   ],
+   [
+    5.429,
+    "ium"
+   ],
+   [
+    5.492,
+    " levels"
+   ],
+   [
+    5.558,
+    " enh"
+   ],
+   [
+    5.626,
+    "ance"
+   ],
+   [
+    5.691,
+    " the"
+   ],
+   [
+    5.756,
+    " binding"
+   ],
+   [
+    5.82,
+    " of"
+   ],
+   [
+    5.884,
+    " dig"
+   ],
+   [
+    5.947,
+    "ox"
+   ],
+   [
+    6.008,
+    "in"
+   ],
+   [
+    6.067,
+    " to"
+   ],
+   [
+    6.126,
+    " card"
+   ],
+   [
+    6.189,
+    "iac"
+   ],
+   [
+    6.251,
+    " Na"
+   ],
+   [
+    6.31,
+    "+"
+   ],
+   [
+    6.369,
+    "/"
+   ],
+   [
+    6.428,
+    "K"
+   ],
+   [
+    6.487,
+    "+"
+   ],
+   [
+    6.545,
+    " ATP"
+   ],
+   [
+    6.604,
+    "ase"
+   ],
+   [
+    6.663,
+    ","
+   ],
+   [
+    6.722,
+    " leading"
+   ],
+   [
+    6.781,
+    " to"
+   ],
+   [
+    6.84,
+    " increased"
+   ],
+   [
+    6.899,
+    " drug"
+   ],
+   [
+    6.958,
+    " activity"
+   ],
+   [
+    7.018,
+    " and"
+   ],
+   [
+    7.077,
+    " potential"
+   ],
+   [
+    7.136,
+    " to"
+   ],
+   [
+    7.201,
+    "x"
+   ],
+   [
+    7.263,
+    "icity"
+   ],
+   [
+    7.323,
+    "."
+   ],
+   [
+    7.381,
+    " Additionally"
+   ],
+   [
+    7.44,
+    ","
+   ],
+   [
+    7.499,
+    " hyp"
+   ],
+   [
+    7.558,
+    "ok"
+   ],
+   [
+    7.618,
+    "ala"
+   ],
+   [
+    7.679,
+    "emia"
+   ],
+   [
+    7.74,
+    " can"
+   ],
+   [
+    7.8,
+    " cause"
+   ],
+   [
+    7.861,
+    " card"
+   ],
+   [
+    7.922,
+    "iac"
+   ],
+   [
+    7.984,
+    " arr"
+   ],
+   [
+    8.045,
+    "h"
+   ],
+   [
+    8.106,
+    "yth"
+   ],
+   [
+    8.167,
+    "mi"
+   ],
+   [
+    8.228,
+    "as"
+   ],
+   [
+    8.289,
+    ","
+   ],
+   [
+    8.352,
+    " which"
+   ],
+   [
+    8.413,
+    " are"
+   ],
+   [
+    8.474,
+    " already"
+   ],
+   [
+    8.537,
+    " a"
+   ],
+   [
+    8.599,
+    " risk"
+   ],
+   [
+    8.662,
+    " with"
+   ],
+   [
+    8.727,
+    " dig"
+   ],
+   [
+    8.792,
+    "ox"
+   ],
+   [
+    8.858,
+    "in"
+   ],
+   [
+    8.923,
+    " use"
+   ],
+   [
+    8.984,
+    ","
+   ],
+   [
+    9.044,
+    " thereby"
+   ],
+   [
+    9.104,
+    " ex"
+   ],
+   [
+    9.166,
+    "ac"
+   ],
+   [
+    9.23,
+    "erb"
+   ],
+   [
+    9.294,
+    "ating"
+   ],
+   [
+    9.357,
+    " the"
+   ],
+   [
+    9.417,
+    " to"
+   ],
+   [
+    9.478,
+    "xic"
+   ],
+   [
+    9.538,
+    " effects"
+   ],
+   [
+    9.598,
+    "."
+   ]
+  ],
+  "pred": "B",
+  "probs": {
+   "A": 0.0021736323484080463,
+   "B": 0.9970970903900725,
+   "C": 0.00023301518901890553,
+   "D": 0.0004962620725003736
+  },
+  "answer_t": 1.837,
+  "total_t": 9.718,
+  "rationale": "Hypokalaemia increases the risk of digoxin toxicity because low potassium levels enhance the binding of digoxin to cardiac Na+/K+ ATPase, leading to increased drug activity and potential toxicity. Additionally, hypokalaemia can cause cardiac arrhythmias, which are already a risk with digoxin use, thereby exacerbating the toxic effects."
+ },
+ "id": "digoxin",
+ "name": "Digoxin toxicity",
+ "hardware": "HF Space cpu-upgrade (8 vCPU)",
+ "space": "Rik0411/medproqa",
+ "recorded_at": "2026-12-01T19:57:20+00:00"
+}

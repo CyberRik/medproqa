@@ -1,0 +1,811 @@
+{
+ "question": "Which cardiac biomarker is most specific for myocardial injury?",
+ "options": {
+  "A": "Myoglobin",
+  "B": "Troponin I",
+  "C": "Lactate dehydrogenase",
+  "D": "Creatine kinase (total)"
+ },
+ "correct": "B",
+ "ft": {
+  "chunks": [
+   [
+    5.235,
+    "My"
+   ],
+   [
+    5.315,
+    "og"
+   ],
+   [
+    5.388,
+    "lo"
+   ],
+   [
+    5.457,
+    "bin"
+   ],
+   [
+    5.526,
+    " is"
+   ],
+   [
+    5.596,
+    " a"
+   ],
+   [
+    5.677,
+    " rapid"
+   ],
+   [
+    5.77,
+    "-"
+   ],
+   [
+    5.847,
+    "release"
+   ],
+   [
+    5.924,
+    " card"
+   ],
+   [
+    6.002,
+    "iac"
+   ],
+   [
+    6.08,
+    " bi"
+   ],
+   [
+    6.156,
+    "om"
+   ],
+   [
+    6.231,
+    "ark"
+   ],
+   [
+    6.304,
+    "er"
+   ],
+   [
+    6.378,
+    ","
+   ],
+   [
+    6.45,
+    " which"
+   ],
+   [
+    6.522,
+    " increases"
+   ],
+   [
+    6.592,
+    " within"
+   ],
+   [
+    6.662,
+    " "
+   ],
+   [
+    6.734,
+    "1"
+   ],
+   [
+    6.803,
+    "-"
+   ],
+   [
+    6.872,
+    "3"
+   ],
+   [
+    6.942,
+    " hours"
+   ],
+   [
+    7.044,
+    " of"
+   ],
+   [
+    7.114,
+    " my"
+   ],
+   [
+    7.184,
+    "oc"
+   ],
+   [
+    7.253,
+    "ard"
+   ],
+   [
+    7.324,
+    "ial"
+   ],
+   [
+    7.393,
+    " injury"
+   ],
+   [
+    7.463,
+    ","
+   ],
+   [
+    7.532,
+    " making"
+   ],
+   [
+    7.601,
+    " it"
+   ],
+   [
+    7.672,
+    " useful"
+   ],
+   [
+    7.751,
+    " for"
+   ],
+   [
+    7.848,
+    " early"
+   ],
+   [
+    7.917,
+    " diagn"
+   ],
+   [
+    7.986,
+    "osis"
+   ],
+   [
+    8.055,
+    "."
+   ],
+   [
+    8.128,
+    " However"
+   ],
+   [
+    8.202,
+    ","
+   ],
+   [
+    8.277,
+    " it"
+   ],
+   [
+    8.359,
+    " la"
+   ],
+   [
+    8.436,
+    "cks"
+   ],
+   [
+    8.513,
+    " specific"
+   ],
+   [
+    8.591,
+    "ity"
+   ],
+   [
+    8.752,
+    " as"
+   ],
+   [
+    8.825,
+    " it"
+   ],
+   [
+    8.898,
+    " can"
+   ],
+   [
+    8.969,
+    " also"
+   ],
+   [
+    9.039,
+    " be"
+   ],
+   [
+    9.11,
+    " released"
+   ],
+   [
+    9.182,
+    " from"
+   ],
+   [
+    9.254,
+    " ske"
+   ],
+   [
+    9.325,
+    "let"
+   ],
+   [
+    9.395,
+    "al"
+   ],
+   [
+    9.465,
+    " mus"
+   ],
+   [
+    9.535,
+    "cle"
+   ],
+   [
+    9.605,
+    " injury"
+   ],
+   [
+    9.676,
+    "."
+   ]
+  ],
+  "pred": "A",
+  "probs": {
+   "A": 0.8448607762149658,
+   "B": 0.14224078757484465,
+   "C": 0.0128979171080716,
+   "D": 5.191021178951427e-07
+  },
+  "answer_t": 2.047,
+  "total_t": 9.817,
+  "rationale": "Myoglobin is a rapid-release cardiac biomarker, which increases within 1-3 hours of myocardial injury, making it useful for early diagnosis. However, it lacks specificity as it can also be released from skeletal muscle injury."
+ },
+ "base": {
+  "chunks": [
+   [
+    4.416,
+    "T"
+   ],
+   [
+    4.486,
+    "ro"
+   ],
+   [
+    4.553,
+    "pon"
+   ],
+   [
+    4.62,
+    "in"
+   ],
+   [
+    4.684,
+    " I"
+   ],
+   [
+    4.747,
+    " is"
+   ],
+   [
+    4.809,
+    " the"
+   ],
+   [
+    4.873,
+    " most"
+   ],
+   [
+    4.935,
+    " specific"
+   ],
+   [
+    4.998,
+    " card"
+   ],
+   [
+    5.061,
+    "iac"
+   ],
+   [
+    5.124,
+    " bi"
+   ],
+   [
+    5.186,
+    "om"
+   ],
+   [
+    5.248,
+    "ark"
+   ],
+   [
+    5.31,
+    "er"
+   ],
+   [
+    5.372,
+    " for"
+   ],
+   [
+    5.436,
+    " my"
+   ],
+   [
+    5.499,
+    "oc"
+   ],
+   [
+    5.565,
+    "ard"
+   ],
+   [
+    5.628,
+    "ial"
+   ],
+   [
+    5.69,
+    " injury"
+   ],
+   [
+    5.752,
+    " because"
+   ],
+   [
+    5.815,
+    " it"
+   ],
+   [
+    5.879,
+    " is"
+   ],
+   [
+    5.941,
+    " highly"
+   ],
+   [
+    6.005,
+    " card"
+   ],
+   [
+    6.069,
+    "iac"
+   ],
+   [
+    6.133,
+    "-"
+   ],
+   [
+    6.199,
+    "specific"
+   ],
+   [
+    6.266,
+    ","
+   ],
+   [
+    6.33,
+    " with"
+   ],
+   [
+    6.393,
+    " minimal"
+   ],
+   [
+    6.455,
+    " presence"
+   ],
+   [
+    6.518,
+    " in"
+   ],
+   [
+    6.58,
+    " other"
+   ],
+   [
+    6.646,
+    " t"
+   ],
+   [
+    6.714,
+    "issues"
+   ],
+   [
+    6.781,
+    ","
+   ],
+   [
+    6.849,
+    " and"
+   ],
+   [
+    6.916,
+    " its"
+   ],
+   [
+    6.985,
+    " levels"
+   ],
+   [
+    7.053,
+    " rise"
+   ],
+   [
+    7.121,
+    " and"
+   ],
+   [
+    7.189,
+    " remain"
+   ],
+   [
+    7.255,
+    " elev"
+   ],
+   [
+    7.321,
+    "ated"
+   ],
+   [
+    7.388,
+    " for"
+   ],
+   [
+    7.455,
+    " a"
+   ],
+   [
+    7.521,
+    " prolong"
+   ],
+   [
+    7.587,
+    "ed"
+   ],
+   [
+    7.653,
+    " period"
+   ],
+   [
+    7.719,
+    " following"
+   ],
+   [
+    7.788,
+    " my"
+   ],
+   [
+    7.857,
+    "oc"
+   ],
+   [
+    7.926,
+    "ard"
+   ],
+   [
+    7.995,
+    "ial"
+   ],
+   [
+    8.059,
+    " damage"
+   ],
+   [
+    8.122,
+    ","
+   ],
+   [
+    8.186,
+    " allowing"
+   ],
+   [
+    8.251,
+    " for"
+   ],
+   [
+    8.313,
+    " both"
+   ],
+   [
+    8.376,
+    " early"
+   ],
+   [
+    8.439,
+    " diagn"
+   ],
+   [
+    8.504,
+    "osis"
+   ],
+   [
+    8.567,
+    " and"
+   ],
+   [
+    8.629,
+    " assess"
+   ],
+   [
+    8.691,
+    "ment"
+   ],
+   [
+    8.755,
+    " of"
+   ],
+   [
+    8.819,
+    " the"
+   ],
+   [
+    8.885,
+    " extent"
+   ],
+   [
+    8.952,
+    " of"
+   ],
+   [
+    9.016,
+    " injury"
+   ],
+   [
+    9.08,
+    "."
+   ],
+   [
+    9.147,
+    " Un"
+   ],
+   [
+    9.212,
+    "like"
+   ],
+   [
+    9.277,
+    " other"
+   ],
+   [
+    9.342,
+    " markers"
+   ],
+   [
+    9.407,
+    " like"
+   ],
+   [
+    9.47,
+    " my"
+   ],
+   [
+    9.532,
+    "og"
+   ],
+   [
+    9.595,
+    "lo"
+   ],
+   [
+    9.66,
+    "bin"
+   ],
+   [
+    9.725,
+    " or"
+   ],
+   [
+    9.79,
+    " cre"
+   ],
+   [
+    9.853,
+    "at"
+   ],
+   [
+    9.915,
+    "ine"
+   ],
+   [
+    9.976,
+    " kin"
+   ],
+   [
+    10.035,
+    "ase"
+   ],
+   [
+    10.1,
+    ","
+   ],
+   [
+    10.163,
+    " which"
+   ],
+   [
+    10.227,
+    " can"
+   ],
+   [
+    10.292,
+    " be"
+   ],
+   [
+    10.355,
+    " elev"
+   ],
+   [
+    10.416,
+    "ated"
+   ],
+   [
+    10.477,
+    " in"
+   ],
+   [
+    10.539,
+    " conditions"
+   ],
+   [
+    10.605,
+    " affect"
+   ],
+   [
+    10.671,
+    "ing"
+   ],
+   [
+    10.733,
+    " other"
+   ],
+   [
+    10.797,
+    " mus"
+   ],
+   [
+    10.859,
+    "cles"
+   ],
+   [
+    10.92,
+    ","
+   ],
+   [
+    10.98,
+    " Tro"
+   ],
+   [
+    11.041,
+    "pon"
+   ],
+   [
+    11.101,
+    "in"
+   ],
+   [
+    11.165,
+    " I"
+   ],
+   [
+    11.226,
+    "'"
+   ],
+   [
+    11.288,
+    "s"
+   ],
+   [
+    11.348,
+    " specific"
+   ],
+   [
+    11.41,
+    "ity"
+   ],
+   [
+    11.473,
+    " to"
+   ],
+   [
+    11.534,
+    " card"
+   ],
+   [
+    11.595,
+    "iac"
+   ],
+   [
+    11.656,
+    " mus"
+   ],
+   [
+    11.717,
+    "cle"
+   ],
+   [
+    11.777,
+    " cells"
+   ],
+   [
+    11.838,
+    " makes"
+   ],
+   [
+    11.901,
+    " it"
+   ],
+   [
+    11.961,
+    " the"
+   ],
+   [
+    12.022,
+    " gold"
+   ],
+   [
+    12.083,
+    " standard"
+   ],
+   [
+    12.146,
+    " for"
+   ],
+   [
+    12.21,
+    " diagn"
+   ],
+   [
+    12.272,
+    "osing"
+   ],
+   [
+    12.332,
+    " my"
+   ],
+   [
+    12.394,
+    "oc"
+   ],
+   [
+    12.456,
+    "ard"
+   ],
+   [
+    12.518,
+    "ial"
+   ],
+   [
+    12.579,
+    " inf"
+   ],
+   [
+    12.64,
+    "ar"
+   ],
+   [
+    12.701,
+    "ction"
+   ],
+   [
+    12.761,
+    "."
+   ]
+  ],
+  "pred": "B",
+  "probs": {
+   "A": 0.0007678410561222499,
+   "B": 0.9986968247586103,
+   "C": 0.00038934711524600004,
+   "D": 0.00014598707002137372
+  },
+  "answer_t": 1.925,
+  "total_t": 12.822,
+  "rationale": "Troponin I is the most specific cardiac biomarker for myocardial injury because it is highly cardiac-specific, with minimal presence in other tissues, and its levels rise and remain elevated for a prolonged period following myocardial damage, allowing for both early diagnosis and assessment of the extent of injury. Unlike other markers like myoglobin or creatine kinase, which can be elevated in conditions affecting other muscles, Troponin I's specificity to cardiac muscle cells makes it the gold standard for diagnosing myocardial infarction."
+ },
+ "id": "troponin",
+ "name": "MI biomarker",
+ "hardware": "HF Space cpu-upgrade (8 vCPU)",
+ "space": "Rik0411/medproqa",
+ "recorded_at": "2026-12-01T19:56:36+00:00"
+}

@@ -1,0 +1,675 @@
+{
+ "question": "Which organism causes the most severe form of malaria?",
+ "options": {
+  "A": "Plasmodium vivax",
+  "B": "Plasmodium ovale",
+  "C": "Plasmodium malariae",
+  "D": "Plasmodium falciparum"
+ },
+ "correct": "D",
+ "ft": {
+  "chunks": [
+   [
+    5.913,
+    "Pl"
+   ],
+   [
+    5.987,
+    "as"
+   ],
+   [
+    6.062,
+    "mod"
+   ],
+   [
+    6.136,
+    "ium"
+   ],
+   [
+    6.209,
+    " fal"
+   ],
+   [
+    6.309,
+    "ci"
+   ],
+   [
+    6.392,
+    "par"
+   ],
+   [
+    6.463,
+    "um"
+   ],
+   [
+    6.535,
+    " is"
+   ],
+   [
+    6.608,
+    " the"
+   ],
+   [
+    6.682,
+    " most"
+   ],
+   [
+    6.756,
+    " severe"
+   ],
+   [
+    6.83,
+    " form"
+   ],
+   [
+    6.905,
+    " of"
+   ],
+   [
+    6.978,
+    " mal"
+   ],
+   [
+    7.052,
+    "aria"
+   ],
+   [
+    7.126,
+    " because"
+   ],
+   [
+    7.199,
+    " it"
+   ],
+   [
+    7.272,
+    " has"
+   ],
+   [
+    7.346,
+    " the"
+   ],
+   [
+    7.42,
+    " highest"
+   ],
+   [
+    7.493,
+    " potential"
+   ],
+   [
+    7.566,
+    " for"
+   ],
+   [
+    7.638,
+    " causing"
+   ],
+   [
+    7.711,
+    " c"
+   ],
+   [
+    7.783,
+    "ere"
+   ],
+   [
+    7.854,
+    "br"
+   ],
+   [
+    7.929,
+    "al"
+   ],
+   [
+    8.004,
+    " mal"
+   ],
+   [
+    8.079,
+    "aria"
+   ],
+   [
+    8.154,
+    ","
+   ],
+   [
+    8.228,
+    " severe"
+   ],
+   [
+    8.299,
+    " an"
+   ],
+   [
+    8.372,
+    "emia"
+   ],
+   [
+    8.444,
+    ","
+   ],
+   [
+    8.515,
+    " and"
+   ],
+   [
+    8.586,
+    " multi"
+   ],
+   [
+    8.657,
+    "-"
+   ],
+   [
+    8.729,
+    "organ"
+   ],
+   [
+    8.798,
+    " failure"
+   ],
+   [
+    8.868,
+    ","
+   ],
+   [
+    8.938,
+    " leading"
+   ],
+   [
+    9.009,
+    " to"
+   ],
+   [
+    9.08,
+    " high"
+   ],
+   [
+    9.15,
+    " mort"
+   ],
+   [
+    9.248,
+    "ality"
+   ],
+   [
+    9.332,
+    " rates"
+   ],
+   [
+    9.402,
+    "."
+   ],
+   [
+    9.471,
+    " It"
+   ],
+   [
+    9.541,
+    " also"
+   ],
+   [
+    9.612,
+    " has"
+   ],
+   [
+    9.698,
+    " a"
+   ],
+   [
+    9.794,
+    " higher"
+   ],
+   [
+    9.863,
+    " rate"
+   ],
+   [
+    9.932,
+    " of"
+   ],
+   [
+    10.001,
+    " resistance"
+   ],
+   [
+    10.071,
+    " to"
+   ],
+   [
+    10.142,
+    " ant"
+   ],
+   [
+    10.248,
+    "imal"
+   ],
+   [
+    10.32,
+    "arial"
+   ],
+   [
+    10.393,
+    " dru"
+   ],
+   [
+    10.464,
+    "gs"
+   ],
+   [
+    10.533,
+    ","
+   ],
+   [
+    10.602,
+    " making"
+   ],
+   [
+    10.674,
+    " it"
+   ],
+   [
+    10.744,
+    " more"
+   ],
+   [
+    10.816,
+    " difficult"
+   ],
+   [
+    10.89,
+    " to"
+   ],
+   [
+    10.965,
+    " treat"
+   ],
+   [
+    11.035,
+    " effectively"
+   ],
+   [
+    11.104,
+    "."
+   ]
+  ],
+  "pred": "C",
+  "probs": {
+   "A": 0.04957023936750906,
+   "B": 0.020462823604985723,
+   "C": 0.9233007328170778,
+   "D": 0.006666204210427408
+  },
+  "answer_t": 3.225,
+  "total_t": 11.243,
+  "rationale": "Plasmodium falciparum is the most severe form of malaria because it has the highest potential for causing cerebral malaria, severe anemia, and multi-organ failure, leading to high mortality rates. It also has a higher rate of resistance to antimalarial drugs, making it more difficult to treat effectively."
+ },
+ "base": {
+  "chunks": [
+   [
+    4.371,
+    "("
+   ],
+   [
+    4.441,
+    "D"
+   ],
+   [
+    4.51,
+    ")"
+   ],
+   [
+    4.579,
+    " Pl"
+   ],
+   [
+    4.646,
+    "as"
+   ],
+   [
+    4.713,
+    "mod"
+   ],
+   [
+    4.782,
+    "ium"
+   ],
+   [
+    4.85,
+    " fal"
+   ],
+   [
+    4.917,
+    "ci"
+   ],
+   [
+    4.984,
+    "par"
+   ],
+   [
+    5.05,
+    "um"
+   ],
+   [
+    5.119,
+    " is"
+   ],
+   [
+    5.185,
+    " the"
+   ],
+   [
+    5.248,
+    " correct"
+   ],
+   [
+    5.31,
+    " answer"
+   ],
+   [
+    5.379,
+    " because"
+   ],
+   [
+    5.448,
+    " it"
+   ],
+   [
+    5.507,
+    " is"
+   ],
+   [
+    5.567,
+    " responsible"
+   ],
+   [
+    5.629,
+    " for"
+   ],
+   [
+    5.689,
+    " the"
+   ],
+   [
+    5.749,
+    " most"
+   ],
+   [
+    5.809,
+    " severe"
+   ],
+   [
+    5.869,
+    " and"
+   ],
+   [
+    5.951,
+    " life"
+   ],
+   [
+    6.016,
+    "-"
+   ],
+   [
+    6.079,
+    "th"
+   ],
+   [
+    6.146,
+    "re"
+   ],
+   [
+    6.209,
+    "aten"
+   ],
+   [
+    6.272,
+    "ing"
+   ],
+   [
+    6.335,
+    " form"
+   ],
+   [
+    6.398,
+    " of"
+   ],
+   [
+    6.46,
+    " mal"
+   ],
+   [
+    6.523,
+    "aria"
+   ],
+   [
+    6.586,
+    ","
+   ],
+   [
+    6.649,
+    " often"
+   ],
+   [
+    6.724,
+    " leading"
+   ],
+   [
+    6.805,
+    " to"
+   ],
+   [
+    6.868,
+    " comp"
+   ],
+   [
+    6.93,
+    "lications"
+   ],
+   [
+    6.993,
+    " such"
+   ],
+   [
+    7.056,
+    " as"
+   ],
+   [
+    7.12,
+    " c"
+   ],
+   [
+    7.184,
+    "ere"
+   ],
+   [
+    7.247,
+    "br"
+   ],
+   [
+    7.312,
+    "al"
+   ],
+   [
+    7.377,
+    " mal"
+   ],
+   [
+    7.449,
+    "aria"
+   ],
+   [
+    7.529,
+    ","
+   ],
+   [
+    7.591,
+    " severe"
+   ],
+   [
+    7.653,
+    " an"
+   ],
+   [
+    7.716,
+    "emia"
+   ],
+   [
+    7.778,
+    ","
+   ],
+   [
+    7.842,
+    " and"
+   ],
+   [
+    7.905,
+    " organ"
+   ],
+   [
+    7.967,
+    " failure"
+   ],
+   [
+    8.029,
+    "."
+   ],
+   [
+    8.099,
+    " Its"
+   ],
+   [
+    8.182,
+    " ability"
+   ],
+   [
+    8.243,
+    " to"
+   ],
+   [
+    8.303,
+    " e"
+   ],
+   [
+    8.366,
+    "va"
+   ],
+   [
+    8.428,
+    "de"
+   ],
+   [
+    8.49,
+    " the"
+   ],
+   [
+    8.552,
+    " imm"
+   ],
+   [
+    8.612,
+    "une"
+   ],
+   [
+    8.672,
+    " system"
+   ],
+   [
+    8.732,
+    " and"
+   ],
+   [
+    8.801,
+    " rapidly"
+   ],
+   [
+    8.881,
+    " multiply"
+   ],
+   [
+    8.943,
+    " in"
+   ],
+   [
+    9.004,
+    " red"
+   ],
+   [
+    9.065,
+    " blood"
+   ],
+   [
+    9.128,
+    " cells"
+   ],
+   [
+    9.191,
+    " makes"
+   ],
+   [
+    9.254,
+    " it"
+   ],
+   [
+    9.317,
+    " particularly"
+   ],
+   [
+    9.38,
+    " dangerous"
+   ],
+   [
+    9.443,
+    " compared"
+   ],
+   [
+    9.532,
+    " to"
+   ],
+   [
+    9.593,
+    " other"
+   ],
+   [
+    9.654,
+    " Pl"
+   ],
+   [
+    9.718,
+    "as"
+   ],
+   [
+    9.78,
+    "mod"
+   ],
+   [
+    9.84,
+    "ium"
+   ],
+   [
+    9.9,
+    " species"
+   ],
+   [
+    9.961,
+    "."
+   ]
+  ],
+  "pred": "D",
+  "probs": {
+   "A": 0.004212636849063775,
+   "B": 0.0003687200876562822,
+   "C": 0.00042717001850050125,
+   "D": 0.9949914730447795
+  },
+  "answer_t": 1.871,
+  "total_t": 10.022,
+  "rationale": "(D) Plasmodium falciparum is the correct answer because it is responsible for the most severe and life-threatening form of malaria, often leading to complications such as cerebral malaria, severe anemia, and organ failure. Its ability to evade the immune system and rapidly multiply in red blood cells makes it particularly dangerous compared to other Plasmodium species."
+ },
+ "id": "malaria",
+ "name": "Severe malaria",
+ "hardware": "HF Space cpu-upgrade (8 vCPU)",
+ "space": "Rik0411/medproqa",
+ "recorded_at": "2026-12-01T19:55:45+00:00"
+}

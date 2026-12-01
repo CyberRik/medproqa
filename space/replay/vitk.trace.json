@@ -1,0 +1,851 @@
+{
+ "question": "Which vitamin is given to newborns to prevent haemorrhagic disease of the newborn?",
+ "options": {
+  "A": "Vitamin A",
+  "B": "Vitamin D",
+  "C": "Vitamin E",
+  "D": "Vitamin K"
+ },
+ "correct": "D",
+ "ft": {
+  "chunks": [
+   [
+    4.369,
+    "The"
+   ],
+   [
+    4.587,
+    " correct"
+   ],
+   [
+    4.66,
+    " answer"
+   ],
+   [
+    4.731,
+    " is"
+   ],
+   [
+    4.802,
+    " ("
+   ],
+   [
+    4.872,
+    "D"
+   ],
+   [
+    4.942,
+    ")"
+   ],
+   [
+    5.012,
+    " Vit"
+   ],
+   [
+    5.082,
+    "amin"
+   ],
+   [
+    5.152,
+    " K"
+   ],
+   [
+    5.223,
+    "."
+   ],
+   [
+    5.328,
+    " Vit"
+   ],
+   [
+    5.402,
+    "amin"
+   ],
+   [
+    5.475,
+    " K"
+   ],
+   [
+    5.546,
+    " is"
+   ],
+   [
+    5.62,
+    " given"
+   ],
+   [
+    5.691,
+    " to"
+   ],
+   [
+    5.761,
+    " new"
+   ],
+   [
+    5.832,
+    "born"
+   ],
+   [
+    5.905,
+    "s"
+   ],
+   [
+    5.976,
+    " to"
+   ],
+   [
+    6.046,
+    " prevent"
+   ],
+   [
+    6.116,
+    " hem"
+   ],
+   [
+    6.187,
+    "or"
+   ],
+   [
+    6.258,
+    "rh"
+   ],
+   [
+    6.329,
+    "ag"
+   ],
+   [
+    6.401,
+    "ic"
+   ],
+   [
+    6.481,
+    " disease"
+   ],
+   [
+    6.576,
+    " of"
+   ],
+   [
+    6.652,
+    " the"
+   ],
+   [
+    6.727,
+    " new"
+   ],
+   [
+    6.801,
+    "born"
+   ],
+   [
+    6.877,
+    " ("
+   ],
+   [
+    6.951,
+    "also"
+   ],
+   [
+    7.025,
+    " known"
+   ],
+   [
+    7.099,
+    " as"
+   ],
+   [
+    7.173,
+    " Vit"
+   ],
+   [
+    7.247,
+    "amin"
+   ],
+   [
+    7.322,
+    " K"
+   ],
+   [
+    7.398,
+    " def"
+   ],
+   [
+    7.473,
+    "ic"
+   ],
+   [
+    7.576,
+    "iency"
+   ],
+   [
+    7.656,
+    " ble"
+   ],
+   [
+    7.73,
+    "eding"
+   ],
+   [
+    7.803,
+    ")"
+   ],
+   [
+    7.875,
+    " because"
+   ],
+   [
+    7.947,
+    " new"
+   ],
+   [
+    8.018,
+    "born"
+   ],
+   [
+    8.089,
+    "s"
+   ],
+   [
+    8.162,
+    " have"
+   ],
+   [
+    8.235,
+    " low"
+   ],
+   [
+    8.308,
+    " levels"
+   ],
+   [
+    8.381,
+    " of"
+   ],
+   [
+    8.454,
+    " Vit"
+   ],
+   [
+    8.527,
+    "amin"
+   ],
+   [
+    8.638,
+    " K"
+   ],
+   [
+    8.709,
+    ","
+   ],
+   [
+    8.781,
+    " which"
+   ],
+   [
+    8.852,
+    " is"
+   ],
+   [
+    8.924,
+    " essential"
+   ],
+   [
+    8.996,
+    " for"
+   ],
+   [
+    9.068,
+    " blood"
+   ],
+   [
+    9.14,
+    " cl"
+   ],
+   [
+    9.211,
+    "ot"
+   ],
+   [
+    9.283,
+    "ting"
+   ],
+   [
+    9.355,
+    "."
+   ],
+   [
+    9.431,
+    " The"
+   ],
+   [
+    9.506,
+    " administration"
+   ],
+   [
+    9.583,
+    " of"
+   ],
+   [
+    9.677,
+    " Vit"
+   ],
+   [
+    9.749,
+    "amin"
+   ],
+   [
+    9.819,
+    " K"
+   ],
+   [
+    9.888,
+    " shortly"
+   ],
+   [
+    9.96,
+    " after"
+   ],
+   [
+    10.029,
+    " birth"
+   ],
+   [
+    10.098,
+    " helps"
+   ],
+   [
+    10.168,
+    " prevent"
+   ],
+   [
+    10.238,
+    " potentially"
+   ],
+   [
+    10.308,
+    " life"
+   ],
+   [
+    10.376,
+    "-"
+   ],
+   [
+    10.445,
+    "th"
+   ],
+   [
+    10.514,
+    "re"
+   ],
+   [
+    10.584,
+    "aten"
+   ],
+   [
+    10.656,
+    "ing"
+   ],
+   [
+    10.725,
+    " ble"
+   ],
+   [
+    10.795,
+    "eding"
+   ],
+   [
+    10.865,
+    " in"
+   ],
+   [
+    10.934,
+    " the"
+   ],
+   [
+    11.003,
+    " brain"
+   ],
+   [
+    11.072,
+    " and"
+   ],
+   [
+    11.142,
+    " int"
+   ],
+   [
+    11.212,
+    "est"
+   ],
+   [
+    11.282,
+    "ines"
+   ],
+   [
+    11.353,
+    "."
+   ],
+   [
+    11.423,
+    " Vit"
+   ],
+   [
+    11.493,
+    "amin"
+   ],
+   [
+    11.563,
+    " E"
+   ],
+   [
+    11.635,
+    " is"
+   ],
+   [
+    11.707,
+    " not"
+   ],
+   [
+    11.779,
+    " typically"
+   ],
+   [
+    11.851,
+    " admin"
+   ],
+   [
+    11.922,
+    "ister"
+   ],
+   [
+    11.993,
+    "ed"
+   ],
+   [
+    12.065,
+    " to"
+   ],
+   [
+    12.137,
+    " new"
+   ],
+   [
+    12.209,
+    "born"
+   ],
+   [
+    12.283,
+    "s"
+   ],
+   [
+    12.358,
+    " for"
+   ],
+   [
+    12.433,
+    " this"
+   ],
+   [
+    12.51,
+    " purpose"
+   ],
+   [
+    12.59,
+    "."
+   ]
+  ],
+  "pred": "C",
+  "probs": {
+   "A": 0.006920124975897046,
+   "B": 0.002709029646673591,
+   "C": 0.9772957898080884,
+   "D": 0.01307505556934089
+  },
+  "answer_t": 1.956,
+  "total_t": 12.749,
+  "rationale": "The correct answer is (D) Vitamin K. Vitamin K is given to newborns to prevent hemorrhagic disease of the newborn (also known as Vitamin K deficiency bleeding) because newborns have low levels of Vitamin K, which is essential for blood clotting. The administration of Vitamin K shortly after birth helps prevent potentially life-threatening bleeding in the brain and intestines. Vitamin E is not typically administered to newborns for this purpose."
+ },
+ "base": {
+  "chunks": [
+   [
+    4.906,
+    "("
+   ],
+   [
+    4.97,
+    "D"
+   ],
+   [
+    5.033,
+    ")"
+   ],
+   [
+    5.095,
+    " Vit"
+   ],
+   [
+    5.158,
+    "amin"
+   ],
+   [
+    5.219,
+    " K"
+   ],
+   [
+    5.279,
+    " is"
+   ],
+   [
+    5.34,
+    " the"
+   ],
+   [
+    5.4,
+    " correct"
+   ],
+   [
+    5.459,
+    " choice"
+   ],
+   [
+    5.518,
+    " because"
+   ],
+   [
+    5.577,
+    " it"
+   ],
+   [
+    5.636,
+    " plays"
+   ],
+   [
+    5.694,
+    " a"
+   ],
+   [
+    5.758,
+    " cru"
+   ],
+   [
+    5.822,
+    "cial"
+   ],
+   [
+    5.885,
+    " role"
+   ],
+   [
+    5.949,
+    " in"
+   ],
+   [
+    6.012,
+    " blood"
+   ],
+   [
+    6.075,
+    " cl"
+   ],
+   [
+    6.137,
+    "ot"
+   ],
+   [
+    6.196,
+    "ting"
+   ],
+   [
+    6.255,
+    " by"
+   ],
+   [
+    6.316,
+    " activ"
+   ],
+   [
+    6.376,
+    "ating"
+   ],
+   [
+    6.437,
+    " cl"
+   ],
+   [
+    6.497,
+    "ot"
+   ],
+   [
+    6.559,
+    "ting"
+   ],
+   [
+    6.622,
+    " factors"
+   ],
+   [
+    6.684,
+    ","
+   ],
+   [
+    6.745,
+    " and"
+   ],
+   [
+    6.808,
+    " its"
+   ],
+   [
+    6.872,
+    " def"
+   ],
+   [
+    6.933,
+    "ic"
+   ],
+   [
+    6.994,
+    "iency"
+   ],
+   [
+    7.056,
+    " in"
+   ],
+   [
+    7.117,
+    " new"
+   ],
+   [
+    7.177,
+    "born"
+   ],
+   [
+    7.239,
+    "s"
+   ],
+   [
+    7.301,
+    " can"
+   ],
+   [
+    7.361,
+    " lead"
+   ],
+   [
+    7.42,
+    " to"
+   ],
+   [
+    7.479,
+    " ha"
+   ],
+   [
+    7.538,
+    "emor"
+   ],
+   [
+    7.597,
+    "rh"
+   ],
+   [
+    7.657,
+    "ag"
+   ],
+   [
+    7.715,
+    "ic"
+   ],
+   [
+    7.774,
+    " disease"
+   ],
+   [
+    7.834,
+    " of"
+   ],
+   [
+    7.893,
+    " the"
+   ],
+   [
+    7.953,
+    " new"
+   ],
+   [
+    8.013,
+    "born"
+   ],
+   [
+    8.075,
+    ","
+   ],
+   [
+    8.136,
+    " character"
+   ],
+   [
+    8.196,
+    "ized"
+   ],
+   [
+    8.256,
+    " by"
+   ],
+   [
+    8.315,
+    " un"
+   ],
+   [
+    8.374,
+    "control"
+   ],
+   [
+    8.434,
+    "led"
+   ],
+   [
+    8.495,
+    " ble"
+   ],
+   [
+    8.554,
+    "eding"
+   ],
+   [
+    8.613,
+    " due"
+   ],
+   [
+    8.673,
+    " to"
+   ],
+   [
+    8.732,
+    " imp"
+   ],
+   [
+    8.791,
+    "a"
+   ],
+   [
+    8.852,
+    "ired"
+   ],
+   [
+    8.911,
+    " co"
+   ],
+   [
+    8.97,
+    "ag"
+   ],
+   [
+    9.029,
+    "ulation"
+   ],
+   [
+    9.088,
+    "."
+   ],
+   [
+    9.147,
+    " Admin"
+   ],
+   [
+    9.206,
+    "ister"
+   ],
+   [
+    9.264,
+    "ing"
+   ],
+   [
+    9.324,
+    " Vit"
+   ],
+   [
+    9.382,
+    "amin"
+   ],
+   [
+    9.441,
+    " K"
+   ],
+   [
+    9.503,
+    " shortly"
+   ],
+   [
+    9.566,
+    " after"
+   ],
+   [
+    9.63,
+    " birth"
+   ],
+   [
+    9.693,
+    " helps"
+   ],
+   [
+    9.758,
+    " prevent"
+   ],
+   [
+    9.821,
+    " this"
+   ],
+   [
+    9.88,
+    " potentially"
+   ],
+   [
+    9.938,
+    " life"
+   ],
+   [
+    9.997,
+    "-"
+   ],
+   [
+    10.057,
+    "th"
+   ],
+   [
+    10.117,
+    "re"
+   ],
+   [
+    10.178,
+    "aten"
+   ],
+   [
+    10.237,
+    "ing"
+   ],
+   [
+    10.296,
+    " condition"
+   ],
+   [
+    10.355,
+    "."
+   ]
+  ],
+  "pred": "D",
+  "probs": {
+   "A": 0.0018684900993572557,
+   "B": 0.00037096034819518507,
+   "C": 0.00024595517069566644,
+   "D": 0.9975145943817518
+  },
+  "answer_t": 2.519,
+  "total_t": 10.414,
+  "rationale": "(D) Vitamin K is the correct choice because it plays a crucial role in blood clotting by activating clotting factors, and its deficiency in newborns can lead to haemorrhagic disease of the newborn, characterized by uncontrolled bleeding due to impaired coagulation. Administering Vitamin K shortly after birth helps prevent this potentially life-threatening condition."
+ },
+ "id": "vitk",
+ "name": "Newborn bleeding",
+ "hardware": "HF Space cpu-upgrade (8 vCPU)",
+ "space": "Rik0411/medproqa",
+ "recorded_at": "2026-12-01T20:00:51+00:00"
+}

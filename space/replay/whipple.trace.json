@@ -1,0 +1,951 @@
+{
+ "question": "Whipple's triad is characteristic of which tumour?",
+ "options": {
+  "A": "Insulinoma",
+  "B": "Gastrinoma",
+  "C": "Glucagonoma",
+  "D": "VIPoma"
+ },
+ "correct": "A",
+ "ft": {
+  "chunks": [
+   [
+    4.381,
+    "W"
+   ],
+   [
+    4.452,
+    "hi"
+   ],
+   [
+    4.523,
+    "pp"
+   ],
+   [
+    4.595,
+    "le"
+   ],
+   [
+    4.667,
+    "'"
+   ],
+   [
+    4.743,
+    "s"
+   ],
+   [
+    4.817,
+    " tri"
+   ],
+   [
+    4.891,
+    "ad"
+   ],
+   [
+    4.966,
+    ","
+   ],
+   [
+    5.041,
+    " which"
+   ],
+   [
+    5.114,
+    " includes"
+   ],
+   [
+    5.187,
+    " sympt"
+   ],
+   [
+    5.263,
+    "oms"
+   ],
+   [
+    5.338,
+    " of"
+   ],
+   [
+    5.413,
+    " hyp"
+   ],
+   [
+    5.486,
+    "og"
+   ],
+   [
+    5.558,
+    "ly"
+   ],
+   [
+    5.63,
+    "cem"
+   ],
+   [
+    5.703,
+    "ia"
+   ],
+   [
+    5.775,
+    ","
+   ],
+   [
+    5.847,
+    " relief"
+   ],
+   [
+    5.92,
+    " of"
+   ],
+   [
+    5.995,
+    " sympt"
+   ],
+   [
+    6.069,
+    "oms"
+   ],
+   [
+    6.144,
+    " with"
+   ],
+   [
+    6.217,
+    " gl"
+   ],
+   [
+    6.289,
+    "uc"
+   ],
+   [
+    6.362,
+    "ose"
+   ],
+   [
+    6.435,
+    " administration"
+   ],
+   [
+    6.507,
+    ","
+   ],
+   [
+    6.578,
+    " and"
+   ],
+   [
+    6.648,
+    " low"
+   ],
+   [
+    6.722,
+    " fast"
+   ],
+   [
+    6.8,
+    "ing"
+   ],
+   [
+    6.878,
+    " blood"
+   ],
+   [
+    6.954,
+    " gl"
+   ],
+   [
+    7.037,
+    "uc"
+   ],
+   [
+    7.114,
+    "ose"
+   ],
+   [
+    7.19,
+    " levels"
+   ],
+   [
+    7.267,
+    ","
+   ],
+   [
+    7.341,
+    " is"
+   ],
+   [
+    7.414,
+    " characteristic"
+   ],
+   [
+    7.488,
+    " of"
+   ],
+   [
+    7.562,
+    " ins"
+   ],
+   [
+    7.635,
+    "ul"
+   ],
+   [
+    7.708,
+    "in"
+   ],
+   [
+    7.778,
+    "oma"
+   ],
+   [
+    7.848,
+    "."
+   ],
+   [
+    7.92,
+    " Ins"
+   ],
+   [
+    7.991,
+    "ul"
+   ],
+   [
+    8.064,
+    "in"
+   ],
+   [
+    8.139,
+    "omas"
+   ],
+   [
+    8.211,
+    " are"
+   ],
+   [
+    8.286,
+    " pan"
+   ],
+   [
+    8.358,
+    "cre"
+   ],
+   [
+    8.431,
+    "atic"
+   ],
+   [
+    8.506,
+    " ne"
+   ],
+   [
+    8.579,
+    "uro"
+   ],
+   [
+    8.649,
+    "end"
+   ],
+   [
+    8.72,
+    "ocr"
+   ],
+   [
+    8.791,
+    "ine"
+   ],
+   [
+    8.862,
+    " tum"
+   ],
+   [
+    8.934,
+    "ors"
+   ],
+   [
+    9.009,
+    " that"
+   ],
+   [
+    9.081,
+    " se"
+   ],
+   [
+    9.155,
+    "crete"
+   ],
+   [
+    9.228,
+    " excess"
+   ],
+   [
+    9.298,
+    "ive"
+   ],
+   [
+    9.368,
+    " amounts"
+   ],
+   [
+    9.441,
+    " of"
+   ],
+   [
+    9.515,
+    " ins"
+   ],
+   [
+    9.585,
+    "ul"
+   ],
+   [
+    9.655,
+    "in"
+   ],
+   [
+    9.728,
+    ","
+   ],
+   [
+    9.8,
+    " leading"
+   ],
+   [
+    9.872,
+    " to"
+   ],
+   [
+    9.945,
+    " hyp"
+   ],
+   [
+    10.019,
+    "og"
+   ],
+   [
+    10.091,
+    "ly"
+   ],
+   [
+    10.163,
+    "cem"
+   ],
+   [
+    10.239,
+    "ia"
+   ],
+   [
+    10.315,
+    "."
+   ],
+   [
+    10.39,
+    " The"
+   ],
+   [
+    10.465,
+    " relief"
+   ],
+   [
+    10.539,
+    " of"
+   ],
+   [
+    10.614,
+    " sympt"
+   ],
+   [
+    10.69,
+    "oms"
+   ],
+   [
+    10.77,
+    " with"
+   ],
+   [
+    10.844,
+    " gl"
+   ],
+   [
+    10.918,
+    "uc"
+   ],
+   [
+    10.992,
+    "ose"
+   ],
+   [
+    11.066,
+    " administration"
+   ],
+   [
+    11.14,
+    " confir"
+   ],
+   [
+    11.217,
+    "ms"
+   ],
+   [
+    11.297,
+    " the"
+   ],
+   [
+    11.375,
+    " diagn"
+   ],
+   [
+    11.452,
+    "osis"
+   ],
+   [
+    11.529,
+    ","
+   ],
+   [
+    11.615,
+    " as"
+   ],
+   [
+    11.698,
+    " the"
+   ],
+   [
+    11.776,
+    " excess"
+   ],
+   [
+    11.856,
+    " ins"
+   ],
+   [
+    11.936,
+    "ul"
+   ],
+   [
+    12.012,
+    "in"
+   ],
+   [
+    12.086,
+    " is"
+   ],
+   [
+    12.16,
+    " neutral"
+   ],
+   [
+    12.232,
+    "ized"
+   ],
+   [
+    12.305,
+    " by"
+   ],
+   [
+    12.386,
+    " the"
+   ],
+   [
+    12.46,
+    " gl"
+   ],
+   [
+    12.534,
+    "uc"
+   ],
+   [
+    12.606,
+    "ose"
+   ],
+   [
+    12.678,
+    ","
+   ],
+   [
+    12.75,
+    " tempor"
+   ],
+   [
+    12.822,
+    "arily"
+   ],
+   [
+    12.894,
+    " alle"
+   ],
+   [
+    12.969,
+    "vi"
+   ],
+   [
+    13.044,
+    "ating"
+   ],
+   [
+    13.118,
+    " the"
+   ],
+   [
+    13.191,
+    " hyp"
+   ],
+   [
+    13.263,
+    "og"
+   ],
+   [
+    13.344,
+    "ly"
+   ],
+   [
+    13.416,
+    "cem"
+   ],
+   [
+    13.489,
+    "ic"
+   ],
+   [
+    13.569,
+    " state"
+   ],
+   [
+    13.644,
+    "."
+   ]
+  ],
+  "pred": "A",
+  "probs": {
+   "A": 0.5908612337432287,
+   "B": 0.20025888928747268,
+   "C": 0.2087930905025017,
+   "D": 8.678646679691095e-05
+  },
+  "answer_t": 1.995,
+  "total_t": 13.797,
+  "rationale": "Whipple's triad, which includes symptoms of hypoglycemia, relief of symptoms with glucose administration, and low fasting blood glucose levels, is characteristic of insulinoma. Insulinomas are pancreatic neuroendocrine tumors that secrete excessive amounts of insulin, leading to hypoglycemia. The relief of symptoms with glucose administration confirms the diagnosis, as the excess insulin is neutralized by the glucose, temporarily alleviating the hypoglycemic state."
+ },
+ "base": {
+  "chunks": [
+   [
+    4.683,
+    "W"
+   ],
+   [
+    4.747,
+    "hi"
+   ],
+   [
+    4.808,
+    "pp"
+   ],
+   [
+    4.871,
+    "le"
+   ],
+   [
+    4.933,
+    "'"
+   ],
+   [
+    4.996,
+    "s"
+   ],
+   [
+    5.059,
+    " tri"
+   ],
+   [
+    5.123,
+    "ad"
+   ],
+   [
+    5.189,
+    ","
+   ],
+   [
+    5.254,
+    " which"
+   ],
+   [
+    5.318,
+    " includes"
+   ],
+   [
+    5.382,
+    " sympt"
+   ],
+   [
+    5.447,
+    "oms"
+   ],
+   [
+    5.51,
+    " of"
+   ],
+   [
+    5.574,
+    " hyp"
+   ],
+   [
+    5.637,
+    "og"
+   ],
+   [
+    5.7,
+    "ly"
+   ],
+   [
+    5.764,
+    "cem"
+   ],
+   [
+    5.827,
+    "ia"
+   ],
+   [
+    5.889,
+    ","
+   ],
+   [
+    5.949,
+    " relief"
+   ],
+   [
+    6.013,
+    " of"
+   ],
+   [
+    6.078,
+    " sympt"
+   ],
+   [
+    6.141,
+    "oms"
+   ],
+   [
+    6.204,
+    " with"
+   ],
+   [
+    6.266,
+    " administration"
+   ],
+   [
+    6.327,
+    " of"
+   ],
+   [
+    6.389,
+    " gl"
+   ],
+   [
+    6.451,
+    "uc"
+   ],
+   [
+    6.51,
+    "ose"
+   ],
+   [
+    6.569,
+    ","
+   ],
+   [
+    6.628,
+    " and"
+   ],
+   [
+    6.688,
+    " low"
+   ],
+   [
+    6.747,
+    " levels"
+   ],
+   [
+    6.806,
+    " of"
+   ],
+   [
+    6.865,
+    " ins"
+   ],
+   [
+    6.924,
+    "ul"
+   ],
+   [
+    6.982,
+    "in"
+   ],
+   [
+    7.041,
+    " during"
+   ],
+   [
+    7.1,
+    " episodes"
+   ],
+   [
+    7.161,
+    ","
+   ],
+   [
+    7.219,
+    " is"
+   ],
+   [
+    7.278,
+    " characteristic"
+   ],
+   [
+    7.337,
+    " of"
+   ],
+   [
+    7.396,
+    " an"
+   ],
+   [
+    7.455,
+    " ins"
+   ],
+   [
+    7.514,
+    "ul"
+   ],
+   [
+    7.582,
+    "in"
+   ],
+   [
+    7.642,
+    "oma"
+   ],
+   [
+    7.703,
+    "."
+   ],
+   [
+    7.763,
+    " This"
+   ],
+   [
+    7.822,
+    " is"
+   ],
+   [
+    7.881,
+    " because"
+   ],
+   [
+    7.94,
+    " ins"
+   ],
+   [
+    8.0,
+    "ul"
+   ],
+   [
+    8.059,
+    "in"
+   ],
+   [
+    8.123,
+    "omas"
+   ],
+   [
+    8.184,
+    " are"
+   ],
+   [
+    8.245,
+    " pan"
+   ],
+   [
+    8.312,
+    "cre"
+   ],
+   [
+    8.373,
+    "atic"
+   ],
+   [
+    8.434,
+    " tum"
+   ],
+   [
+    8.502,
+    "ors"
+   ],
+   [
+    8.567,
+    " that"
+   ],
+   [
+    8.627,
+    " se"
+   ],
+   [
+    8.69,
+    "crete"
+   ],
+   [
+    8.754,
+    " excess"
+   ],
+   [
+    8.813,
+    "ive"
+   ],
+   [
+    8.872,
+    " amounts"
+   ],
+   [
+    8.93,
+    " of"
+   ],
+   [
+    8.99,
+    " ins"
+   ],
+   [
+    9.049,
+    "ul"
+   ],
+   [
+    9.109,
+    "in"
+   ],
+   [
+    9.175,
+    ","
+   ],
+   [
+    9.24,
+    " leading"
+   ],
+   [
+    9.303,
+    " to"
+   ],
+   [
+    9.367,
+    " hyp"
+   ],
+   [
+    9.429,
+    "og"
+   ],
+   [
+    9.49,
+    "ly"
+   ],
+   [
+    9.55,
+    "cem"
+   ],
+   [
+    9.612,
+    "ia"
+   ],
+   [
+    9.673,
+    ","
+   ],
+   [
+    9.736,
+    " and"
+   ],
+   [
+    9.798,
+    " the"
+   ],
+   [
+    9.859,
+    " tri"
+   ],
+   [
+    9.918,
+    "ad"
+   ],
+   [
+    9.977,
+    " helps"
+   ],
+   [
+    10.042,
+    " differenti"
+   ],
+   [
+    10.104,
+    "ate"
+   ],
+   [
+    10.171,
+    " this"
+   ],
+   [
+    10.238,
+    " condition"
+   ],
+   [
+    10.309,
+    " from"
+   ],
+   [
+    10.376,
+    " other"
+   ],
+   [
+    10.44,
+    " causes"
+   ],
+   [
+    10.503,
+    " of"
+   ],
+   [
+    10.564,
+    " hyp"
+   ],
+   [
+    10.628,
+    "og"
+   ],
+   [
+    10.691,
+    "ly"
+   ],
+   [
+    10.75,
+    "cem"
+   ],
+   [
+    10.809,
+    "ia"
+   ],
+   [
+    10.867,
+    "."
+   ]
+  ],
+  "pred": "A",
+  "probs": {
+   "A": 0.9928879290733648,
+   "B": 0.004673278117017134,
+   "C": 0.0021827311268444883,
+   "D": 0.0002560616827736288
+  },
+  "answer_t": 2.282,
+  "total_t": 10.986,
+  "rationale": "Whipple's triad, which includes symptoms of hypoglycemia, relief of symptoms with administration of glucose, and low levels of insulin during episodes, is characteristic of an insulinoma. This is because insulinomas are pancreatic tumors that secrete excessive amounts of insulin, leading to hypoglycemia, and the triad helps differentiate this condition from other causes of hypoglycemia."
+ },
+ "id": "whipple",
+ "name": "Whipple's triad",
+ "hardware": "HF Space cpu-upgrade (8 vCPU)",
+ "space": "Rik0411/medproqa",
+ "recorded_at": "2026-12-01T20:03:10+00:00"
+}

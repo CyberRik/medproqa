@@ -1,0 +1,695 @@
+{
+ "question": "Down syndrome is most commonly caused by trisomy of chromosome:",
+ "options": {
+  "A": "13",
+  "B": "18",
+  "C": "21",
+  "D": "22"
+ },
+ "correct": "C",
+ "ft": {
+  "chunks": [
+   [
+    5.398,
+    "The"
+   ],
+   [
+    5.475,
+    " question"
+   ],
+   [
+    5.562,
+    " is"
+   ],
+   [
+    5.638,
+    " incorrect"
+   ],
+   [
+    5.715,
+    ";"
+   ],
+   [
+    5.789,
+    " Down"
+   ],
+   [
+    5.866,
+    " synd"
+   ],
+   [
+    5.938,
+    "rome"
+   ],
+   [
+    6.009,
+    " is"
+   ],
+   [
+    6.081,
+    " most"
+   ],
+   [
+    6.152,
+    " commonly"
+   ],
+   [
+    6.224,
+    " caused"
+   ],
+   [
+    6.296,
+    " by"
+   ],
+   [
+    6.367,
+    " tr"
+   ],
+   [
+    6.444,
+    "is"
+   ],
+   [
+    6.517,
+    "omy"
+   ],
+   [
+    6.593,
+    " of"
+   ],
+   [
+    6.668,
+    " chrom"
+   ],
+   [
+    6.742,
+    "os"
+   ],
+   [
+    6.818,
+    "ome"
+   ],
+   [
+    6.891,
+    " "
+   ],
+   [
+    6.965,
+    "2"
+   ],
+   [
+    7.038,
+    "1"
+   ],
+   [
+    7.112,
+    ","
+   ],
+   [
+    7.185,
+    " not"
+   ],
+   [
+    7.258,
+    " chrom"
+   ],
+   [
+    7.332,
+    "os"
+   ],
+   [
+    7.407,
+    "ome"
+   ],
+   [
+    7.489,
+    " "
+   ],
+   [
+    7.562,
+    "1"
+   ],
+   [
+    7.635,
+    "8"
+   ],
+   [
+    7.708,
+    "."
+   ],
+   [
+    7.783,
+    " Ch"
+   ],
+   [
+    7.857,
+    "rom"
+   ],
+   [
+    7.931,
+    "os"
+   ],
+   [
+    8.004,
+    "ome"
+   ],
+   [
+    8.077,
+    " "
+   ],
+   [
+    8.15,
+    "2"
+   ],
+   [
+    8.223,
+    "1"
+   ],
+   [
+    8.303,
+    " tr"
+   ],
+   [
+    8.373,
+    "is"
+   ],
+   [
+    8.444,
+    "omy"
+   ],
+   [
+    8.515,
+    " leads"
+   ],
+   [
+    8.585,
+    " to"
+   ],
+   [
+    8.655,
+    " the"
+   ],
+   [
+    8.726,
+    " characteristic"
+   ],
+   [
+    8.797,
+    " features"
+   ],
+   [
+    8.875,
+    " of"
+   ],
+   [
+    8.946,
+    " Down"
+   ],
+   [
+    9.017,
+    " synd"
+   ],
+   [
+    9.089,
+    "rome"
+   ],
+   [
+    9.162,
+    ","
+   ],
+   [
+    9.233,
+    " including"
+   ],
+   [
+    9.304,
+    " intellectual"
+   ],
+   [
+    9.375,
+    " dis"
+   ],
+   [
+    9.447,
+    "ability"
+   ],
+   [
+    9.519,
+    ","
+   ],
+   [
+    9.591,
+    " distinct"
+   ],
+   [
+    9.671,
+    "ive"
+   ],
+   [
+    9.744,
+    " fa"
+   ],
+   [
+    9.815,
+    "cial"
+   ],
+   [
+    9.886,
+    " features"
+   ],
+   [
+    9.958,
+    ","
+   ],
+   [
+    10.031,
+    " and"
+   ],
+   [
+    10.104,
+    " an"
+   ],
+   [
+    10.175,
+    " increased"
+   ],
+   [
+    10.245,
+    " risk"
+   ],
+   [
+    10.321,
+    " of"
+   ],
+   [
+    10.397,
+    " certain"
+   ],
+   [
+    10.473,
+    " medical"
+   ],
+   [
+    10.551,
+    " conditions"
+   ],
+   [
+    10.632,
+    "."
+   ]
+  ],
+  "pred": "B",
+  "probs": {
+   "A": 0.010111470009018759,
+   "B": 0.7847868990258099,
+   "C": 0.2051006632377262,
+   "D": 9.67727445094641e-07
+  },
+  "answer_t": 3.008,
+  "total_t": 10.775,
+  "rationale": "The question is incorrect; Down syndrome is most commonly caused by trisomy of chromosome 21, not chromosome 18. Chromosome 21 trisomy leads to the characteristic features of Down syndrome, including intellectual disability, distinctive facial features, and an increased risk of certain medical conditions."
+ },
+ "base": {
+  "chunks": [
+   [
+    4.626,
+    "Down"
+   ],
+   [
+    4.726,
+    " synd"
+   ],
+   [
+    4.791,
+    "rome"
+   ],
+   [
+    4.858,
+    ","
+   ],
+   [
+    4.924,
+    " also"
+   ],
+   [
+    5.001,
+    " known"
+   ],
+   [
+    5.067,
+    " as"
+   ],
+   [
+    5.133,
+    " tr"
+   ],
+   [
+    5.198,
+    "is"
+   ],
+   [
+    5.263,
+    "omy"
+   ],
+   [
+    5.328,
+    " "
+   ],
+   [
+    5.393,
+    "2"
+   ],
+   [
+    5.457,
+    "1"
+   ],
+   [
+    5.521,
+    ","
+   ],
+   [
+    5.588,
+    " is"
+   ],
+   [
+    5.656,
+    " character"
+   ],
+   [
+    5.722,
+    "ized"
+   ],
+   [
+    5.79,
+    " by"
+   ],
+   [
+    5.856,
+    " the"
+   ],
+   [
+    5.923,
+    " presence"
+   ],
+   [
+    6.0,
+    " of"
+   ],
+   [
+    6.067,
+    " an"
+   ],
+   [
+    6.134,
+    " extra"
+   ],
+   [
+    6.2,
+    " copy"
+   ],
+   [
+    6.266,
+    " of"
+   ],
+   [
+    6.331,
+    " chrom"
+   ],
+   [
+    6.396,
+    "os"
+   ],
+   [
+    6.461,
+    "ome"
+   ],
+   [
+    6.525,
+    " "
+   ],
+   [
+    6.588,
+    "2"
+   ],
+   [
+    6.651,
+    "1"
+   ],
+   [
+    6.714,
+    ","
+   ],
+   [
+    6.788,
+    " which"
+   ],
+   [
+    6.85,
+    " leads"
+   ],
+   [
+    6.913,
+    " to"
+   ],
+   [
+    6.978,
+    " a"
+   ],
+   [
+    7.043,
+    " range"
+   ],
+   [
+    7.107,
+    " of"
+   ],
+   [
+    7.173,
+    " development"
+   ],
+   [
+    7.24,
+    "al"
+   ],
+   [
+    7.305,
+    " and"
+   ],
+   [
+    7.37,
+    " physical"
+   ],
+   [
+    7.436,
+    " features"
+   ],
+   [
+    7.513,
+    " associated"
+   ],
+   [
+    7.58,
+    " with"
+   ],
+   [
+    7.646,
+    " the"
+   ],
+   [
+    7.711,
+    " condition"
+   ],
+   [
+    7.778,
+    "."
+   ],
+   [
+    7.844,
+    " This"
+   ],
+   [
+    7.909,
+    " specific"
+   ],
+   [
+    7.975,
+    " gen"
+   ],
+   [
+    8.04,
+    "etic"
+   ],
+   [
+    8.106,
+    " anom"
+   ],
+   [
+    8.184,
+    "aly"
+   ],
+   [
+    8.249,
+    " dis"
+   ],
+   [
+    8.312,
+    "rupt"
+   ],
+   [
+    8.378,
+    "s"
+   ],
+   [
+    8.443,
+    " normal"
+   ],
+   [
+    8.508,
+    " development"
+   ],
+   [
+    8.573,
+    ","
+   ],
+   [
+    8.638,
+    " causing"
+   ],
+   [
+    8.701,
+    " intellectual"
+   ],
+   [
+    8.766,
+    " dis"
+   ],
+   [
+    8.83,
+    "ability"
+   ],
+   [
+    8.892,
+    ","
+   ],
+   [
+    8.954,
+    " distinct"
+   ],
+   [
+    9.019,
+    "ive"
+   ],
+   [
+    9.082,
+    " fa"
+   ],
+   [
+    9.155,
+    "cial"
+   ],
+   [
+    9.22,
+    " features"
+   ],
+   [
+    9.283,
+    ","
+   ],
+   [
+    9.346,
+    " and"
+   ],
+   [
+    9.409,
+    " an"
+   ],
+   [
+    9.471,
+    " increased"
+   ],
+   [
+    9.533,
+    " risk"
+   ],
+   [
+    9.596,
+    " of"
+   ],
+   [
+    9.66,
+    " certain"
+   ],
+   [
+    9.724,
+    " medical"
+   ],
+   [
+    9.788,
+    " conditions"
+   ],
+   [
+    9.851,
+    ","
+   ],
+   [
+    9.913,
+    " making"
+   ],
+   [
+    9.976,
+    " chrom"
+   ],
+   [
+    10.039,
+    "os"
+   ],
+   [
+    10.109,
+    "ome"
+   ],
+   [
+    10.176,
+    " "
+   ],
+   [
+    10.24,
+    "2"
+   ],
+   [
+    10.303,
+    "1"
+   ],
+   [
+    10.368,
+    " the"
+   ],
+   [
+    10.431,
+    " correct"
+   ],
+   [
+    10.493,
+    " answer"
+   ],
+   [
+    10.556,
+    "."
+   ]
+  ],
+  "pred": "C",
+  "probs": {
+   "A": 0.002123946542576005,
+   "B": 0.0005413329092400573,
+   "C": 0.9957790702738274,
+   "D": 0.0015556502743565759
+  },
+  "answer_t": 2.318,
+  "total_t": 10.618,
+  "rationale": "Down syndrome, also known as trisomy 21, is characterized by the presence of an extra copy of chromosome 21, which leads to a range of developmental and physical features associated with the condition. This specific genetic anomaly disrupts normal development, causing intellectual disability, distinctive facial features, and an increased risk of certain medical conditions, making chromosome 21 the correct answer."
+ },
+ "id": "down",
+ "name": "Down syndrome",
+ "hardware": "HF Space cpu-upgrade (8 vCPU)",
+ "space": "Rik0411/medproqa",
+ "recorded_at": "2026-12-01T20:01:35+00:00"
+}

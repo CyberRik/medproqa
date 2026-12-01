@@ -1,5 +1,13 @@
 # 🧠 Clinical MCQ Solver using LoRA-tuned Language Models
 
+**Live demo:** [huggingface.co/spaces/Rik0411/medproqa](https://huggingface.co/spaces/Rik0411/medproqa) · **Model:** [huggingface.co/Rik0411/medproqa-phi35-lora](https://huggingface.co/Rik0411/medproqa-phi35-lora)
+
+> Research demo, not medical advice. Demo source: [`space/`](space/) (CPU, llama.cpp: Q4_K_M Phi-3.5-mini GGUF + the LoRA as GGUF).
+> The demo compares the fine-tuned and base model side by side. Sample questions show recorded real runs
+> (`space/replay/*.trace.json`); custom questions run live. `python space/deploy.py --mode static` switches the Space
+> to a free static page that replays those recorded runs at their real speed (`python space/build_static.py` first);
+> `python space/deploy.py --mode live` switches back.
+
 This project fine-tunes a causal language model (Phi-3.5) using LoRA (Low-Rank Adaptation) to solve multiple-choice clinical reasoning tasks. It was developed as part of the **Goedel Machines x IITM Clinical LLM Challenge**.
 
 ## 🚀 Features

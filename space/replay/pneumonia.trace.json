@@ -1,0 +1,803 @@
+{
+ "question": "What is the most common bacterial cause of community-acquired pneumonia in adults?",
+ "options": {
+  "A": "Staphylococcus aureus",
+  "B": "Klebsiella pneumoniae",
+  "C": "Streptococcus pneumoniae",
+  "D": "Pseudomonas aeruginosa"
+ },
+ "correct": "C",
+ "ft": {
+  "chunks": [
+   [
+    5.67,
+    "K"
+   ],
+   [
+    5.767,
+    "le"
+   ],
+   [
+    5.856,
+    "bs"
+   ],
+   [
+    5.963,
+    "iella"
+   ],
+   [
+    6.042,
+    " p"
+   ],
+   [
+    6.117,
+    "neum"
+   ],
+   [
+    6.19,
+    "onia"
+   ],
+   [
+    6.262,
+    "e"
+   ],
+   [
+    6.334,
+    " is"
+   ],
+   [
+    6.408,
+    " a"
+   ],
+   [
+    6.492,
+    " common"
+   ],
+   [
+    6.584,
+    " cause"
+   ],
+   [
+    6.658,
+    " of"
+   ],
+   [
+    6.728,
+    " community"
+   ],
+   [
+    6.798,
+    "-"
+   ],
+   [
+    6.867,
+    "ac"
+   ],
+   [
+    6.944,
+    "quired"
+   ],
+   [
+    7.015,
+    " p"
+   ],
+   [
+    7.086,
+    "neum"
+   ],
+   [
+    7.158,
+    "onia"
+   ],
+   [
+    7.227,
+    " in"
+   ],
+   [
+    7.297,
+    " adult"
+   ],
+   [
+    7.367,
+    "s"
+   ],
+   [
+    7.438,
+    " with"
+   ],
+   [
+    7.509,
+    " underlying"
+   ],
+   [
+    7.579,
+    " health"
+   ],
+   [
+    7.649,
+    " conditions"
+   ],
+   [
+    7.72,
+    ","
+   ],
+   [
+    7.789,
+    " such"
+   ],
+   [
+    7.858,
+    " as"
+   ],
+   [
+    7.929,
+    " di"
+   ],
+   [
+    7.999,
+    "ab"
+   ],
+   [
+    8.072,
+    "etes"
+   ],
+   [
+    8.147,
+    " or"
+   ],
+   [
+    8.222,
+    " alco"
+   ],
+   [
+    8.297,
+    "hol"
+   ],
+   [
+    8.382,
+    "ism"
+   ],
+   [
+    8.475,
+    "."
+   ],
+   [
+    8.549,
+    " It"
+   ],
+   [
+    8.62,
+    " often"
+   ],
+   [
+    8.693,
+    " presents"
+   ],
+   [
+    8.765,
+    " with"
+   ],
+   [
+    8.835,
+    " a"
+   ],
+   [
+    8.905,
+    " more"
+   ],
+   [
+    8.974,
+    " severe"
+   ],
+   [
+    9.044,
+    " course"
+   ],
+   [
+    9.114,
+    ","
+   ],
+   [
+    9.185,
+    " including"
+   ],
+   [
+    9.256,
+    " ne"
+   ],
+   [
+    9.326,
+    "c"
+   ],
+   [
+    9.396,
+    "rot"
+   ],
+   [
+    9.467,
+    "izing"
+   ],
+   [
+    9.537,
+    " p"
+   ],
+   [
+    9.608,
+    "neum"
+   ],
+   [
+    9.679,
+    "onia"
+   ],
+   [
+    9.75,
+    " and"
+   ],
+   [
+    9.822,
+    " abs"
+   ],
+   [
+    9.893,
+    "cess"
+   ],
+   [
+    9.964,
+    " formation"
+   ],
+   [
+    10.036,
+    ","
+   ],
+   [
+    10.109,
+    " which"
+   ],
+   [
+    10.183,
+    " can"
+   ],
+   [
+    10.254,
+    " be"
+   ],
+   [
+    10.328,
+    " associated"
+   ],
+   [
+    10.404,
+    " with"
+   ],
+   [
+    10.477,
+    " a"
+   ],
+   [
+    10.552,
+    " higher"
+   ],
+   [
+    10.627,
+    " mort"
+   ],
+   [
+    10.699,
+    "ality"
+   ],
+   [
+    10.771,
+    " rate"
+   ],
+   [
+    10.851,
+    " compared"
+   ],
+   [
+    10.942,
+    " to"
+   ],
+   [
+    11.011,
+    " other"
+   ],
+   [
+    11.081,
+    " b"
+   ],
+   [
+    11.155,
+    "acter"
+   ],
+   [
+    11.228,
+    "ial"
+   ],
+   [
+    11.305,
+    " causes"
+   ],
+   [
+    11.377,
+    "."
+   ]
+  ],
+  "pred": "B",
+  "probs": {
+   "A": 0.011305705084852694,
+   "B": 0.8825783826171023,
+   "C": 0.1061133715113315,
+   "D": 2.5407867135087795e-06
+  },
+  "answer_t": 2.368,
+  "total_t": 11.522,
+  "rationale": "Klebsiella pneumoniae is a common cause of community-acquired pneumonia in adults with underlying health conditions, such as diabetes or alcoholism. It often presents with a more severe course, including necrotizing pneumonia and abscess formation, which can be associated with a higher mortality rate compared to other bacterial causes."
+ },
+ "base": {
+  "chunks": [
+   [
+    5.051,
+    "("
+   ],
+   [
+    5.115,
+    "C"
+   ],
+   [
+    5.204,
+    ")"
+   ],
+   [
+    5.266,
+    " Stre"
+   ],
+   [
+    5.329,
+    "pt"
+   ],
+   [
+    5.391,
+    "oc"
+   ],
+   [
+    5.454,
+    "oc"
+   ],
+   [
+    5.517,
+    "cus"
+   ],
+   [
+    5.577,
+    " p"
+   ],
+   [
+    5.637,
+    "neum"
+   ],
+   [
+    5.7,
+    "onia"
+   ],
+   [
+    5.764,
+    "e"
+   ],
+   [
+    5.829,
+    " is"
+   ],
+   [
+    5.893,
+    " the"
+   ],
+   [
+    5.956,
+    " most"
+   ],
+   [
+    6.021,
+    " common"
+   ],
+   [
+    6.087,
+    " b"
+   ],
+   [
+    6.15,
+    "acter"
+   ],
+   [
+    6.213,
+    "ial"
+   ],
+   [
+    6.277,
+    " cause"
+   ],
+   [
+    6.34,
+    " of"
+   ],
+   [
+    6.403,
+    " community"
+   ],
+   [
+    6.461,
+    "-"
+   ],
+   [
+    6.519,
+    "ac"
+   ],
+   [
+    6.579,
+    "quired"
+   ],
+   [
+    6.644,
+    " p"
+   ],
+   [
+    6.714,
+    "neum"
+   ],
+   [
+    6.779,
+    "onia"
+   ],
+   [
+    6.843,
+    " in"
+   ],
+   [
+    6.908,
+    " adult"
+   ],
+   [
+    6.968,
+    "s"
+   ],
+   [
+    7.029,
+    " due"
+   ],
+   [
+    7.088,
+    " to"
+   ],
+   [
+    7.149,
+    " its"
+   ],
+   [
+    7.209,
+    " pre"
+   ],
+   [
+    7.268,
+    "val"
+   ],
+   [
+    7.328,
+    "ence"
+   ],
+   [
+    7.388,
+    " in"
+   ],
+   [
+    7.447,
+    " the"
+   ],
+   [
+    7.507,
+    " upper"
+   ],
+   [
+    7.567,
+    " resp"
+   ],
+   [
+    7.628,
+    "ir"
+   ],
+   [
+    7.688,
+    "atory"
+   ],
+   [
+    7.747,
+    " tract"
+   ],
+   [
+    7.806,
+    " and"
+   ],
+   [
+    7.868,
+    " its"
+   ],
+   [
+    7.931,
+    " ability"
+   ],
+   [
+    7.995,
+    " to"
+   ],
+   [
+    8.059,
+    " e"
+   ],
+   [
+    8.122,
+    "va"
+   ],
+   [
+    8.185,
+    "de"
+   ],
+   [
+    8.249,
+    " the"
+   ],
+   [
+    8.308,
+    " host"
+   ],
+   [
+    8.367,
+    "'"
+   ],
+   [
+    8.426,
+    "s"
+   ],
+   [
+    8.484,
+    " imm"
+   ],
+   [
+    8.543,
+    "une"
+   ],
+   [
+    8.603,
+    " system"
+   ],
+   [
+    8.663,
+    ","
+   ],
+   [
+    8.721,
+    " leading"
+   ],
+   [
+    8.78,
+    " to"
+   ],
+   [
+    8.841,
+    " in"
+   ],
+   [
+    8.9,
+    "fection"
+   ],
+   [
+    8.959,
+    " and"
+   ],
+   [
+    9.018,
+    " infl"
+   ],
+   [
+    9.077,
+    "amm"
+   ],
+   [
+    9.136,
+    "ation"
+   ],
+   [
+    9.194,
+    " of"
+   ],
+   [
+    9.253,
+    " the"
+   ],
+   [
+    9.313,
+    " l"
+   ],
+   [
+    9.372,
+    "ungs"
+   ],
+   [
+    9.43,
+    "."
+   ],
+   [
+    9.49,
+    " Additionally"
+   ],
+   [
+    9.55,
+    ","
+   ],
+   [
+    9.61,
+    " it"
+   ],
+   [
+    9.675,
+    " is"
+   ],
+   [
+    9.735,
+    " a"
+   ],
+   [
+    9.794,
+    " leading"
+   ],
+   [
+    9.854,
+    " cause"
+   ],
+   [
+    9.915,
+    " of"
+   ],
+   [
+    9.979,
+    " b"
+   ],
+   [
+    10.042,
+    "acter"
+   ],
+   [
+    10.106,
+    "ial"
+   ],
+   [
+    10.17,
+    " p"
+   ],
+   [
+    10.234,
+    "neum"
+   ],
+   [
+    10.294,
+    "onia"
+   ],
+   [
+    10.353,
+    " world"
+   ],
+   [
+    10.412,
+    "wide"
+   ],
+   [
+    10.47,
+    ","
+   ],
+   [
+    10.529,
+    " with"
+   ],
+   [
+    10.59,
+    " a"
+   ],
+   [
+    10.649,
+    " high"
+   ],
+   [
+    10.708,
+    " inc"
+   ],
+   [
+    10.767,
+    "idence"
+   ],
+   [
+    10.827,
+    " in"
+   ],
+   [
+    10.888,
+    " adult"
+   ],
+   [
+    10.948,
+    "s"
+   ],
+   [
+    11.007,
+    ","
+   ],
+   [
+    11.066,
+    " particularly"
+   ],
+   [
+    11.125,
+    " those"
+   ],
+   [
+    11.185,
+    " with"
+   ],
+   [
+    11.244,
+    " com"
+   ],
+   [
+    11.303,
+    "orb"
+   ],
+   [
+    11.362,
+    "id"
+   ],
+   [
+    11.42,
+    "ities"
+   ],
+   [
+    11.478,
+    " or"
+   ],
+   [
+    11.538,
+    " weak"
+   ],
+   [
+    11.599,
+    "ened"
+   ],
+   [
+    11.664,
+    " imm"
+   ],
+   [
+    11.726,
+    "une"
+   ],
+   [
+    11.789,
+    " systems"
+   ],
+   [
+    11.851,
+    "."
+   ]
+  ],
+  "pred": "C",
+  "probs": {
+   "A": 0.0004017165730148933,
+   "B": 9.36073083901478e-05,
+   "C": 0.9994616959609979,
+   "D": 4.298015759711289e-05
+  },
+  "answer_t": 2.171,
+  "total_t": 11.912,
+  "rationale": "(C) Streptococcus pneumoniae is the most common bacterial cause of community-acquired pneumonia in adults due to its prevalence in the upper respiratory tract and its ability to evade the host's immune system, leading to infection and inflammation of the lungs. Additionally, it is a leading cause of bacterial pneumonia worldwide, with a high incidence in adults, particularly those with comorbidities or weakened immune systems."
+ },
+ "id": "pneumonia",
+ "name": "Pneumonia",
+ "hardware": "HF Space cpu-upgrade (8 vCPU)",
+ "space": "Rik0411/medproqa",
+ "recorded_at": "2026-12-01T19:58:57+00:00"
+}
