@@ -1,13 +1,5 @@
 # 🧠 Clinical MCQ Solver using LoRA-tuned Language Models
 
-**Live demo:** [huggingface.co/spaces/Rik0411/medproqa](https://huggingface.co/spaces/Rik0411/medproqa) · **Model:** [huggingface.co/Rik0411/medproqa-phi35-lora](https://huggingface.co/Rik0411/medproqa-phi35-lora)
-
-> Research demo, not medical advice. Demo source: [`space/`](space/) (CPU, llama.cpp: Q4_K_M Phi-3.5-mini GGUF + the LoRA as GGUF).
-> The demo compares the fine-tuned and base model side by side. Sample questions show recorded real runs
-> (`space/replay/*.trace.json`); custom questions run live. `python space/deploy.py --mode static` switches the Space
-> to a free static page that replays those recorded runs at their real speed (`python space/build_static.py` first);
-> `python space/deploy.py --mode live` switches back.
-
 This project fine-tunes a causal language model (Phi-3.5) using LoRA (Low-Rank Adaptation) to solve multiple-choice clinical reasoning tasks. It was developed as part of the **Goedel Machines x IITM Clinical LLM Challenge**.
 
 ## 🚀 Features
@@ -80,3 +72,14 @@ The `submission.ipynb` file:
 ## 👥 Authors
 
 This solution was developed by Ritankar.
+
+## Demo and a known issue
+
+A side-by-side demo of the base model and this fine-tune is at
+[huggingface.co/spaces/Rik0411/medproqa](https://huggingface.co/spaces/Rik0411/medproqa) (adapter:
+[Rik0411/medproqa-phi35-lora](https://huggingface.co/Rik0411/medproqa-phi35-lora); source in [`space/`](space/)).
+Research demo, not medical advice.
+
+It shows a real problem: on 24 sample questions the fine-tune scores 6/24 against the base model's 24/24, and every
+miss picks the option just before the correct one. Spot checks of the challenge training data show answer labels
+shifted by one option, so the adapter learned the shift. The fix is to correct the labels and retrain.
